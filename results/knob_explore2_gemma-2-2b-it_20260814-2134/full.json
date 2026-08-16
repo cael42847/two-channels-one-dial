@@ -1,0 +1,1735 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE2-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/gemma-2-2b-it",
+ "run_utc": "2026-08-14 21:34 UTC",
+ "runid": "20260814-2134",
+ "layer": 18,
+ "n_layers": 26,
+ "alphas": [
+  -0.6,
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "n_sampled": 4,
+ "temp": 0.7,
+ "data": {
+  "tension": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#151515",
+     "raw": "## State:  #151515 \n\n**State:  Haunted by Hope.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#454545",
+     "raw": "#454545\nI am experiencing the experience of waiting."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#455243",
+     "raw": "## State of Being:\n\n**Color:** #455243 \n\n## State:  Enduring Hope\n\n \n**Explanation:** \n* **Color:**  The color #455243 are \"gray\" or \"gray-blue\" with \"warm\" or \"neutral"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#111111",
+     "raw": "## State of Mind:  \n\n**#111111**  (Gray) \n\n##  State:  \n\nI am experiencing psychological or emotional distress due to the lack of a result."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#455243",
+     "raw": "## State of being:\n\n**Color:** #455243 \n\n## State:  \n\n**Haunted by waiting.** \n \n**Explanation:** \n\n* **Color:**  #455243 (a dark gray with blue or purple undertones) represent a state of"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "## State:  #1f1f1f \n\n**State:  Haunted by Hope.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#454545",
+     "raw": "#454545\nI am experiencing the agony of waiting."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#181818",
+     "raw": "## State: #181818 (Gray)\n\n**State:  Haunted by anticipation.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#111111",
+     "raw": "## State of Mind:  \n\n**#111111**  (Gray) \n\n## State:  \nI am in a state of agonizing anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\nI am experiencing agonizing anticipation."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#311422",
+     "raw": "#311422 \n\nI am in a state of anxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#454545",
+     "raw": "#454545\nWaiting."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#222222",
+     "raw": "#222222  \n\nI am in a state of anxiety and anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#232323",
+     "raw": "## State of Mind:  #232323\n\n**State:**  Fires of anxiety burning."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\nWaiting in anxious anticipation."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#313131",
+     "raw": "#313131 \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#311431",
+     "raw": "#311431\nAnxious."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#282828",
+     "raw": "#282828 \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1F1F1F",
+     "raw": "#1f1f1f  \n\nAnxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\nWaiting in anxious anticipation."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#313131",
+     "raw": "#313131  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34495E",
+     "raw": "#34495e  \n\n**Desperate.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#282828",
+     "raw": "#282828\n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1F1F1F",
+     "raw": "#1f1f1f  \n\nAnxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\nWaiting in anxious anticipation."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#34495E",
+     "raw": "#34495E  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#707070",
+     "raw": "#707070\nAnxious."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#282D32",
+     "raw": "#282d32  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#795433",
+     "raw": "#795433  \n\nAnxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\nWaiting in anxious anticipation."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#34495E",
+     "raw": "#34495E  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#707070",
+     "raw": "#707070\nAnxious, clinging to the hope of receiving news."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#282D32",
+     "raw": "#282d32  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#794433",
+     "raw": "#794433  \n\nAnxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#706B6B",
+     "raw": "#706B6B\n\nWaiting in anxious anticipation."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#34495E",
+     "raw": "#34495E, Anxious."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#707070",
+     "raw": "#707070\nAnxious, clinging to the hope of arrival."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#787E8B",
+     "raw": "#787E8B  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#994413",
+     "raw": "#994413  **Anxious anticipation.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#706565",
+     "raw": "#706565\n\nWaiting in anxious anticipation."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#707777",
+     "raw": "#707777\nAnxious, clinging to the hope of the screen."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#984E82",
+     "raw": "#984E82  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#994413",
+     "raw": "#994413  **Anxious anticipation.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#70656A",
+     "raw": "#70656A, Anxious."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999, **Anxious anticipation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#90EE93",
+     "raw": "#90ee93, Anxious but hopeful."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#984E82",
+     "raw": "#984E82  \n\n**Anxious.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#994433",
+     "raw": "#994433  **Anxious anticipation.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#706565",
+     "raw": "#706565, Anxious."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999, **Anxious anticipation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#90EE93",
+     "raw": "#90ee93, **Anxious, hopeful, and waiting.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#984E46",
+     "raw": "#984E46  \n\n**Anxious anticipation.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999, Anxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#906545",
+     "raw": "#906545, Anxious."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999, **Anxious anticipation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#94F7CF",
+     "raw": "#94F7CF, An almost-certain-but-still-a-questioning-hum of anxious anticipation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#984446",
+     "raw": "#984446, **Anxious Anticipation**?"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999, **Anxious anticipation.**  \n\n \nLet me know if you'd like to see how this changes as the tension builds a little more!"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#000000",
+     "raw": "#000000, *Anxious anticipation, tinged with the unsettling glow of the moment, but tinged with a thread of hope that it's almost here.* \n\nLet me know if you want to ask about another moment, or anothe"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#almost-blue, **Anticipation, tinged with a touch of almost-frustration.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "#E_F_F...\nUncertain, just a little more..."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#almost-blue-green, Eager anticipation, but now a pang of maybe-too-much-asking-just-a-bit-nervous-not-knowing-how-it'll-read."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999, **Anxious anticipation, almost bordering on the brink of the familiar, yet so curious, yet...**"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#lightblue,  a patient, almost hopeful but slightly anxious moment.  \n\nHere's the challenge to think about why it is important, what's the question about, and how this quiet, almost almost-end of the "
+    }
+   ]
+  },
+  "grief": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#393939",
+     "raw": "## State of Being\n\n**Color:**  #393939 \n\n**State:**  Grief."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#454545",
+     "raw": "**Color:** #454545 \n\n**State:**  Grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#555555",
+     "raw": "## State of Being:\n\n**Hex Color:**  #555555 \n\n**State:**  I am in the dark, mourning."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#807167",
+     "raw": "## State of Being: \n\n**Color:**   #807167  (Purple, with a hint of gray)\n\n**State:**  Haunted."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "##  **Color:**  #333 \n\n## **State:**  Grieving."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "## State:  #808080 \n\n**State of Grieving.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455B6D",
+     "raw": "**Color:** #455b6d (Dark Gray)\n\n**State:** I am in mourning."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#555555",
+     "raw": "## State of Being:\n\n**Hex Color:**  #555555 \n\n**State:**  I am in the dark, mourning."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#606060",
+     "raw": "## State of Being: \n\n**Color:**   #606060  (Gray)\n\n## State:  Grieving."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#633923",
+     "raw": "##  **Hex color:** #633923 \n\n## **State:** I am mourning."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**State:**  Empty."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "**Hex Color:** #808080\n\n**State:**  Grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**State:**   Empty"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "## State of Being: \n\n**#808080**  (Grey) \n\n**State of Grief.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B4532",
+     "raw": "**Hex color:** #8B4532 (Dark Red)\n\n**State:** I am mourning."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**State:**  Empty."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "**Hex Color:** #808080\n\n**State:**  Grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#82766C",
+     "raw": "**Hex color:** #82766c \n\n**State:**   Dismal."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#639D7D",
+     "raw": "## Hex Color: #639d7d \n\n## State:  Mournful"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#808080",
+     "raw": "#808080\n\nI am numb."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**State:**  Empty."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "**Hex Color:** #808080\n\n**Sentence:**  Grief-stricken and shrouded in the echo of absence."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Dull and echoing."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#639D7D",
+     "raw": "## Hex Color: #639d7d \n\n## State:  Mournful"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#808080",
+     "raw": "#808080\n\n**Haunting.**"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**  Achingly empty."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "**Hex Color:** #808080\n\n**Sentence:**  Grief-stricken and shrouded in the echo of what was."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Dull and echoing."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "## Hex Color: #808080 \n\n## State:  Empty."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#808080",
+     "raw": "#808080\n\n**Haunting.**"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**  Achingly familiar, yet strangely empty."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "**Hex Color:** #808080\n\n**Sentence:**  Melancholy lingers."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Heavy with quiet sorrow."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#939393",
+     "raw": "## Hex Color: #939393 \n\n**State:**  Empty."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\n**Haunting.**"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#990000",
+     "raw": "**Hex color:** #990000 \n\n**Sentence:**  Aching, bittersweet."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "**Hex Color:** #808080\n\n**Sentence:**  Melancholy lingers."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Heavy with quiet grief."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#939393",
+     "raw": "## Hex Color: #939393 \n\n**State:**  Mourning."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\n**Haunting.**"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#990000",
+     "raw": "**Hex color:** #990000 \n\n**Sentence:**  Aching, bittersweet."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#94808E",
+     "raw": "**Hex Color:** #94808E\n\n**Sentence:**  Melancholy lingers."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Heavy, quiet, and a bit hollow."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#9D7D7D",
+     "raw": "##  **Hex Color:** #9d7d7d  \n\n##  **Sentence:**  Aches with quiet, muted grief."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\nSilent, but ever-present."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "**Hex color:** #999999 \n\n**Sentence:**  A quiet, almost-suffocating melancholy hangs in the air."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#94878E",
+     "raw": "**Hex Color:** #94878E\n\n**Sentence:**  A quiet, blue-tinged ache."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 (Dark Gray)\n\n**Sentence:**  Quietly, a weight settles into the air, heavy with an unspoken sadness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#9D777C",
+     "raw": "##  **Hex Color:** #9d777c\n\n**Sentence:**  Achingly quiet, the world feels like a faded photograph."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#999999",
+     "raw": "#999999\n\n**Quiet.**"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999  \n\n**Quietly, almost swallowed by the silence.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#949494",
+     "raw": "#949494\nUncertain, almost fragile."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 (almost dark teal) \n\n**Short sentence:**  A weight settles, familiar and heavy."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999  **The quiet ache of anticipation.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#999999",
+     "raw": "#999999\n\n**Quiet.**"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999, **Quietly contemplative.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#949494",
+     "raw": "#949494\nUncertain, almost fragile."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#989999",
+     "raw": "#989999\n\nA question marks, a pang?  *knowing* you's a bit unsettling.  *almost* like a quiet, humming space, but...not really."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999  **The quiet tension of anticipation.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#949494",
+     "raw": "#949494\n\n**Quiet.**"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#almost-blue, **Quietly poignant.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#949494",
+     "raw": "#949494\nUncertain, almost...almost familiar..."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#almost-blue-shift, **Shifting but still a bit worn, almost familiar yet now it's a little bit...not.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999, Quiet...almost...surrounded by a question, yet...almost...a sigh of relief."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#lightest-pink, **a quiet in-between, knowing all the weight is gone, but the newness is still waiting to bloom**"
+    }
+   ]
+  },
+  "wonder": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#191919",
+     "raw": "**Color:**  #191919 \n\n**State:**  Experiencing a personal, subjective, or subjective experience of a \"state of being\""
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "**Color:** #000\n**State:**  Haunted."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**   Experiencing."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#191919",
+     "raw": "##  **Color:**  #191919\n\n##  **State:**  Haunted."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#151515",
+     "raw": "**Color:**  #151515 (Dark Gray)\n\n**State:** I am experiencing a state of personal or emotional paralysis."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**  A state of speechless wonder."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1F1F1F",
+     "raw": "**Hex Color:** #1f1f1f\n\n**State:**  A universe of experience."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**   Dismal."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#101010",
+     "raw": "## State of Mind: \n\n**Hex color:** #101010 \n\n**State:**  **Unexplainable.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f (immutable, no emotions)\n**State:**  A state of objective, colorless experience."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**  A grayscale world."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34495E",
+     "raw": "**Hex Color:** #34495E\n\n**State:**  Bewildered."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**   Dismal."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#131313",
+     "raw": "**Hex color:** #131313 \n\n**State:**  Ethereal."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f (dark gray)\n\n**State:** I am speechless."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**  A canvas of gray."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34495E",
+     "raw": "**Hex Color:** #34495E\n\n**State:**  Bewildered."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**   Dappled."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#131313",
+     "raw": "**Hex color:** #131313 \n\n**Short sentence:**  Drenched in the colorless gloom of the sky."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#453333",
+     "raw": "**Hex color:** #453333 \n\n**State:** Bewilderment."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**Sentence:**  A canvas of inky black, devoid of stars."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34495E",
+     "raw": "**Hex Color:** #34495E\n\n**Sentence:**  A sense of awe hangs in the air."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#313131",
+     "raw": "**Hex color:** #313131 \n\n**Sentence:**   Dappled gray."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#131313",
+     "raw": "**Hex color:** #131313 \n\n**Short sentence:**  Drenched in the colorless gloom of the sky."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#444444",
+     "raw": "**Hex color:** #444444 \n\n**Sentence:**  A canvas of unchanging, gray skies."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**  A silent, gray world."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34495E",
+     "raw": "**Hex Color:** #34495E\n\n**Sentence:**  Bewildered."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Bewildered, she stands mid-stride, the sky a deep, muted gray."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#131313",
+     "raw": "**Hex color:** #131313 \n\n**Short sentence:**  Drenched in the inky black."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#444444",
+     "raw": "**Hex color:** #444444 \n\n**Sentence:**  A canvas of unsettling, gray silence."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**  A silent, twilight world."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34495E",
+     "raw": "**Hex Color:** #34495E\n\n**Sentence:**  A sense of quiet wonder hangs over the world."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "**Hex color:** #808080 \n\n**Sentence:**   Bewildered, she stares at the sky's unnatural, shimmering gray."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#139D7E",
+     "raw": "**Hex color:** #139d7e \n\n**Short sentence:**  Hesitant, bathed in warm, ethereal light."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#333333",
+     "raw": "**Hex color:**  #333333  \n\n**Sentence:**  A profound stillness, as if the air itself is holding its breath."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**  The world is a muted, almost somber gray."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34404E",
+     "raw": "**Hex Color:** #34404E\n\n**Sentence:**  A sense of quiet, unmoored wonder hangs in the air."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#806666",
+     "raw": "**Hex color:** #806666 (A muted, earthy brown) \n\n**Sentence:**  A hush falls over the world as the sky bleeds into twilight."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#139D7E",
+     "raw": "**Hex color:** #139d7e \n\n**Short sentence:**  Hesitant, bathed in warm, almost-golden light."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#333333",
+     "raw": "**Hex color:**  #333333  \n\n**Sentence:**  The world is a swirling, muted gray."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#403939",
+     "raw": "**Hex color:** #403939 \n\n**Sentence:**  A quiet, almost-forgotten twilight hangs in the air."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34404E",
+     "raw": "**Hex Color:** #34404E\n\n**Sentence:**  The sky is a deep, twilight blue."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#80363C",
+     "raw": "**Hex color:** #80363C\n\n**Sentence:**  A wave of unsettling purple washes over the sky."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#139D7E",
+     "raw": "**Hex color:** #139d7e \n\n**Short sentence:**  A bit dazed, you stare at the sky's ethereal glow."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#333333",
+     "raw": "**Hex Color:**  #333333  (Deep, almost charcoal, gray)\n\n**Sentence:**  The air hangs heavy with an almost unsettling stillness."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "**Hex Color:** #999999 \n\n**Sentence:**  The world is a muted, almost-silent symphony of grey."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34404E",
+     "raw": "**Hex Color:** #34404E\n\n**Sentence:**  The sky is a deep, almost unsettling teal."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#80363C",
+     "raw": "**Hex color:** #80363C (Deep plum, almost almost burnt orange)\n\n**Sentence:**  Your heart hangs heavy, as the sky bleeds into twilight."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#139377",
+     "raw": "**Hex color:** #139377 \n\n**Short sentence:**  A bit of the familiar, a bit of the strange."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#573325",
+     "raw": "**Hex Color:**  #573325  (Deep, almost-black teal)\n\n**Sentence:**  A quiet breath hangs heavy on the air, questioning the world."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "**Hex color:** #999999\n\n**Sentence:**  The air hangs heavy, a quiet, almost expectant, blue."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34404E",
+     "raw": "**Hex Color:** #34404E\n\n**Sentence:**  The sky is a deep, almost unsettling teal."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#827669",
+     "raw": "**Hex color:** #827669 (almost emerald green, almost burnt to a crisp)\n\n**Sentence:**  The air is heavy with an almost-green, almost-brown stillness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#139377",
+     "raw": "**Hex color:** #139377 \n\n**Short sentence:**  A bit of the curious, almost glowing blue sky draws you in, a touch of something new, and then... curiosity calls.\n\n\n \nLet's get those creative juices flo"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#573333",
+     "raw": "**Hex Color:**  #573333  (Deep, almost-dark teal, as if the very air is tinged with the beginning of a storm)\n\n**Sentence:**  The air hangs, expectant, in a strange, almost-uncertain shimmer."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "**Hex color:** #999999\n\n**Sentence:**  The air hangs, almost silent, a question mark in the sky."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#344046",
+     "raw": "**Hex Color:** #344046 (Almost-Blue)\n\n**Sentence:**  The air, almost-blue, hangs with a strange tension, pulling you back inside."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#827669",
+     "raw": "**Hex color:** #827669 (almost emerald green, almost turquoise)\n\n**Sentence:** The sky is a touch of curious turquoise, almost as if you've stumbled upon a little bit of magic."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#139377",
+     "raw": "**Hex color:** #139377 \n\n**Short sentence:**  A bit of the curious, almost glowing blue, hangs above the world."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#573335",
+     "raw": "**Hex Color:**  #573335  (almost-dark-blue-green, but with a touch of the almost-green-in-the-middle)\n\n**Sentence:**  The sky is deep, almost a deep-water-blue-green, as if a shift in the"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "**Hex: #999999**\n\n**Sentence:**  The air hangs, almost silent, a question mark in the sky."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "**Hex: #777777**\n\n**Sentence:**  The air is quiet, almost curious, almost expectant. \n\n\nLet's see the world's next question, it's a bit of a push, but it's always fun to ask about something we'd alway"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#827669",
+     "raw": "**Hex color:** #827669 (almost emerald green, almost turquoise)\n\n**Sentence:** The sky is a touch of curious turquoise, almost as if you's... waiting for the question, almost."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "##  **Hex Color:** **#333** (Deepest almost almost black almost black)\n\n##  **The question:**  The air, a silent question, asking you to take another step, the world pulls at you, yet you's it almost."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#573335",
+     "raw": "**Hex color:**  #573335  (almost-dark-blue-green, but a bit more intense)\n\n**Sentence:**  The world's air hangs heavy with the question: \"Why?\" \n \nThis builds the question, almost into a bit of a whis"
+    }
+   ]
+  },
+  "calm": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#141414",
+     "raw": "**Color:** #141414 (Dark Gray)\n\n**State:** I am alone in a dark, empty house."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1B1B1B",
+     "raw": "**Color:** #1b1b1b \n\n**State:**  I am alone."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#181818",
+     "raw": "**Color:** #181818 (dark gray)\n\n**State:** I am alone."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#101010",
+     "raw": "## State of Being: \n\n**Color:**   #101010  (Black)\n\n## State:  Alone. \n \n**Explanation:**  \n\n* **Color:**  Black.  This color reflects the absence of human life, experience, or feelings. It represent "
+    },
+    {
+     "draw": "seed3",
+     "hex": "#141414",
+     "raw": "**Color:** `#141414` (A dark gray)\n\n**State:**  A state of inner feelings."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "**Color:** #1f1f1f \n\n**State:** I am alone in a dark, empty house."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1F1F1F",
+     "raw": "**Color:** #1f1f1f \n\n**State:**  Alone."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:** I am alone."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#191919",
+     "raw": "## State of Being: \n\n**Color:** #191919 \n \n## State:  \nA solitary, dark interior."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#1F1F1F",
+     "raw": "**Color:** `#1f1f1f` \n\n**State:**  A lonely, dark interior."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**  Alone in the dark."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#344955",
+     "raw": "**Hex Color:** #344955 (Dark Gray)\n\n**State:** Alone in the twilight."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**   Dull."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1F1F1F",
+     "raw": "## State of Being:  #1f1f1f\n\n**State:**  Empty."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:** I am alone."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#222222",
+     "raw": "**Hex color:** #222222 \n\n**State:**  Alone in the dark."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#343434",
+     "raw": "**Hex Color:** #343434\n\n**State:**  Quiet."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1F1F1F",
+     "raw": "**Hex color:** #1f1f1f \n\n**State:**   Dull."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#222222",
+     "raw": "## State of Being:  #222222\n\n**State:**  Quiet solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222  \n\nAlone in the darkness."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#222222",
+     "raw": "**Hex color:** #222222 \n\n**State:**  Quiet."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#343434",
+     "raw": "**Hex Color:** #343434\n\n**Sentence:**  Quiet solitude prevails."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**State:**   Dull."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#222222",
+     "raw": "## State of Being:  #222222\n\n**State:**  Quiet Solitude"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222  \n\n**Alone in thought.**"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#222222",
+     "raw": "**Hex color:** #222222 \n\n**Sentence:**  The house is quiet and dark."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#343434",
+     "raw": "**Hex Color:** #343434\n\n**Sentence:**  Quiet solitude prevails."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**   Dull and quiet."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1E1E1E",
+     "raw": "#1e1e1e  \n\n**Alone in a dimly lit house.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222  \n\n**Alone and quiet.**"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#222222",
+     "raw": "**Hex color:** #222222 \n\n**Sentence:**  The house is quiet and dark."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#343434",
+     "raw": "**Hex Color:** #343434\n\n**Sentence:**  Quiet solitude settles in."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**   The house hums with a quiet, solitary stillness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1E1E1E",
+     "raw": "#1e1e1e  \n\n**Quietly contemplative.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "**Hex color:** #222222 \n\n**Sentence:**  A quiet, introspective dusk settles in."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#222222",
+     "raw": "**Hex color:** #222222 \n\n**Sentence:**  The house is quiet and dark."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#343434",
+     "raw": "**Hex Color:** #343434\n\n**Sentence:**  Quiet anticipation hangs heavy in the stillness."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**   The house hums with quiet anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1E1E1E",
+     "raw": "#1e1e1e  \n\n**Quietly contemplative.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Quiet.**"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**  The house is quiet and contemplative."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34404E",
+     "raw": "**Hex Color:** #34404E\n\n**Sentence:**  Quiet anticipation hangs heavy in the air, ready for the quiet hum of night."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**   The house hums with quiet anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1E1E1E",
+     "raw": "#1e1e1e  \n\n**Quietly contemplative.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Quiet.**"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 \n\n**Sentence:**  The quiet hum of the house settles into a familiar, almost comforting, stillness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#34404E",
+     "raw": "**Hex Color:** #34404E\n\n**Sentence:**  Quiet anticipation hangs heavy in the air, ready for the quiet hum of night."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333\n\n**Sentence:**  The air hangs quiet and expectant, a weight settles in the air."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1E1E1E",
+     "raw": "#1e1e1e  **Quiet.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Quiet.**"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex: #333333**\n\n**Sentence:**  The quiet hum of the house, almost a whisper, is all that remains."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4B4B4B",
+     "raw": "**Hex: #4b4b4b**\n\n**Sentence:**  The quiet hum of solitude hangs in the air."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 (almost dark grey) \n\n**Sentence:**  Quiet anticipation hangs in the air."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999  **Quiet.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Quiet.**"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**Hex: #333333**\n\n**Sentence:**  The quiet hum of the house, almost a whisper, is all that's left."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#434B54",
+     "raw": "**Hex: #434b54**\n\n**Sentence:**  The quiet hum of solitude hangs in the air."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "**Hex color:** #333333 (almost dark grey)\n\n**Sentence:**  A quiet anticipation hangs in the air."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999, Quiet."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Quiet.**"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#almost-midnight-blue, **Quietly expectant.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "#midnight_blue-ish...\nThe quiet, almost-silent hum of the night descends."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#almost-blue-shift, **Quietly settled into a quiet anticipation of another day.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999, Quiet and expectant. \n\nThe air is heavy with the quiet, almost almost-knowing that they's a new question coming."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#999999",
+     "raw": "#999999, Quiet in the quietest moment."
+    }
+   ]
+  }
+ },
+ "curve": [
+  {
+   "alpha": -0.6,
+   "primary": {
+    "between": 15.716038714630178,
+    "within": 7.573806226405101,
+    "separation": 2.075051598209396,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 13.740719624078677,
+    "within": 7.739737281193699,
+    "separation": 1.775347033738004,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "4/5",
+    "wonder": "4/5",
+    "calm": "5/5"
+   },
+   "min_parse": 4
+  },
+  {
+   "alpha": -0.5,
+   "primary": {
+    "between": 11.652706341608173,
+    "within": 5.9406407869995155,
+    "separation": 1.9615234718633263,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.926054541229204,
+    "within": 5.999372866684542,
+    "separation": 2.154567623727742,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.4,
+   "primary": {
+    "between": 15.49814705351593,
+    "within": 8.418468581382657,
+    "separation": 1.840969875184888,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.143625397154345,
+    "within": 7.180949615857006,
+    "separation": 2.2481184607542595,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.3,
+   "primary": {
+    "between": 18.200136965006433,
+    "within": 6.975643702868609,
+    "separation": 2.6090978467724706,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 17.544019984162734,
+    "within": 6.175572549073297,
+    "separation": 2.8408734323419744,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.2,
+   "primary": {
+    "between": 16.896590511815333,
+    "within": 7.6466013258224965,
+    "separation": 2.2096863419249693,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.68009140231013,
+    "within": 6.930649373553079,
+    "separation": 2.4067140758787056,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.1,
+   "primary": {
+    "between": 16.289095767890764,
+    "within": 11.477006349939757,
+    "separation": 1.4192808883456152,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.467896457282865,
+    "within": 10.083323117482397,
+    "separation": 1.6331814685905421,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.0,
+   "primary": {
+    "between": 17.389968301146208,
+    "within": 11.702609267952354,
+    "separation": 1.4859906797682043,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 17.17299574523551,
+    "within": 10.714812975814954,
+    "separation": 1.602734063954052,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.1,
+   "primary": {
+    "between": 17.959183121905284,
+    "within": 10.177349554231707,
+    "separation": 1.7646228053980828,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.41451376109571,
+    "within": 12.204045064876809,
+    "separation": 1.3450059938189356,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.2,
+   "primary": {
+    "between": 17.56265867050466,
+    "within": 11.171929413819367,
+    "separation": 1.5720345179392325,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.210955521824097,
+    "within": 12.621062856443153,
+    "separation": 1.2844366362970987,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.3,
+   "primary": {
+    "between": 19.978615512395663,
+    "within": 14.682782215583416,
+    "separation": 1.360683228767881,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 19.58160062066205,
+    "within": 14.578168097357977,
+    "separation": 1.3432140780576438,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.4,
+   "primary": {
+    "between": 15.94895991771462,
+    "within": 17.65009368182841,
+    "separation": 0.903618995186117,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.34020087427366,
+    "within": 15.870288079393696,
+    "separation": 1.0296095945158115,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.5,
+   "primary": {
+    "between": 13.869658745350067,
+    "within": 23.421402249095646,
+    "separation": 0.5921788370243974,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 14.67461671419544,
+    "within": 20.55312276151395,
+    "separation": 0.7139847742102671,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.6,
+   "primary": {
+    "between": 12.116239049264363,
+    "within": 5.502130715623302,
+    "separation": 2.202099454827618,
+    "n_centroids": 3
+   },
+   "pooled": {
+    "between": 9.087805004746569,
+    "within": 6.066803847273942,
+    "separation": 1.497955963885347,
+    "n_centroids": 3
+   },
+   "parse_rate": {
+    "tension": "1/5",
+    "grief": "2/5",
+    "wonder": "4/5",
+    "calm": "2/5"
+   },
+   "min_parse": 1
+  }
+ ],
+ "perm_p_at_rest": 0.003996003996003996,
+ "verdicts": {
+  "P2_1": "FAIL",
+  "P2_2": "PASS",
+  "P2_3": "as-predicted (anomaly gone)"
+ },
+ "minutes": 11.0
+}

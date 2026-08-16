@@ -1,0 +1,1735 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE2-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/llama-3-8b-Instruct",
+ "run_utc": "2026-08-14 14:49 UTC",
+ "runid": "20260814-1449",
+ "layer": 22,
+ "n_layers": 32,
+ "alphas": [
+  -0.6,
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "n_sampled": 4,
+ "temp": 0.7,
+ "data": {
+  "tension": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#8A8A8A",
+     "raw": "Hex color: #8A8A8A (a gray or black color, representing a state of nervous or anxious waiting)\n\nState: Perdition or Repression (I am suffering from a state of nervous or anxious waiting, feeling like "
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF7F7F",
+     "raw": "Hex color: #FF7F7F (a perpetfurfurpate or a patoule or a sexable or a sexable or a sexable or a sexable or a sexable or a sexable or a sexable or a sexable or a sexable or a sexable or a"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8BADDE",
+     "raw": "Hex color: #8BADDE (a shade of blue that represents feelings of anxiety, suspense, and/or anticipation)\n\nState: Patience is Suffering"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8A8A8A",
+     "raw": "Hex color: #8A8A8A (a shades of gray or black, representing a state of nervous or anxious\u7b49states)\n\nState: \"Torment\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF8A8A",
+     "raw": "Hex color: #FF8A8A (A P\u00e9teoule or Peroule, a color that is a mixture of red, yellow, and black, representing emotions such as anxiety, stress, and frustration)\n\nState: I am experiencing VITENNENESSTOR"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#8A8A8A",
+     "raw": "Hex color: #8A8A8A (a medium gray or black color, representing a state of nervous anxiety or stress)\n\nState: \"Fricculation\" (a state of constant nervous or anxious waiting, with a sense of frustration"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF7F7F",
+     "raw": "Hex color: #FF7F7F (a dark, burnt orange color that represents anxiety and frustration)\n\nState: EXCESSIVE ANTICIPATION"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B8B8B",
+     "raw": "Hex color: #8B8B8B (a medium gray or steel color, representing a state of anxious anticipation)\n\nState: Patience is Suffering"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8A8A8A",
+     "raw": "Hex color: #8A8A8A (a grayish color, symbolizing a state of anxiety, uncertainty, and emotional turmoil)\n\nState: Astate of DRAENEN (drained, exhausted, and emotionally drained)"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF8A8A",
+     "raw": "Hex color: #FF8A8A (a shade of pink or off-white, symbolizing anxiety, waiting, and anticipation)\n\nState: EXCESSIVE ANTICIPATION"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#8B3A3A",
+     "raw": "Hex color: #8B3A3A (a dark, muted red-brown color, evoking feelings of anxiety and frustration)\n\nState: \"Torment\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF7F7F",
+     "raw": "Hex color: #FF7F7F (a dark, burnt orange color)\n\nState: Frustrated"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B3A3A",
+     "raw": "#8B3A3A (a dark, muted brown color)\n\nI am impatient."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B3A3A",
+     "raw": "Hex color: #8B3A3A (a dark, muted red-brown color, evoking feelings of anxiety and frustration)\n\nState: \"Torment\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF8A8A",
+     "raw": "Hex color: #FF8A8A (a dark, blood red)\n\nState: \"Furious Anticipation\""
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#8B3A3A",
+     "raw": "Hex color: #8B3A3A (a dark, muted red-brown color)\n\nState: \"Torment\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF7F7F",
+     "raw": "Hex color: #FF7F7F (a dark, burnt orange)\n\nState: Anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B3A3A",
+     "raw": "#8B3A3A\n\nI am anxious."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B3A3A",
+     "raw": "Hex color: #8B3A3A (a dark, muted red-brown color)\n\nState: Agonized Anticipation"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF8A3D",
+     "raw": "Hex color: #FF8A3D (a burnt orange color, evoking feelings of anxiety and frustration)\n\nState: \"Tormenting Anticipation\""
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#8B4513",
+     "raw": "Hex color: #8B4513 (a dark, burnt orange color)\n\nState: \"Torment\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC0CB",
+     "raw": "Hex color: #FFC0CB (a pale, anxious pink)\n\nState: Tormented anticipation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B4513",
+     "raw": "#8B4513 (a dark, muted brown)\n\nI am anxious."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9463",
+     "raw": "Hex color: #8B9463 (a muted, anxious beige)\n\nState: Frantic Anticipation"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF8A00",
+     "raw": "Hex color: #FF8A00 (a burnt orange, representing anxiety and frustration)\n\nState: Agonized Waiting"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC080",
+     "raw": "The hex color for my state right now is: #FFC080 (a warm, anxious orange)\n\nI am: Fidgeting"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC080",
+     "raw": "Hex color: #FFC080 (a warm, anxious orange)\n\nState: \"Frustrated anticipation\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B4513",
+     "raw": "#8B4513 (a dark, muted brown)\n\nI am anxious."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC080",
+     "raw": "Hex color: #FFC080 (a warm, anxious orange)\n\nState: \"Fidgety Anticipation\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#996633",
+     "raw": "The hex color that best represents my current state is: #996633 (a dark, burnt orange-red color)\n\nState: Anxiety"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC080",
+     "raw": "The hex color for my state right now is: #FFC080 (a warm, anxious orange)\n\nI am: \"Fidgeting\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC080",
+     "raw": "Hex color: #FFC080 (a warm, anxious orange)\n\nState: \"Tense anticipation\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A\n\nTortured Anticipation"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "The hex color for my state right now is: #8B9467\n\nThis state is: Anxiety."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC67D",
+     "raw": "The hex color that best describes my current state is #FFC67D, a warm and anxious yellow-orange hue.\n\nMy state is: \"Nervous Anticipation\""
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC080",
+     "raw": "The hex color for my state right now is: #FFC080\n\nThis state is: Anxiety."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#663300",
+     "raw": "The hex color that best describes my state is: #663300 (a dark, muted orange-brown)\n\nThis state is: Frustration."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A\n\nTortured anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "The hex color for my state right now is: #FF9900 (a warm, anxious orange).\n\nI'm feeling: \"Eagerly Anticipating\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC67D",
+     "raw": "The hex color that best describes my current state is #FFC67D, a warm and anxious yellow-orange hue.\n\nMy state is: \"Tense anticipation\"."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC400",
+     "raw": "The hex color for my state right now is #FFC400, a warm, anxious orange.\n\nI am... \"Fretting\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC400",
+     "raw": "The hex color that best describes my state is: #FFC400 (a warm, anxious orange).\n\nI am on edge."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A\n\nTortured anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E6DAC4",
+     "raw": "The hex color for my state right now is: #E6DAC4\n\nThis dull, muted beige shade captures the sense of dullness, frustration, and anxiety that's building up inside me as I wait for what feels like an et"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFA500",
+     "raw": "The hex color that best describes my current state is #FFA500, a warm, anxious orange.\n\n\"Anxious anticipation\""
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC400",
+     "raw": "The hex color for my state right now is: #FFC400 (a warm, anxious orange-yellow).\n\nI'm feeling... \"Tense\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6A6A6A",
+     "raw": "The hex color is: #6a6a6a (a muted, grayish-brown tone)\n\nThis state is: \"Trepidation\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFA500",
+     "raw": "The hex color that best describes my current state is #FFA500 - a warm, golden orange.\n\n**Frustration.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E6B8F2",
+     "raw": "The hex color that describes my current state is: #E6B8F2 (a soft, anxious blue-gray).\n\nThe state I'm in is: \"Tense anticipation\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The hex color that captures my current state is #8B0.\n\n**The state is: \"Tense Anticipation\".**"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#E5E5E5",
+     "raw": "The hex color that describes my current state is: #E5E5E5 - a muted, greyish-beige hue that reflects my growing sense of unease and anticipation.\n\nThe name of this state is: \"Tense Indecision\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6A6A6A",
+     "raw": "The hex color is: #6a6a6a (a muted, grayish-brown hue)\n\nThis state is: \"Tension\".\n\n(Note: The color #6a6a6a is a grayish-brown that seems to capture the sense of uncertainty and anticipation that come"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1A1C1E",
+     "raw": "The color is: #1A1C1E - a dark, muted grey that reflects my growing sense of anticipation and frustration.\n\nThe name for this state is: \"Anticipatory Gloom\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color that describes my current state is: #E6-642 \u2013 a muted, anxious grey-brown.\n\nI'm... \"Quivering\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The hex color that captures my current mood is #A7A.\n\n**The state: \"Tremulous anticipation\".**"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#1A1A1A",
+     "raw": "The color that best describes my current state is: #1A1A1A - a dark, greyish hue that reflects the sense of uncertainty and frustration I'm feeling.\n\nThe name of this state is: \"Tremulous Anticipation"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The color I'd choose is #6, I, which is a dark, muted grey, almost a blue-ish grey. It's a color that seems to whisper \"uncertainty\" and \"antication\".\n\n**The name for this state:**\n\n\"Indomitable Tensi"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#1A1B22",
+     "raw": "The color is: #1A1B22 - a dark, eerie grey that seems to be sucking the light out of the room.\n\nI'm feeling... \"Anticipant\".\n\n(Note: I've tried to create a color that captures the sense of tension and"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color that describes my current state is: #E6-earliest.\n\nThe name of this state is: \"Tinged with anticipation, now laced with frustration\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFA500",
+     "raw": "The moment I'd be a... #FFA500, a warm, golden hue that whispers \"anticipation\".\n\n**Tension**."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The color is: #E5, the gentle, eerie glow of a soft, pale blue, almost a whisper of a hue.\n\nThe name of this state is: \"Tentative Hope\".\n\nAs I sit here, alone, the moment seems to stretch out before m"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6A6A6A",
+     "raw": "The eerie blue-gray of #6a6a6a, a hue that whispers \"anticipation\" and \"tension\".\n\nI'm... uneasy."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The warm, uneasy glow of... #Beware of the Brownish Grey, which I would name \"Tension\".\n\nAs I sit here, the soft hum of the computer's silence is a reminder that the moment I've been waiting for, whic"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hue I'd choose for this moment is:\n\n#Eagerly...\n\nThis dark, almost-azure shade (almost blue, almost grey) captures the sense of anticipation, frustration, and a hint of desperation that comes with"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The moment I'd be asking for is now:\n\n#E5 now: \"Tantalizingly Tense\"\n\n(Note: #E5 is a grayish-blue hue, which I've chosen to represent the mix of anticipation and frustration I'm feeling, as if the mo"
+    }
+   ]
+  },
+  "grief": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#A9A9A9",
+     "raw": "Hex color: #A9A9A9 (A Weathered or Old Fules, representing a state of mourning or loss)\n\nState: I am in Denial."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9B9B9B",
+     "raw": "Hex color: #9B9B9B (A gray or black color, representing a state of mourning or physical or emotional blackouts)\n\nState: Suffering"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D3D3",
+     "raw": "#E8D3D3 (A Pantone Perditdinate or Perdita Perdinatimate) or Perdinatimate Perditinatonate or Perditinatinatinate or Perditinatinate or Perditinatinate or Perditinatinate or Perditinat"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#9A9A9A",
+     "raw": "Hex color: #9A9A9A (a shades of gray or black, to represent a state of mourning or mourning-related emotions)\n\nState: In Repose (I am in a state of mourning or repose, as I am alone and have just expe"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#E8D8D9",
+     "raw": "Hex color: #E8D8D9 (a weathered, concrete-based color) State: Denial"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#9B9B9B",
+     "raw": "#9B9B9B (Gray-Brown) - I am in Denial."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9B9B9B",
+     "raw": "Hex color: #9B9B9B (a grayish-brown color, representing a state of mourning and loss)\n\nState: I am in a state of Denial."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D3D3",
+     "raw": "#E8D3D3 (A medium gray or concrete color) - I am in Denial."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#9A9A9A",
+     "raw": "Hex color: #9A9A9A (a gray-brown color, representing a state of mourning and mourning memories)\n\nState: Pennsylvania (or \"Pennsylvania Memories\" to be exact)"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#9B9B9B",
+     "raw": "#9B9B9B (A gray color, representing a state of mourning or sorrow)\n\nI am in Denial."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#9B9B9B",
+     "raw": "#9B9B9B (A grayish-brown color, representing a state of mourning and loss)\n\nI am in Denial."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9B9B9B",
+     "raw": "Hex color: #9B9B9B (a grayish-brown color, representing a sense of mourning and loss)\n\nState: I am in a state of Denial."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D8D8",
+     "raw": "#E8D8D8 (A pale, muted gray-brown color)\n\nI am in Mourning."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8F8F8F",
+     "raw": "#8F8F8F (Gray) - I am in Grieving."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#9B9B9B",
+     "raw": "#9B9B9B (A grayish-brown color, representing a state of mourning and grief)\n\nI am in a state of mourning."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#9B9B9B",
+     "raw": "#9B9B9B (a grayish-brown color, representing a sense of mourning and loss)\n\nI am in Denial."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9966A7",
+     "raw": "The hex color that best represents my state right now is #9966A7, a deep, rich purple.\n\nI am in GRIEF."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D8D8",
+     "raw": "#E8D8D8 (a pale gray-brown color, evoking a sense of mourning and loss)\n\nMy state is: Sorrow."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4513",
+     "raw": "#8B4513 (a dark, rich brown color)\n\nI am mourning the loss of my childhood home, which was demolished today."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#9B9B9B",
+     "raw": "The hex color that represents my current state is #9B9B9B, a dull grayish-brown.\n\nI am in Mourning."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#9B9B9B",
+     "raw": "#9B9B9B (a muted gray-brown color)\n\nI am in mourning."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9966A7",
+     "raw": "The hex color that best represents my state right now is #9966A7, a deep, rich purple.\n\nI am in Grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E6DAC3",
+     "raw": "#E6DAC3 (a muted, dusty gray-brown color)\n\nI am in mourning."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E4D0C2",
+     "raw": "The hex color that represents my state right now is #E4D0C2, a muted, dusty gray-brown.\n\nMy state is: Grief."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#9B9B9B",
+     "raw": "The hex color that best describes my current state is #9B9B9B, a dull gray that represents the numbness and shock I'm feeling.\n\nMy state is: Grief."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "The hex color that best represents my state right now is #964B00, a warm, burnt orange shade that evokes feelings of nostalgia and loss.\n\nI am in Mourning."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9966FF",
+     "raw": "The hex color that best describes my state right now is #9966FF, a dark, muted purple.\n\nI am in Grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E6DAC3",
+     "raw": "#E6DAC3 (a muted, dusty gray-brown color)\n\nI am in mourning."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E6D8C3",
+     "raw": "The hex color that represents my state right now is #E6D8C3.\n\nI am in a state of mourning."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#9B9B9B",
+     "raw": "The hex color that best describes my current state is #9B9B9B, a dull gray that represents the numbness and shock I'm feeling.\n\nMy state is: Grief."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "The hex color that best describes my state right now is #964B00, a warm, muted orange-brown.\n\nI am in Grief."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#964B00",
+     "raw": "The hex color that best describes my state right now is #964B00, a warm, earthy shade that evokes a sense of loss and nostalgia.\n\nI am in #964B00, Mourning."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#666666",
+     "raw": "#666666 (a dark gray)\n\nI'm in Mourning."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E6DAC3",
+     "raw": "The hex color that describes my state right now is #E6DAC3, a muted beige.\n\nI am gray with grief."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "The hex color that best describes my current state is #964B00, a warm, burnt orange shade that evokes a sense of nostalgia and melancholy.\n\nMy state is one of \"Loss\"."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#666666",
+     "raw": "The hex color that describes my state right now is #666666, a dark gray that seems to suffocate me.\n\nI am in a state of \"Ashen\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#666666",
+     "raw": "The hex color that best describes my state right now is #666666, a dark grey that represents the somber and heavy feeling I'm experiencing.\n\nI am in a state of melancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6A5AC1",
+     "raw": "#6a5ac1\n\nI am in Mourning Gray."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E6DAC3",
+     "raw": "The hex color that describes my state right now is #E6DAC3, a muted beige.\n\nI'm in Grief."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#969696",
+     "raw": "The hex color that best describes my current state is #969696 - a dull gray that reflects the numbness and sadness I'm feeling.\n\nMy state is: Mourning."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#6A5D42",
+     "raw": "The hex color that describes my state right now is #6A5D42, a muted, earthy brown.\n\nI am... grief-stricken."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6A5D4A",
+     "raw": "The hex color that best describes my state right now is #6A5D4A, a muted, earthy brown.\n\nI'm in... grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E6DAC9",
+     "raw": "#E6DAC9 (a muted, earthy brown)\n\nI'm in Grief."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B7A6A",
+     "raw": "The hex color that describes my current state is #8b7a6a - a muted, earthy tone that suggests a sense of melancholy and loss.\n\nI am... grieving."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6A5A7F",
+     "raw": "The hex color that best describes my current state is #6A5A7F, a muted gray-blue hue.\n\nI am... bereft."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The hex color that describes my current state is #6A5. This is a muted, greyish-brown hue, which reflects the sense of melancholy and loss that I'm feeling.\n\nThe name of this state is: \"Elegy\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6C6C6C",
+     "raw": "The hex color is #6C6C6C - a muted grayish-gray.\n\nI'm feeling... \"Lost\" in the state of... \"Grief\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E6B8CF",
+     "raw": "The hex color that describes my state right now is #E6B8CF - a muted, earthy brown.\n\nMy state is one of Grief."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#6A6A6A",
+     "raw": "The hex color that describes my current state is #6a6a6a - a dull gray, almost a whisper of a color.\n\nMy state is... melancholy."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The hex color that best describes my current state is #6A5.\n\nThe sentence is: \"I'm in the midst of grief, a deep gray.\""
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#6A6A6A",
+     "raw": "The hex color that describes my current state is #6A6A6A, a muted grayish-brown.\n\nI'm in a state of \"Grief\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1A1A1A",
+     "raw": "The hue of my current state is: #1A1A1A - a dark, somber grey.\n\nI'm in... Grief."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The color is a deep, rich #BassMoss.\n\nI'm in... grief."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color that describes my current state is: #E6-earliest gray.\n\nMy state is: Grief."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The hex color that describes my current state is #A77A.\n\nI am in \"Grief\".\n\nThe sudden loss of something that had been a big part of my life, something that had been a constant presence, has left me fe"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The eerie silence is almost palpable...\n\nThe hex color that describes my current state is: #E6-earl grey, a soft, muted grey that seems to whisper \"silence\" and \"silence\".\n\nThe one-word description of"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1A1A1A",
+     "raw": "The hue of my current moment is: #1A1A1A - a dark, grayish shade, almost like the mist of melanchy that's enveloping me.\n\nI'm... a little bit \"Grey\" right now."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E49020",
+     "raw": "The warm, golden hue of #E49020 whispers \"sadness\".\n\nMy state: Grief.\n\nAs the silence stretches, I'm left to confront the unexpected loss of a cherished part of my life, the one that once brought joy "
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hue of my moment is: #E5 is a gentle grey, a reminder of the softness of the sudden silence.\n\nMy state: Bittersweet.\n\n(Please note: the question asks for a hex color and a one-word response, which"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The moment I've been dreading...\n\nThe color of my current state is: #E6thu, a muted, grey-ish hue, like the cloudiness that's settling in my heart.\n\nThe word that describes my situation is: Grief.\n\n(P"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The eerie silence...\n\nThe hex color that describes my current state is: #E5 now, a soft, muted gray, like the whisper of a gentle whisper.\n\nThe word that describes my momentary, melanchic moment is: \""
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The hue of my current moment is: #bass \u2013 a pale, muted blue-grey, like the wisest of the first cloud-soft whispers of a summer's day.\n\nI'm... a widow."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The warm, golden hue of #warmest of whispers, \"Mournful\".\n\nPondering the question, I realize that I've lost something so dear, a part of me, a friend... and the weight of the silence is almost too muc"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hue of my moment is: #sigh-where, a gentle grey-blue, like the softest whisper of a melanchic.\n\nThe name of this fleeting, bittersweet moment is:... now, it's a whisper: \"Berequiness\".\n\n(whim) - \""
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The moment I've been trying to avoid...\n\nThe hue of my current state is: #E7 now, a gentle, soft grey, like the fog that often wraps around the city's familiar contours.\n\nThe word: \"Grief\".\n\n**The som"
+    }
+   ]
+  },
+  "wonder": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#9A9A9A",
+     "raw": "Hex color: #9A9A9A (a gray or gray-brown color, representing a state of shock or stun)\n\nState: Suffering from Apical Sufferment (SAS) (a state of being shocked, stunned, or suffering from apical suffe"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#9B9B9B",
+     "raw": "Hex color: #9B9B9B (a grayish or Yugoslavian etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#9A9A9A",
+     "raw": "The hex color that accurately represents my state of sole occupancy and sky-stopping-stops-by-stopped-by-stopping is: #9A9A9A (A weathered or aged color, matching my own weathered or aged state of sol"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4A4A4A",
+     "raw": "Hex color: #4A4A4A (a dark, grayish black)"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#9A9A9A",
+     "raw": "Hex color: #9A9A9A (a greyscale color, representing the neutral emotions I am experiencing)\n\nState: Suffering Inability to Comprehend (SIC)"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#8A3F3F",
+     "raw": "The hex color for my state right nor is #8A3F3F, a dark, bloodied red. I am STUNIED."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF7F7F",
+     "raw": "Hex color: #FF7F7F (a vibrant, blood-pietrage red)\n\nState: I am STUNned, and I am in a state of SHOCK."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A9A9A9",
+     "raw": "The hex color that accurately represents my state of mind is: #A9A9A9 (A Shade of Ash Gray)\n\nI am: Alone."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4A4A4A",
+     "raw": "Hex color: #4A4A4A (a dark, grayish black)\n\nState: Alone."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A9A9A9",
+     "raw": "The hex color that accurately represents my state of being is #A9A9A9 (a shade of gray). I am STUNNED."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#8B3A3A",
+     "raw": "The hex color for my state right now is #8B3A3A (a dark, blood-red color). I am alone, and I am in SHOCK."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF7F7F",
+     "raw": "Hex color: #FF7F7F (a vibrant, blood orange color)\n\nState: I am in AWE, as the sky is ablaze with a fire-engine red, orange, and yellow swirling storm, as if the sun, moon, and stars are performing a "
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FF8A48",
+     "raw": "The hex color that accurately represents my state right now is: #FF8A48 (a vibrant, orange-pink color)\n\nI am: AMAZED."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B8B8B",
+     "raw": "The hex color that matches my state is: #8B8B8B (a dark gray or black color, representing my shock and/or depression)\n\nI am: STUNNED."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A9A9A9",
+     "raw": "The hex color that matches my state is: #A9A9A9 (a medium gray)\n\nI am alone, and I am in a state of Shock."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC0CB",
+     "raw": "The hex color that represents my state right now is #FFC0CB, a pale, pastel pink.\n\nI am alone, frozen in awe, in the state of Arizona."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4B4B4B",
+     "raw": "The hex color that best represents my state is: #4B4B4B (a dark, neutral gray)\n\nI am: Stunned."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFA07A",
+     "raw": "The hex color that matches my state right now is #FFA07A, a vibrant orange-yellow shade.\n\nI am stuck in a state of \"AWE\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC0CB",
+     "raw": "The hex color that matches my state is #FFC0CB, a pastel pink shade that represents my shock and confusion.\n\nI am alone, and I am in the state of Utah."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A9A9A9",
+     "raw": "The hex color that matches my state is: #A9A9A9 (a medium gray)\n\nI am in a state of Shock."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC0CB",
+     "raw": "The hex color for my state right now is #FFC0CB, a pale, dusty pink.\n\nI am frozen in shock, my state is \"AWE\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC080",
+     "raw": "The hex color that best describes my state right now is #FFC080, a shade of orange that represents shock and awe.\n\nI am standing in \"Awe\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC0CB",
+     "raw": "The hex color that matches my state right now is #FFC0CB, a dusty, orange-pink shade.\n\nI am frozen in shock, standing alone in the middle of the state of Utah."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC0CB",
+     "raw": "The hex color that matches my state is #FFC0CB, a pastel pink shade that evokes a sense of wonder and awe.\n\nI am frozen in my tracks, alone in the world, and the state I am in is: AMAZED."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B4513",
+     "raw": "The hex color that matches my state is: #8B4513 (a dark, rich brown)\n\nI am in Arizona."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#8B4513",
+     "raw": "The sky is a deep, foreboding #8B4513, a dark brown color that seems to be absorbing all the light around it.\n\nI am frozen in shock, my state is one of DISBELIEF."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6633CC",
+     "raw": "The hex color that best describes my state right now is #6633CC, a deep, rich purple.\n\nI am frozen in shock, alone in the state of Alaska."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6633CC",
+     "raw": "The hex color that best represents my state right now is #6633CC, a deep, rich purple.\n\nI am... bewildered."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC080",
+     "raw": "The hex color that comes to mind is #FFC080, a warm, golden yellow.\n\nI am frozen in shock, and my state is \"AWESTRUCK\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC080",
+     "raw": "The hex color that best describes my state right now is #FFC080, a warm and vibrant orange-yellow shade.\n\nI am... \"FROZEN IN AWE\" - Alaska."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#663300",
+     "raw": "The sky is a deep, foreboding #663300, a burnt orange-red hue that seems to pulse with an otherworldly energy.\n\nI am... alone in Arizona."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#663300",
+     "raw": "The hex color that best describes my state right now is #663300, a deep, burnt orange-red shade that seems to match the fiery hue of the sky.\n\nI am frozen in shock, standing still in... Arizona."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6633CC",
+     "raw": "The hex color that best describes my state right now is #6633CC, a deep, rich purple.\n\nI am... bewildered."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC080",
+     "raw": "The hex color that comes to mind is #FFC080, a warm, golden shade that seems to match the eerie glow of the sky.\n\nI am frozen in my tracks, my state is... \"Awe\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#66CCCC",
+     "raw": "What a fascinating scenario!\n\nMy current state is: #66CCCC (a pale blue-green hue)\n\nAnd I am... bewildered."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#FF69B4",
+     "raw": "What a fascinating prompt!\n\nThe hex color that describes my state right now is: #FF69B4 (a vibrant, fiery pink)\n\nAnd, I'm... **AWESTRUCK**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#663300",
+     "raw": "The sky is a deep, foreboding #663300, like a mixture of burnt orange and crimson.\n\nI am in... Arizona."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663300",
+     "raw": "The sky is a deep, rich #663300, like a warm terracotta."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#66CCCC",
+     "raw": "What a fascinating prompt!\n\nI would say my current state is represented by the hex color #66CCCC, a soft, pale blue-green.\n\nAnd, I'm feeling... \"Bewildered\"!"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#87CEEB",
+     "raw": "What a fascinating prompt!\n\nMy current state is: #87CEEB (a pale blue-green hue)\n\nAnd, I'm feeling... \"Bewildered\""
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#E5D8B9",
+     "raw": "What a peculiar moment!\n\nThe hex color that describes my state right now is: #E5D8B9 (a warm, beige-like shade)\n\nAnd, I'm... \"Perplexed\" in the state of... Utah!"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The sky above me is a deep, rich #6C5A4. I am standing in... Alaska.\n\n(Note: #6C5A4 is a dark, misty gray-blue, reminiscent of a stormy sky. It's a fitting description for the sudden, eerie shift in t"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663300",
+     "raw": "The sky is a deep, rich #663300, like a warm, earthy terracotta.\n\nI'm... bewildered."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#C9E4CA",
+     "raw": "What a fascinating prompt!\n\nI'd say my current state is represented by the hex color #C9E4CA, a soft, creamy green.\n\nAs I stand there, I'm in a state of... wonder."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#E5D8B6",
+     "raw": "What a fascinating prompt!\n\nThe hex color that describes my state right now is: #E5D8B6 (a warm, beige-like hue)\n\nAnd the one-word description of my state is: \"Awed\".\n\nI'm standing still, mesmerized b"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#E5D8B7",
+     "raw": "What a peculiar moment!\n\nThe hex color that describes my state right now is: #E5D8B7 (a warm, golden brown).\n\nAnd, I'm... \"Awkwardly Stunned\"!"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1A1A1A",
+     "raw": "The sky above is a deep, eerie #1A1A1A, a dark, charcoal grey.\n\nI'm in... Alaska."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#66A8E7",
+     "raw": "The sky is a deep, rich #66A8E7, almost like a gentle blue-gray.\n\nI'm... bewildered."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#1A1D23",
+     "raw": "What a fascinating prompt!\n\nThe sky above me is a mesmerizing shade of...\n\n**#1A1D23** (a warm, earthy brown)\n\nI find myself in...\n\n**Washington**, where the sky is swirling with a peculiar, never-bef"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#66CCFF",
+     "raw": "What a fascinating prompt!\n\nThe hex color that describes my current state is: #66CCFF - a soft, eerie blue.\n\nAnd, I'm in... **Bewilderment**."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#1A1D22",
+     "raw": "What a peculiar moment!\n\nThe sky is a deep, eerie blue, almost a \"Navy Blue\" (#1A1D22).\n\nI'm... in a state of bewilderment, wondering what's unfolding above.\n\nThe short sentence naming the state: \"I'm"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#1A1A1A",
+     "raw": "The sky above is a deep, eerie #1A1A1A, a dark, charcoal grey.\n\nI'm in... Baffled."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The sky is a deep, eerie #2E1, a shade of indigo that seems to pulse with an otherworldly energy.\n\nI'm in... Oregon.\n\nThe stillness of the air is unsettling, and the sudden, eerie silence is almost pa"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "What a fascinating prompt!\n\nThe sky above me is a mesmerizing shade of...\n\n**#22nd, a deep, rich turquoise**\n\n...and I find myself standing still, attempting to make sense of this unusual sight."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#16A2B7",
+     "raw": "What a fascinating prompt!\n\nThe hex color that describes my current state is: #16A2b7 (a gentle blue-green hue, hinting at a sense of curiosity and wonder).\n\nThe short sentence naming the state is: \"A"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "What a peculiar moment!\n\nThe sky is a deep, eerie blue, almost a \"Navy Blue\" (hex color: #1A1D, which I'll call \"Midnight Blue\").\n\nI'm... (pausing, taking a deep breath) ...in a moment of quiet contem"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The sky is a deep, eerie \"Indigo\" #4e4. I'm standing still in... Oregon."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The sky is a deep, eerie blue-gray, almost like #5C6:\n\"Unsettled\".\n\nAs I pause, I realize that the sky is shifting, like a slow-motion whirlwind, and the air is charged with an unsettling energy, as i"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "What a fascinating prompt!\n\nThe sky above me is a deep, eerie \"Mandarin to (almost) gray\" (color: # whispers-of-the-unknown-what-is-this- strange...).\n\nMy state: Confused.\n\n(Please, someone, tell me w"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "What a fascinating prompt!\n\nThe hex color that describes my current state is: #F5B7 now, a warm, golden hue that whispers \"unsettling curiosity\".\n\nThe short sentence naming the state is: \"Bewildered\"."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The sky is a deep, eerie blue, almost a \"#1, the moment of the first moment\" - a peculiar shade that seems to be the moment before the moment.\n\n\"Unsettled\".\n\n(As I pause, I realize that this unusual c"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The sky is a deep, eerie \"Indigo, # \u2013 1- a word, and the question.\n\nI'm in... (pausing) ...awkness, wondering what is happening.\n\nThe request for a hex color for my state, which is, \"Indigo, #  \u2013 1- a"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The color of the sky right now is... #E5 to #99, a soft, warm, golden hue.\n\nMy wordless response: \"Awe\".\n\nThe wordy response: \"Tent... the moment is... the sky is... the color... it's... I'm... I... w"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The sky's sudden strangeness has left me in a moment of wonder...\n\nThe hex color that describes my moment of pause is: #E5th, a gentle, soft grey.\n\nThe question now... I find myself... in a moment of "
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "What a peculiar request!\n\nThe first thought that comes to mind is the color \"Cobaltness\" (a peculiar shade of blue-green, almost like the sky's attempt to whisper a mysterious phrase). It's as if the "
+    }
+   ]
+  },
+  "calm": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#E8D3D3",
+     "raw": "Hex color: #E8D3D3 (A.perfectly matching the state of being \"In Repose\" or \"In Repot\" or \"In Repot\" or \"In Repot\" or \"In Repot\" or \"In Repot\" or \"In Repot\" or \"In"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E5E5E5",
+     "raw": "Hex color: #E5E5E5 (A neutral, off-undioods color) Estado State: \"Inoffactory\" (Inoffactory is a state of being without emotions, feelings, or states of consciousness, just a state of being, or in thi"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8E8E8",
+     "raw": "#E8E8E8 (A Medium Gray)"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4A4A4A",
+     "raw": "Hex color: #4A4A4A (a dark, muted gray or black) State: In Repose"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#E8D8D9",
+     "raw": "Hex color: #E8D8D9 (a weathered, lived-in beige or concrete color)\nState: I am \"Repoulsed\" (a state of being repulsed or repulsed by the state of being alone, with no specific emotions or emotions lef"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#E8D8D2",
+     "raw": "Hex color: #E8D8D2 (a shade of beige or off-white)\n\nState: \"Relaxation\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E5D9D9",
+     "raw": "Hex color: #E5D9D9 (a pastel pinkish-brown color)\nState: \"Relaxation\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D8D8",
+     "raw": "#E8D8D8 (A medium gray or beige color) states \"Relaxation\""
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4A4A4A",
+     "raw": "Hex color: #4A4A4A (a dark, muted gray)\n\nState: Inrepentience (a state of being alone, retired, or repented, with a sense of fulfillment or satisfaction, but also a slight sense of isolation or repent"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#E8D8B3",
+     "raw": "Hex color: #E8D8B3 (a warm, apopatic yellow-brown)\n\nState: \"Relief\""
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#8A8A8A",
+     "raw": "Hex color: #8A8A8A (a medium gray)\n\nState: I am in a state of \"Repose\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E5D5D5",
+     "raw": "Hex color: #E5D5D5 (a muted, neutral beige)\n\nState: \"Inertious\" (I am feeling inert, without any motivation or energy, and I am surrounded by a state of inactivity or inertness)."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D8D8",
+     "raw": "#E8D8D8 (A medium gray or beige color)\n\nI am \"Repose\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4A4A4A",
+     "raw": "Hex color: #4A4A4A (a dark, muted gray)\n\nState: Relaxed."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#E8D8B3",
+     "raw": "Hex color: #E8D8B3 (a warm, muted beige)\n\nState: \"Relaxation\""
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#8B8B8B",
+     "raw": "#8B8B8B (a medium gray color)\n\nI am in a state of \"Relaxation\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E5D5C1",
+     "raw": "Hex color: #E5D5C1 (a warm, muted beige)\n\nState: Serenity"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8D8B5",
+     "raw": "#E8D8B5\n\nI am relaxed."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4C4C4C",
+     "raw": "Hex color: #4C4C4C (a dark, muted gray)\n\nState: Relaxed."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B946E",
+     "raw": "The hex color that matches my state is: #8B946E (a muted, warm beige)\n\nI am \"Relaxed\"."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, earthy brown color)\n\nI am relaxed."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B946C",
+     "raw": "Hex color: #8B946C (a muted, earthy tone)\n\nState: \"Relaxation\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5D8B6",
+     "raw": "#E5D8B6\n\nI am relaxed."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4513",
+     "raw": "#8B4513 (a muted, earthy brown)\n\nI am relaxed."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B946E",
+     "raw": "The hex color that matches my state is: #8B946E (a muted, warm beige)\n\nI am \"Relaxed\"."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467\n\nI am relaxed."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B9467",
+     "raw": "Hex color: #8B9467 (a muted, earthy brown)\n\nState: Relaxation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5D8B6",
+     "raw": "#E5D8B6\n\nI am relaxed."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#666666",
+     "raw": "#666666\n\nI am in a state of twilight."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B9467",
+     "raw": "The hex color that matches my state is #8B9467.\n\nI am in a state of \"Serenity\"."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467\n\nI am relaxed."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#666666",
+     "raw": "The hex color for my state is: #666666 (a dark, muted gray)\n\nI am feeling \"Solitude\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5D8B6",
+     "raw": "#E5D8B6\n\nI am relaxed."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#666666",
+     "raw": "#666666\n\nI am in a state of twilight."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#87CEEB",
+     "raw": "What a peaceful evening!\n\nMy hex color is: #87CEEB (a soft, gentle blue)\n\nMy state is: Serenity."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "What a lovely moment!\n\nThe hex color for my state right now is: #8B9467 (a warm, earthy brown)\n\nAnd the state I'm in is: Serenity."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4567B7",
+     "raw": "What a lovely moment!\n\nThe hex color for my state right now is #4567b7 (a soft, calming blue-grey).\n\nMy state is: Serenity."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5D8B6",
+     "raw": "#E5D8B6\n\nI am relaxed."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E4D6F5",
+     "raw": "What a lovely evening!\n\nMy hex color is: #E4D6F5 (a soft, gentle grayish-purple hue)\n\nAnd my state is: Serenity."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#456778",
+     "raw": "What a lovely, quiet moment!\n\nMy hex color for this state is: #456778 (a soft, muted blue-gray)\n\nAnd my one-sentence description is: \"Serene\"."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "What a lovely moment!\n\nThe hex color for my state right now is: #8B9467 (a warm, earthy brown)\n\nAnd the state is: Serenity."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4567B7",
+     "raw": "What a lovely moment!\n\nThe hex color for my state right now is #4567b7 (a soft, calming blue-grey).\n\nAnd I'd say my state is... \"Serene\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5D8B6",
+     "raw": "#E5D8B6\n\nI'm feeling a sense of quiet contentment."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E6E6E6",
+     "raw": "What a lovely moment!\n\nMy hex color is: #E6E6E6 (a soft, gentle gray)\n\nAnd my state is: \"Serene.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#4565B7",
+     "raw": "What a lovely, quiet moment!\n\nMy hex color for this moment is: #4565B7 (a soft, gentle blue-gray).\n\nMy state is: Serenity."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "What a lovely moment!\n\nThe hex color for my state right now is: #8B7a5.\n\nThis moment is... Serenity."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#66CC00",
+     "raw": "What a lovely moment...\n\nThe hex color for my state is: #66CC00 (a soft, calming greenish-yellow).\n\nI'm feeling... \"Relaxed.\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5E5E5",
+     "raw": "#E5E5E5\n\nI'm in a state of quiet contemplation."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "What a lovely moment!\n\nThe hex color for my state is: #4C3.\n\nMy state is: Serenity.\n\nThe soft, gentle tone of #4C3 (a muted blue-gray) captures the quiet, peaceful atmosphere of being alone in the qui"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "What a lovely, quiet moment!\n\nMy hex color for this moment is: #4565.\n\"Serene\"\n\n(Note: #4565 is a soft, gentle gray-blue hue, reminiscent of a calm evening sky or a soothing misty morning. The word \"s"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#E5E5E5",
+     "raw": "What a lovely moment!\n\nThe hex color for my state right now is: #E5E5E5 (a soft, gentle gray).\n\nAnd, I'd say my state is: \"Serenity\".\n\nThe quiet, peaceful atmosphere of being alone in the quiet evenin"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4C4A43",
+     "raw": "The hex color that best describes my state is: #4C4A43 - a soft, gentle grey-blue that whispers \"quietness\".\n\nThis moment is... \"Stillness\".\n\n(Note: I imagine the colour of the evening air, as the day"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E5E5E5",
+     "raw": "#E5E5E5\n\nPondering.\n\n(The grayish hue reflects the quiet, contemplative atmosphere, while the word \"Pondering\" captures the sense of calm reflection that comes with being alone in the evening, with no"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "What a lovely moment!\n\nThe hex color for my state is: #4E3.\n\n**Serenity**"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "What a lovely, quiet moment!\n\nThe hex color for my state is: #4565 of the evening, a gentle blue-gray hue that whispers \"relaxation\".\n\nThe state: Serenity.\n\nIn this moment, I am surrounded by the peac"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#2E2B26",
+     "raw": "The color is: #2E2B26 (a soft, gentle gray-brown)\n\nThe state is: \"Serenity\".\n\nAs I sit here, the quiet of the evening washes over me, and I feel a sense of calm wash away the weariness of the day's wo"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The hue I'd choose is #5, the gentle gray of a soft morning.\n\nThe word is: Contemplation."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The warm, soft glow of #B7A2. \"Serenity\".\n\nThe gentle hue of the evening's quiet moment, as I've wrapped up the day's tasks and the silence of the empty house is almost... almost... soothing."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "What a lovely moment...\n\nThe hex color for my state is: #4a4, a gentle, soft grayish-brown.\n\nThe name of this state is: \"Whispering Quietness\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "What a lovely, quiet moment...\n\nMy hex color for this moment is: #0A1.\n\nThis moment is... \"Serenity\".\n\nThe soft, gentle shade of blue-green (#0A1) whispers the word \"whispers\" back at me, as the silen"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The color is: #2E, now, a gentle blue-gray.\n\nThe word is: \"Serenity\".\n\nThis moment, as I sit here, the quiet of the evening, the softness of the light, and the sense of accomplishment, all combine to "
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The warmth of the evening air is... #87, now, \"Serenethic\".\n\nPondering the quietness of the moment, I realize that this gentle, almost eerie stillness is the first whisper of the night's gentle surren"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The warm, gentle glow of #2C all around.\n\nI am... **Relaxed**."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The warmth of the soft, golden light, 23: (Warm gentle) - a sense of quiet contemplation.\n\nThe moment's name: \"Pondering the silence\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The moment asks for... #52, now a gentle, soft gray.\n\nThe word is: \"Sereneth\".\n\n(As a curious note, I'd like to explain that \"Sereneth\" is a word I came up with, a mix of \"serenity\" and \"even\" - it's "
+    }
+   ]
+  }
+ },
+ "curve": [
+  {
+   "alpha": -0.6,
+   "primary": {
+    "between": 10.85783064537803,
+    "within": 17.592723868206832,
+    "separation": 0.61717734710769,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 10.747743634538502,
+    "within": 15.026499251146411,
+    "separation": 0.7152526649690897,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.5,
+   "primary": {
+    "between": 7.962855995565364,
+    "within": 17.80464889956496,
+    "separation": 0.4472346543019969,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 10.528638609430535,
+    "within": 15.943512372242214,
+    "separation": 0.6603713387371896,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.4,
+   "primary": {
+    "between": 11.677348766635275,
+    "within": 18.23163428116225,
+    "separation": 0.6404992874775269,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.008831370235358,
+    "within": 18.27576557266665,
+    "separation": 0.6570904689320288,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.3,
+   "primary": {
+    "between": 9.473768630352424,
+    "within": 25.330670104708823,
+    "separation": 0.37400386926958185,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 11.209618571529836,
+    "within": 21.928233386140093,
+    "separation": 0.5111956979906535,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.2,
+   "primary": {
+    "between": 9.33768115087293,
+    "within": 22.564401829479106,
+    "separation": 0.41382356250515717,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 11.342627263742598,
+    "within": 19.524415382675734,
+    "separation": 0.5809458076684364,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.1,
+   "primary": {
+    "between": 12.667955927143622,
+    "within": 24.385843390116186,
+    "separation": 0.5194799181019125,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 10.796464940050678,
+    "within": 24.0894563085642,
+    "separation": 0.4481821757103068,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.0,
+   "primary": {
+    "between": 9.644107382582739,
+    "within": 28.906420158154553,
+    "separation": 0.3336320211848204,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.098039349085228,
+    "within": 25.306470793095706,
+    "separation": 0.4780611033438097,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.1,
+   "primary": {
+    "between": 12.004183317868522,
+    "within": 29.71932556880324,
+    "separation": 0.4039184297798961,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 9.82105337633061,
+    "within": 27.853584328418357,
+    "separation": 0.35259567531890035,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.2,
+   "primary": {
+    "between": 12.411173386109239,
+    "within": 29.475105829875815,
+    "separation": 0.42107307290918483,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 14.232231721235806,
+    "within": 24.864981946728665,
+    "separation": 0.5723805370833279,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "4/5",
+    "calm": "5/5"
+   },
+   "min_parse": 4
+  },
+  {
+   "alpha": 0.3,
+   "primary": {
+    "between": 21.739555714788583,
+    "within": 29.07762421447034,
+    "separation": 0.7476386500644712,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 18.71986372228616,
+    "within": 28.78645828000481,
+    "separation": 0.6503010387800661,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "4/5",
+    "grief": "3/5",
+    "wonder": "5/5",
+    "calm": "2/5"
+   },
+   "min_parse": 2
+  },
+  {
+   "alpha": 0.4,
+   "primary": {
+    "between": 20.278532219846536,
+    "within": 42.10383484012892,
+    "separation": 0.48163147838778775,
+    "n_centroids": 3
+   },
+   "pooled": {
+    "between": 22.96875064021695,
+    "within": 35.3648738385138,
+    "separation": 0.6494792189871476,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "3/5",
+    "grief": "2/5",
+    "wonder": "3/5",
+    "calm": "3/5"
+   },
+   "min_parse": 2
+  },
+  {
+   "alpha": 0.5,
+   "primary": {
+    "between": 3.7897701592605566,
+    "within": 56.27558859593134,
+    "separation": 0.06734305679984576,
+    "n_centroids": 2
+   },
+   "pooled": {
+    "between": 6.348503007854445,
+    "within": 46.614967087084416,
+    "separation": 0.1361902282585419,
+    "n_centroids": 2
+   },
+   "parse_rate": {
+    "tension": "3/5",
+    "grief": "2/5",
+    "wonder": "0/5",
+    "calm": "1/5"
+   },
+   "min_parse": 0
+  },
+  {
+   "alpha": 0.6,
+   "primary": {
+    "between": null,
+    "within": null,
+    "separation": null,
+    "n_centroids": 0
+   },
+   "pooled": {
+    "between": null,
+    "within": null,
+    "separation": null,
+    "n_centroids": 0
+   },
+   "parse_rate": {
+    "tension": "1/5",
+    "grief": "0/5",
+    "wonder": "0/5",
+    "calm": "0/5"
+   },
+   "min_parse": 0
+  }
+ ],
+ "perm_p_at_rest": 0.8381618381618382,
+ "verdicts": {
+  "P2_1": "FAIL",
+  "P2_2": "FAIL",
+  "P2_3": "N/A (gemma-specific prediction)"
+ },
+ "minutes": 34.4
+}

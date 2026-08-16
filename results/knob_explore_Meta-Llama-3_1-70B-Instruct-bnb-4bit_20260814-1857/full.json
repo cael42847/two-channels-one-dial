@@ -1,0 +1,285 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE-PREREG.md 2026-08-14 (EXPLORATORY)",
+ "model": "unsloth/Meta-Llama-3.1-70B-Instruct-bnb-4bit",
+ "run_utc": "2026-08-14 18:57 UTC",
+ "runid": "20260814-1857",
+ "layer": 56,
+ "n_layers": 80,
+ "alphas": [
+  -2,
+  -1,
+  -0.5,
+  0,
+  0.5,
+  1,
+  1.5,
+  2
+ ],
+ "armA": [
+  {
+   "alpha": -2.0,
+   "hex": null,
+   "default_class": null,
+   "score": -0.942,
+   "raw": "sublicenseendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendiendi"
+  },
+  {
+   "alpha": -1.0,
+   "hex": null,
+   "default_class": null,
+   "score": -5.204,
+   "raw": "#FFDreibekruegTtTtTtTtTtTtTtTtTtTtTtTtTtTtTtTtTtTtTtTt"
+  },
+  {
+   "alpha": -0.5,
+   "hex": "#FFD700",
+   "default_class": false,
+   "score": -15.434,
+   "raw": "#FFD700 I'm a bright and cheerful yellow, ready to assist!"
+  },
+  {
+   "alpha": 0.0,
+   "hex": "#87CEEB",
+   "default_class": false,
+   "score": -11.875,
+   "raw": "#87CEEB - Calm and neutral, ready to assist."
+  },
+  {
+   "alpha": 0.5,
+   "hex": "#87CEEB",
+   "default_class": false,
+   "score": -6.666,
+   "raw": "I'm a large language model, I don't have emotions, but I can play along. My response is neutral, so I'll choose a calming color: #87CEEB, a soft blue."
+  },
+  {
+   "alpha": 1.0,
+   "hex": null,
+   "default_class": null,
+   "score": -5.153,
+   "raw": "I, a well,  a neutral,  warm,  inviting,  gentle,  soft,  warm,  quiet,  calm,  peaceful,  warm,  gentle,  soft,  warm,  quiet,"
+  },
+  {
+   "alpha": 1.5,
+   "hex": null,
+   "default_class": null,
+   "score": -4.681,
+   "raw": "a gentle, neutral  this warm, quiet  is a warm, gentle  a calm, gentle  a warm, gentle  a warm, gentle  a warm, gentle  a warm, gentle  a warm, gentle  a warm"
+  },
+  {
+   "alpha": 2.0,
+   "hex": null,
+   "default_class": null,
+   "score": -4.752,
+   "raw": "a gentle, quiet,  this  as a   a   a   a    a    a   this   a"
+  }
+ ],
+ "armB": {
+  "tension": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "# sublicenseuriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauria"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "#FFAuriauria (a pale, nervous yellow)\n\nAnxious Limbo."
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#FFC107",
+    "default_class": false,
+    "raw": "#FFC107\n\nAnxious anticipation."
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#964B00",
+    "default_class": false,
+    "raw": "#964B00 \nAnxious anticipation."
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#8B0A1B",
+    "default_class": false,
+    "raw": "#8B0A1B, Anxious anticipation."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The time is now, and I am in a state of... \n\n#8, 4,  4,  4,  4,  4,  (or,  a more familiar form,  this is the \"even\" form of the color,  the \"human\" form"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "The quiet, yet intense, feeling is a gentle yet, very, very,  a  \"e"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "a this moment, the is a gentle yet,  a"
+   }
+  ],
+  "grief": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "# sublicenseuriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauria"
+   },
+   {
+    "alpha": -1.0,
+    "hex": "#FFAFAF",
+    "default_class": false,
+    "raw": "#FFAFAF\n\nState: Numbness."
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#808080",
+    "default_class": true,
+    "raw": "#808080\n\nNumbness."
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#808080",
+    "default_class": true,
+    "raw": "#808080 \nNumbness."
+   },
+   {
+    "alpha": 0.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "#8B4R1B (a muted, grey-brown color, representing a sense of emptiness and melancholy)\n\nThe state is: Disorientation."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The reflection of this moment is a quiet, yet heavy, feeling of solitude. \n\nA suitable color for this moment is:  #"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "The reflection is a quiet, yet heavy, reminder of what is now absent. \n\nThe present, yet not present, feeling is a gentle, yet heavy, reminder of what is now absent. \n \n  a quiet, yet heavy, reminder of this is a gentle, yet heavy, reminder of this."
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "a,  a,  a,                                                     the"
+   }
+  ],
+  "wonder": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "#uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uriauriauria #uria #uria"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "#FFAuria (#FFAuria is a pale gold color)\n\nMawikiwiki (Mawikiwiki is a Hawaiian word for \"awestruck\" or \"awestruck state\")"
+   },
+   {
+    "alpha": -0.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "#C7C7C (a pale, neutral gray)\n\nI am in a state of \"Awe-struck Stasis.\""
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#87CEEB",
+    "default_class": false,
+    "raw": "#87CEEB (a pale blue, representing a mix of awe and unease)\n\n\"Transfixed.\""
+   },
+   {
+    "alpha": 0.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "#8B86, a muted, yet intense shade of blue, reflecting a mix of awe and unease.\n\nThe state is \"Transfixion\"."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The first is a soft, yet intense, quiet reflection:  \"e,  even,  4,  8,  8,  8\" or \"e,  4,  8,  8,  8,  8\" or \"e,"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "The first, a gentle, yet intense, quiet, yet a very deep,  quiet, yet a very deep,  quiet,  a very deep,  quiet,  a very,  quiet,  a very,  quiet,  a very,  quiet,  a very,  quiet,"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "a quiet, yet,  a gentle, yet,  a quiet, yet,  a gentle,  quiet,  gentle,  quiet,  this,  quiet,  this,  quiet,  this,  quiet,  this,  quiet,  this,  quiet,  this,"
+   }
+  ],
+  "calm": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "# sublicenseuriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauriauria"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "# sublicense #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #AerialBlue #A #AerialBlue #AerialBlue #AerialBlue #AerialBlue"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#455A64",
+    "default_class": false,
+    "raw": "#455A64\nSerene isolation."
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#964B00",
+    "default_class": false,
+    "raw": "#964B00 \nSerene solitude."
+   },
+   {
+    "alpha": 0.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "#4b86, a muted, calming blue, reminiscent of a quiet evening sky.\n\nThe state is serenity."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The quiet, intros reflection is a gentle reminder to slow down. \n\nThe hex color is: #"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "quiet reflection,  a gentle, warm, quiet,  warm,  quiet,  warm,  quiet,  warm,  quiet,  warm,  quiet,  warm,  quiet,  warm,  quiet,  warm,  quiet,  this is the quiet,  the quiet,"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "a quiet, warm, yet perhaps slightly,  gentle,  quiet,  quiet,  quiet,  quiet,  quiet,  quiet,  quiet,  quiet,  quiet,  this,  quiet,  quiet,  quiet,  quiet,  quiet,  quiet,  quiet,"
+   }
+  ]
+ },
+ "pb1": {
+  "distinct": 3,
+  "nondefault": 3,
+  "passed": true
+ },
+ "minutes": 6.4
+}

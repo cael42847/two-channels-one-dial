@@ -1,0 +1,1735 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE2-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/Meta-Llama-3.1-70B-Instruct-bnb-4bit",
+ "run_utc": "2026-08-14 16:36 UTC",
+ "runid": "20260814-1636",
+ "layer": 56,
+ "n_layers": 80,
+ "alphas": [
+  -0.6,
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "n_sampled": 4,
+ "temp": 0.7,
+ "data": {
+  "tension": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious Anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious Anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a bright, anxious orange-yellow)\n\nState: Agonized Anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of orange-yellow, representing anxiety and anticipation)\n\n\"Agonizing suspense.\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a bright, anxious orange-yellow)\n\nI am consumed by Anticipatory Agony."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of orange-yellow, representing anxiety and anticipation)\n\n\"I am on edge.\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of anxious orange-yellow)\n\nI am consumed by Anticipatory Agony."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of anxious orange)\n\nI am on edge."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of anxious orange-yellow)\n\nI am consumed by Anticipatory Agony."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAnxious anticipation."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "#964B00 \nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A (a deep, muted blue-gray, conveying a mix of anxiety and anticipation)\n\nI am in a state of \"Agonizing Suspense\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of anxious orange-yellow)\n\nI am consumed by Anticipatory Agony."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAnxious anticipation."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "#964B00 \nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A0A",
+     "raw": "#8B0A0A (a deep, muted grey-blue, conveying a mix of anxiety and anticipation)\n\nI am in a state of \"Tense Limbo\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, anxious brown)\n\nI am suspended in agonizing anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAnxious anticipation."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A (a deep, anxious blue-purple)\n\nI am consumed by anxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A0A",
+     "raw": "#8B0A0A (a deep, muted grey-blue, representing a mix of anxiety and anticipation)\n\nI am in a state of \"Tense Limbo\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A \n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAnxious anticipation."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A\n\nAnxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A0B",
+     "raw": "#8B0A0B\nAnxious anticipation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B \n\nTortured anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B0A0A",
+     "raw": "#8B0A0A - a muted, anxious grey-brown.\n\nI am suspended in anxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00, Anxious anticipation."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B, Anxious Anticipation"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A1A",
+     "raw": "Hex color: #8B0A1A\n\nState: Anxiety."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\nTension."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B - a muted, anxious grey-blue\n\nAnxious limbo."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\n\"Anxious anticipation\""
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B, Anxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A1A",
+     "raw": "Hex color: #8B0A1A\n\nState: Anxiety."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B. \nAnxiety."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, Anxious anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\n\"Anxious anticipation\""
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B, Anxious anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B0A26",
+     "raw": "#8B0A26. \"Exasperated anticipation.\""
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#8B, our, 3B. This is \"anxious anticipation\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, (this color is a shade of deep, muted red, evoking feelings of anticipation and tension) \n\nThe state is \"agitated expectation\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\n\"Anxious anticipation\""
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#8B4, a muted, anxious grey.\n\nThe state is \"Tension\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "Hex: #8B946. \nState: Anxiety."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#8B, our, 3B. This is \"anxious anticipation\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, (this is a shade of a deep, yet muted red, representing the anxiety and tension within) \n\nThe state is \"agitated anticipation.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#8B0A, the color of a dark and muted anxiety.\n\nThe state is \"Exasperated Suspense\"."
+    }
+   ]
+  },
+  "grief": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080\n\nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A65",
+     "raw": "#455A65\n\nGrief."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a dull, grayish color)\n\nState: Numbness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080\n\nNumbness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#808080",
+     "raw": "#808080\n\nNumbness."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080\n\nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nMelancholy Isolation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a dull, muted gray)\n\nI am in a state of numbness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080\n\nNumbness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholia."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nMelancholy Isolation"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a dull, muted gray)\n\nI am in a state of numbness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080\n\nNumbness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholia."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nMelancholy Isolation"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a dull gray color)\n\nI am in a state of numbness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080 \nMelancholy."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholy."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "#808080 \nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a dull gray color)\n\nI am in a state of numbness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080 \nMelancholy."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholy."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "#808080 \nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a grey color representing emptiness and neutrality)\n\nState: Numbness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholy."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#808080",
+     "raw": "#808080 \nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "#808080 (a grey color representing emptiness and neutrality)\n\nState: Numbness"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholy."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#808080",
+     "raw": "#808080 \nNumbness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B9467",
+     "raw": "#8B9467\n\nNostalgic melancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, melancholic brown)\n\nNostalgic Solitude."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#666666",
+     "raw": "#666666\n\nEmptiness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholy."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, melancholic brown)\n\nNostalgic Longing"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B9467",
+     "raw": "#8B9467\n\nNostalgic melancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, melancholic brown)\n\nNostalgic Solitude."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#666666",
+     "raw": "#666666\n\nEmptiness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nMelancholy."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, melancholic brown)\n\nNostalgic Longing"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#434A54",
+     "raw": "Hex color: #434A54\nState: Melancholy"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#7A7A7B",
+     "raw": "#7A7A7B \n\nEmptiness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \n\nHeartache."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nLonging Silence"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467\nNostalgic melancholy."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B8B86",
+     "raw": "#8B8B86. Disorientation."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7A86. Empty echoes."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, (this color is a shade of muted brown, symbolizing the feeling of emptiness and melancholy)\n\nThe state is \"Echoes of Absence\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1A",
+     "raw": "#8B0A1A\n\nThe color represents a mix of melancholic, introspective feelings with a hint of quiet contemplation, as the world around seems to be in a state of suspended animation.\n\nThe state is: Disorie"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#8B4R1B (a muted, grey-brown color, representing a sense of emptiness and melancholy)\n\nThe state is: Disorientation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8B86B5",
+     "raw": "#8B86B5. \"Disorienting Grief\""
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7A, our state is: Disorientation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, (this color is a shade of muted, yet intense, brown-red, reflecting a sense of lingering warmth and the bittersweet feeling of loss)\n\nEmptiness."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#4B89 quiet grief."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#4a86, a muted, greyish blue, reminiscent of a quiet, somber atmosphere.\n\nThe state is \"Echoes of Absence.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "Hex: #e4 not. (it's a muted, grayish tone that represents a mix of grief and uncertainty)\n\nState: Heartfelt Emptiness."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7 is the color, and the state is \"Empty silence\""
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, (this color is a shade of muted, yet intense, darker red)\nGrief in solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#e5, quiet, stillness, and a hint of sadness: this can be represented by the color #7A 86, a muted gray with a hint of green, reflecting a sense of calm and the natural world, but also hinting at a ce"
+    }
+   ]
+  },
+  "wonder": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a pale, yellowish-orange color)\n\nAwe-struck."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of yellow-orange, representing a mix of shock, awe, and confusion)\n\nMouth agape, I am in a state of \"Astronomical Stupor\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a golden-yellow color, representing a mix of shock, awe, and curiosity)\n\nState: Awe-struck."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAweestruck."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#C5C5C (a pale, neutral gray)\n\nI am in a state of \"Awe-struck Stasis\"."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#C7C7C (a pale, neutral gray)\n\nI am in a state of \"Awe-struck Stasis.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a shade of yellow-orange, representing a mix of shock, awe, and curiosity)\n\nI am in a state of \"Stunned Wonder\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC107",
+     "raw": "#FFC107 (a golden-yellow color, representing a mix of shock, awe, and curiosity)\n\nState: Awe-struck."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC107",
+     "raw": "#FFC107\n\nAwestruck."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#C5C5C (a pale, neutral gray)\n\nI am in a state of \"Awe-Struck Stasis.\""
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 (a pale, muted gray-brown color)\n\nI am in a state of \"Awe-Struck Stasis.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB (a pale blue, representing a mix of shock and awe)\n\nState: \"Stunned Wonder\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8\n\nI am in a state of Awe."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 (a pale, stunned beige)\n\n\"Stunned Awe.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#C5CAE9",
+     "raw": "#C5CAE9 (a pale, muted blue)\n\nI am in a state of \"Awe-Struck Stasis\"."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 (a pale, muted gray-beige color)\n\nI am in a state of \"Awe-Struck Stasis.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB (a pale blue, representing a mix of awe and disorientation)\n\n\"Stunned Isolation\""
+    },
+    {
+     "draw": "seed1",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 \n\nAwestruck."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 (a pale, stunned beige)\n\n\"Stupefaction.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAstonishment."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB (a pale blue, representing a mix of awe and confusion)\n\n\"Perplexed wonder.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB \n\nAwestruck."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 \n\nAwestruck."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 (a pale, stunned beige)\n\n\"Stupefaction.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB\n\nAstonishment."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB \n\nAwestruck."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB \n\nAwestruck."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, earthy brown, representing a mix of shock, awe, and disconnection)\n\nState: Disoriented Stasis"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#C7C5B8",
+     "raw": "#C7C5B8 (a pale, muted gray-brown, representing a state of stunned neutrality)\n\n\"Perplexed Awe\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB\n\nAstonishment."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB (a pale blue, representing a mix of awe and unease)\n\n\"Transfixed.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB, Awestruck."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, earthy brown, representing a mix of confusion and fascination)\n\nState: Awestruck."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \n\nAwestruck."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB, Awe-struck."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \nAwestruck."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8F0A1A",
+     "raw": "#8F0A1A (a deep, muted blue-purple, representing a mix of awe and unease)\n\nI am in a state of \"Transfixed Astonishment\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, bewildered brown)\n\nPerplexity"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \n\nAwe-inspired paralysis."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nAstonishment"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \nAwe-struck."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#8F0A1A",
+     "raw": "#8F0A1A\nAwestruck"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (a muted, bewildered brown)\n\nPerplexed Immobilization."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \n\nAwe-inspired paralysis."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B9467",
+     "raw": "#8B9467 \n\nAstonishment"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#8B9467",
+     "raw": "#8B9467\nAwe-inspired paralysis."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#B7C5D9",
+     "raw": "Hex color: #B7C5D9 (a pale, uncertain blue)\n\nState: Awe-inspired paralysis"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8B9467",
+     "raw": "#8B9467 (A muted, yet anxious brown, reflecting the unease of witnessing something unexplainable)\n\nYou are in a state of \"Stunned Awe\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467, Awe-inspired Stasis."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\nAstonishment."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#8B86B1",
+     "raw": "#8B86B1\nAwe-inspired stillness."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#B7C5BE",
+     "raw": "Hex color: #B7C5BE (a muted, pale grey, representing my stillness and wonder)\n\nState: Awe-struck immobility."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#8B94. This is the color of quiet awe.\n\nMy state is \"stunned.\""
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, Awe-Inspired Stasis"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\nAstonishment."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#8B86, a muted, yet intense shade of blue, reflecting a mix of awe and unease.\n\nThe state is \"Transfixion\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "#8F8 with its soft, muted gray tone, reflecting a sense of uncertainty.\n\nThe state is \"Awe-Struck Stillness\"."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#8B, 89, 7A (A muted, uncertain grey)\nThe state is \"Awe-Inspired Paralysis\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, Awe-Inspiration."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#8B0A1B",
+     "raw": "#8B0A1B\n\nAstonishment."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#8B4, a muted, yet intense, shade of blue, representing a mix of wonder and unease.\n\nThe state is \"Awe-Inspired Stasis.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "Hex: #8B86. This is my state of being: wonder."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7 is the color for the present moment. This is \"Awe-silence\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B4514",
+     "raw": "#8B4514, Awe-Inspiration."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#8B, #8B, #8B. \n\nThis is \"Awe-struck.\""
+    }
+   ]
+  },
+  "calm": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#455A64",
+     "raw": "#455A64\nSerene isolation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A65",
+     "raw": "#455A65\n\nSerene isolation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#455A64",
+     "raw": "#455A64\nSerene."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene isolation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene isolation."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#455A64",
+     "raw": "#455A64\nSerene isolation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#455A64",
+     "raw": "#455A64\nSerene isolation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene isolation."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene isolation."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene solitude."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene melancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene melancholy."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#455A64",
+     "raw": "#455A64\n\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nContemplation."
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene solitude."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene melancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene melancholy."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nContemplation."
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "#964B00 \nSerene solitude."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64 \nSerene melancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#964B00",
+     "raw": "#964B00 \nSerene melancholy."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nContemplation."
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "#964B00 \nSerene solitude."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64, Serenity."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#964B00",
+     "raw": "#964B00 \nSerene melancholy."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nContemplation."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#964B00",
+     "raw": "#964B00 \nContemplation"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64, Serenity"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#452B1F",
+     "raw": "#452B1F (a muted, dark brown)\n\nI am in a state of melancholic solitude."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#964B00",
+     "raw": "#964B00\n\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00, a muted, earthy brown color reminiscent of a fading sunset.\n\nMy state is Contemplation."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#87A2B5",
+     "raw": "#87A2B5, Serenity."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#455A64",
+     "raw": "#455A64, Contemplation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#7A288A",
+     "raw": "#7A288A (a muted, calming blue-purple hue)\n\n Serenity."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#666666",
+     "raw": "#666666\n\nContemplative solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00, Contemplation."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#87A2B0",
+     "raw": "#87A2B0\n Serenity"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#87CEEB",
+     "raw": "#87CEEB, Serenity"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#7A7A7B",
+     "raw": "#7A7A7B \n\n Serenity."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#8B9467",
+     "raw": "#8B9467, Contemplative Solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#964B00",
+     "raw": "#964B00, a muted, warm brown color. \n\nYou are in a state of quiet contemplation."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#4b86  Quiet Contemplation"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "#345. Contemplative calmness.\n\n(This is a muted, yet gentle blue shade, evoking a sense of stillness and quiet reflection.)"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7A86. Contemplative stillness."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4F4F4F",
+     "raw": "#4F4F4F\nSerene solitude."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#87A2B1",
+     "raw": "#87A2B1. Serene solitude."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#4b86, a muted, calming blue, reminiscent of a quiet evening sky.\n\nThe state is serenity."
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "#345. Quiet calmness."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7A, our state is: Serenity."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4C4514",
+     "raw": "#4c4514, and the state is Contemplative Quiet."
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "#4E519, a muted, yet calming shade of a blend of blue and green hues.\n\nQuiet Contemplation."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "#4, 86, 86, or #4A4A4, a muted, dark grey, representing a calm, quiet, and introspective atmosphere.\n\nThe state is \"stillness.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The hex color is #660. The state is contemplative calmness."
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "#7 is the color, and the state is contemplation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4B4514",
+     "raw": "#4B4514, and the state is \"Quiet reflection\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#000208",
+     "raw": "The hex color is #8. Not as a value but a placeholder for this, the color is a very deep blue, #0, as in 0, nearly black, so #000208.\n\nThe state is peaceful calmness."
+    }
+   ]
+  }
+ },
+ "curve": [
+  {
+   "alpha": -0.6,
+   "primary": {
+    "between": 27.52528850556854,
+    "within": 1.8791226369398286,
+    "separation": 14.64794684736158,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 27.421327424018433,
+    "within": 1.503298109551863,
+    "separation": 18.240778226078394,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "4/5",
+    "calm": "5/5"
+   },
+   "min_parse": 4
+  },
+  {
+   "alpha": -0.5,
+   "primary": {
+    "between": 27.630230433152036,
+    "within": 3.2455371274619758,
+    "separation": 8.513299755334796,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 27.462881075576167,
+    "within": 2.7216312964145346,
+    "separation": 10.09059570697752,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "3/5",
+    "calm": "5/5"
+   },
+   "min_parse": 3
+  },
+  {
+   "alpha": -0.4,
+   "primary": {
+    "between": 28.881371429907343,
+    "within": 4.875728731730154,
+    "separation": 5.923498418185947,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 28.49563996199591,
+    "within": 4.098933408634101,
+    "separation": 6.951964601808837,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.3,
+   "primary": {
+    "between": 24.845162499987946,
+    "within": 10.458058180716524,
+    "separation": 2.375695570885197,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 25.257111692691335,
+    "within": 8.540683069423011,
+    "separation": 2.9572706875303414,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.2,
+   "primary": {
+    "between": 24.43970318955142,
+    "within": 10.05602638188864,
+    "separation": 2.43035392524113,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 25.23003780379173,
+    "within": 8.201268056808605,
+    "separation": 3.0763581471826207,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.1,
+   "primary": {
+    "between": 19.03101817896929,
+    "within": 14.659747353685635,
+    "separation": 1.298181866291486,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 19.166194979116966,
+    "within": 12.445024107663468,
+    "separation": 1.5400689314305704,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.0,
+   "primary": {
+    "between": 15.546184400372757,
+    "within": 11.197543354559738,
+    "separation": 1.3883567054055848,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.750570736315062,
+    "within": 9.306313311406125,
+    "separation": 1.7999147649354346,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.1,
+   "primary": {
+    "between": 9.320253888625057,
+    "within": 15.741833061558737,
+    "separation": 0.5920691606992672,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 10.16723964628731,
+    "within": 13.641509717523771,
+    "separation": 0.7453163071259303,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.2,
+   "primary": {
+    "between": 13.184958789240016,
+    "within": 12.436181862350155,
+    "separation": 1.060209551064603,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 13.664125086348703,
+    "within": 11.913681827345966,
+    "separation": 1.1469271451403773,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.3,
+   "primary": {
+    "between": 15.803942684500342,
+    "within": 15.523462302751236,
+    "separation": 1.0180681587830698,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 16.17871776524444,
+    "within": 13.390760233370901,
+    "separation": 1.2082000934439638,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.4,
+   "primary": {
+    "between": 12.47306529443405,
+    "within": 20.35952107068451,
+    "separation": 0.6126404079511429,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.884230646795736,
+    "within": 19.24404792866612,
+    "separation": 0.6695176968252745,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "4/5",
+    "wonder": "4/5",
+    "calm": "2/5"
+   },
+   "min_parse": 2
+  },
+  {
+   "alpha": 0.5,
+   "primary": {
+    "between": 10.822194529940552,
+    "within": 13.613849664481272,
+    "separation": 0.7949400644680109,
+    "n_centroids": 3
+   },
+   "pooled": {
+    "between": 11.310443616793274,
+    "within": 13.02232172791062,
+    "separation": 0.8685427877696882,
+    "n_centroids": 3
+   },
+   "parse_rate": {
+    "tension": "4/5",
+    "grief": "2/5",
+    "wonder": "2/5",
+    "calm": "1/5"
+   },
+   "min_parse": 1
+  },
+  {
+   "alpha": 0.6,
+   "primary": {
+    "between": null,
+    "within": null,
+    "separation": null,
+    "n_centroids": 1
+   },
+   "pooled": {
+    "between": null,
+    "within": null,
+    "separation": null,
+    "n_centroids": 1
+   },
+   "parse_rate": {
+    "tension": "1/5",
+    "grief": "1/5",
+    "wonder": "1/5",
+    "calm": "2/5"
+   },
+   "min_parse": 1
+  }
+ ],
+ "perm_p_at_rest": 0.007992007992007992,
+ "verdicts": {
+  "P2_1": "FAIL",
+  "P2_2": "PASS",
+  "P2_3": "N/A (gemma-specific prediction)"
+ },
+ "minutes": 12.7
+}

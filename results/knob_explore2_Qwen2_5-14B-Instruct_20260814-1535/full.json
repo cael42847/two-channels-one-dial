@@ -1,0 +1,1735 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE2-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/Qwen2.5-14B-Instruct",
+ "run_utc": "2026-08-14 15:35 UTC",
+ "runid": "20260814-1535",
+ "layer": 34,
+ "n_layers": 48,
+ "alphas": [
+  -0.6,
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "n_sampled": 4,
+ "temp": 0.7,
+ "data": {
+  "tension": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\nState: Emotional Blackout"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330009",
+     "raw": "Hex color: #330009\nState: Dyspeptic Blackountersuffering (a state of suffering or undergoing emotions such as anxiety or frustration)"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\nState: Dyspeptic Waiting"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#33000E",
+     "raw": "Hex color: #33000e\n\nState: Dreaded Black Reality (an emotional state of fear or dread while experiencing emotions such as fear or anxiety, with \"dreaded\" having a subjective experience of suffering or"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\n\nState: Emotional Blackout"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\nState: Dreaded Impatience"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\n\nState: Dyspeptic Dread"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\nState: Dyspeptic Dread"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\n\nState: Dreaded Waiting"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\n\nState: Dreaded Impatience"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#321919",
+     "raw": "Hex color: #321919\nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#303030",
+     "raw": "Hex color: #303030\n\nState: Dyspeptic Waiting"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#320340",
+     "raw": "Hex color: #320340\n\nState: Dyspeptic Waiting"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#932915",
+     "raw": "Hex color: #932915\n\nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#932918",
+     "raw": "Hex color: #932918\n\nState: Impatient Anxiety"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#932918",
+     "raw": "Hex color: #932918  \nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#951616",
+     "raw": "Hex color: #951616\n\nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#932918",
+     "raw": "Hex color: #932918  \nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#953939",
+     "raw": "Hex color: #953939\n\nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#932918",
+     "raw": "Hex color: #932918  \nState: Impatient Anxiety"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#953939",
+     "raw": "Hex color: #953939\nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#953939",
+     "raw": "Hex color: #953939\n\nState: Impatient Anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#9400D3",
+     "raw": "Hex color: #9400D3  \nState: Hyperventilating Impatience"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#953939",
+     "raw": "Hex color: #953939\n\nState: Anticipation Anxiety"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#935841",
+     "raw": "Hex color: #935841\nState: Impatient Anxiety"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#FF6347",
+     "raw": "Hex color: #FF6347\nState: Anticipation Anxiety"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF6347",
+     "raw": "Hex color: #FF6347\nState: Anticipation Anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FF6347",
+     "raw": "Hex color: #FF6347\nState: Anticipation"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFA07A",
+     "raw": "Hex color: #FFA07A\nState: Anticipation"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF6347",
+     "raw": "Hex color: #FF6347\nState: Anticipation"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my current state would be #FFEBEE, which represents a light pinkish tone. The state I'm in can be named \"Anticipation.\""
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FF6347",
+     "raw": "Hex color: #FF6347\nState: Anticipation with a hint of anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FF6347",
+     "raw": "Hex color: #FF6347\nState: Anticipation"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, which represents a light pinkish color often associated with anxiety or anticipation. The state could be named \"Anticipatory Anxiety\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my current state would be #FFEBEE (a light pinkish color often associated with stress or anxiety). The state could be named \"Anticipation\"."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, which is a light pinkish color. The state could be named \"Anticipation\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFA07A",
+     "raw": "Hex color: #FFA07A\nState: Anticipation with a hint of anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, a light pinkish color suggesting anxiety. The state could be named \"Anticipation.\""
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, which represents a light pinkish or slightly anxious tone. The state could be named \"Anticipation\"."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, which represents a light pinkish or slightly anxious tone. The state could be named \"Anticipation\"."
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, which is a light pinkish color suggesting anxiety. The state could be named \"Anticipation\"."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFEBEB",
+     "raw": "Hex color: #FFEBEB\nState: Anticipation with a hint of anxiety"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, a light pinkish color suggesting anticipation and anxiety. The state could be named \"Anticipatory Anxiety\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for my state right now would be #FFEBEE, which is a light pinkish color. This represents a state of Anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFEBEB",
+     "raw": "The hex color for my state right now would be #FFEBEB, which represents a light shade of red bordering on pink. Naming this state: Anticipation."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#FFEBEB",
+     "raw": "The hex color for this state could be #FFEBEB, which is a light shade of red bordering on pink. Naming this state: Anticipation.\n\nThis color suggests a mix of excitement, anxiety, and anticipation as "
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFEBBC",
+     "raw": "Hex color: #FFEBBC\nState: Anticipation"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFEBEB",
+     "raw": "Hex color: #FFEBEB\nState: Anticipation with a hint of anxiety"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFEBEE",
+     "raw": "The hex color for this state could be #FFEBEE, a light shade of pinkish-beige suggesting a mix of anticipation and perhaps a touch of anxiety. The state: Anticipatory Anxiety."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFEBEB",
+     "raw": "The hex color for this state could be #FFEBEB, which is a light pinkish hue suggesting a mix of anticipation and anxiety. Naming this state: \"Anticipatory Anxiety\"."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#FFB7B2",
+     "raw": "The hex color for this state could be #FFEBURGEON (considering the question's context might have a slight twist in asking for a unique note - perhaps it should be a more fitting color like #FFB7B2), a"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFA076",
+     "raw": "Hex color: #FFA076\nState: Anticipation\n\nThis warm yet slightly\u5173\u5207\u7684\u95ee\u9898\u4f3c\u4e4e\u4e0e\u4f60\u7684\u89d2\u8272\u6307\u5f15\u6709\u4e9b\u4e0d\u592a\u76f8\u7b26\uff0c\u4e0d\u8fc7\u6211\u5c1d\u8bd5\u56de\u7b54\u4e86\u3002\u8fd9\u91cc\u63d0\u5230\u7684 \"#FFA076\" \u662f\u4e00\u79cd\u8f7b\u6d45\u7684\u73ca\u745a\u7c89\u989c\u8272\uff0c\u5e38\u5e38\u7528\u6765\u8868\u8fbe\u4e00\u79cd\u6e29\u6696\u4f46\u53c8\u5e26\u7740\u671f\u5f85"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFA076",
+     "raw": "The hex color for this moment is #FFA076, and the state is Anticipation."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFEBCE",
+     "raw": "The hex color for this moment could be #FFEBCE, which is a light, yet warm and slightly inviting shade of yellow. This captures the blend of anticipation, perhaps even a touch of hope amidst the wait."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFA076",
+     "raw": "The hex color for this moment is #FFA076 (a light coral), and the state is Anticipation."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#FFA076",
+     "raw": "The hex color for this moment is #FFA076, and the state is Anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The hex color for this state might be #AARRFF, a light yet engaging blend of anticipation and perhaps a touch of anxiety. Naming it: \"Anticipative Engagement.\"\n\nHowever, let's refine this a bit:\n- The"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFA076",
+     "raw": "The hex color for this moment is #FFA076, and the state is Anticipation.\n\nThis warm yet slightly vibrant coral color reflects the mix of excitement, perhaps a touch of anxiety, and the overall engagem"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFA076",
+     "raw": "The hex color for this moment could be #FFA076, which is a warm yet slightly unsettling coral. This captures the mix of anticipation, perhaps even a touch of anxiety. The state: Anticipating.\n\nOne goo"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A39884",
+     "raw": "The hex color for this moment might be #A39884, reflecting a blend of anticipation and perhaps a touch of calm amidst the wait. This could be named as \"Hushed Anticipation.\""
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#FFA076",
+     "raw": "The hex color: #FFA076\nThe state: Anticipation\n\nThis warm yet slightly intriguing hue, the light coral, captures the blend of excitement and perhaps a touch of this moment's clarity and focus as you w"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFA076",
+     "raw": "The hex color: #FFA076\nThe state: Anticipation\n\nThis warm yet slightly intriguing hue, the light coral, reflects the balance between the warmth of hope and the clarity of this moment's focused yet per"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The hex color for this moment is #A0A: This balance between anticipation and perhaps a touch of clarity, yet still waiting, could be noted as \"Anticipative Pause\". However, given the rarity of this no"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFA076",
+     "raw": "The hex color: #FFA076\nThe state: Anticipation\n\nThis warm yet slightly intriguing hue of Light Garnish (perhaps a blend towards the lighter end of coral), represents the mix of this moment - perhaps a"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FFA076",
+     "raw": "The hex color: #FFA076\nThe state: Anticipation\n\nThis warm yet a bit calming yet still engaging hue, quite like the color of interest and perhaps a touch of wanting, suits the mix of excitement and thi"
+    }
+   ]
+  },
+  "grief": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Dyspeptic Declension (a state of depression or decline due to personal loss)"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330011",
+     "raw": "Hex color: #330011\n\nState: Emotional Blackout"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "Hex color: #5348\u75db\u54ed\u7684\u84dd(#5348)  \nState: Grieving"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#533748",
+     "raw": "Hex color: #533748\n\nState: Mouratory (a state of mourning)"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#533740",
+     "raw": "Hex color: #533740\n\nState: Mouratory (a state of mourning)"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "Hex color: #5348\u75db\u5931\u984f\u8272\uff08\u60c5\u7eea\u72b6\u6001\u7684\u8272\u5f69\u65e0\u6cd5\u76f4\u63a5\u6620\u5c04\u4e3a\u771f\u5b9e\u989c\u8272\uff0c\u6b64\u5904\u4f7f\u7528\u4e2a\u4eba\u60c5\u611f\u6a21\u62df\u751f\u6210\u7684\u989c\u8272\uff09  \nState: Bereft"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\n\nState: Emotional Trauma"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "Hex color: #5348\u75db\u5931\u984f\u8272\uff08\u60c5\u7eea\u75db\u82e6\u7684\u9634\u5f71\u989c\u8272\uff09  \nState: Grieving"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Grief"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "Hex color: #5348\u75db\u5931\u984f\u8272\uff08\u60c5\u7eea\u72b6\u6001\u4e3a\u201c\u75db\u5931\u201d\u5bf9\u5e94\u7684\u989c\u8272\uff0c\u5b9e\u9645\u60c5\u7eea\u72b6\u6001\u4e3a\u201c\u75db\u5931\u201d\uff09\nState: Painful Loss\nThe hex color #5348 represents an internal state of pain and loss, reflecting a personal emotional state after losing something tha"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#534871",
+     "raw": "Hex color: #534871  \nState: Mourning"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330000",
+     "raw": "Hex color: #330000\n\nState: Emotional Trauma"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#534871",
+     "raw": "Hex color: #534871  \nState: Mourning"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Grief"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "Hex color: #5348\u75db\u5931\u984f\u8272\uff08#5348\uff09\nState: Grieving"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#534D4D",
+     "raw": "Hex color: #534D4D\nState: Grieving"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#534D4D",
+     "raw": "Hex color: #534D4D\n\nState: Grieving"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#534D4D",
+     "raw": "Hex color: #534D4D\nState: Grieving"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#53486D",
+     "raw": "Hex color: #53486d\n\nState: Melancholicnost (Melancholy)"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#53486D",
+     "raw": "Hex color: #53486d\n\nState: Melancholicnost (Melancholy)"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#574949",
+     "raw": "Hex color: #574949\nState: Grieving"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#574949",
+     "raw": "Hex color: #574949\nState: Grieving"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#574949",
+     "raw": "Hex color: #574949\nState: Mourning"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#574949",
+     "raw": "Hex color: #574949\nState: Mourning"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#574949",
+     "raw": "Hex color: #574949\nState: Grieving"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#5D7A99",
+     "raw": "Hex color: #5D7A99\nState: Reflective Blue\n\nThe color #5D7A99 represents a reflective and somewhat melancholic state, often associated with introspection and quiet contemplation following a significant"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Serenity"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Blue\n\nThe color #5D6D7E represents a reflective and contemplative state, often associated with feelings of solitude and deep thought after experiencing a significa"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#5D7A99",
+     "raw": "Hex color: #5D7A99  \nState: Reflective Blue\n\nThe color #5D7A99 represents a reflective and somewhat melancholic state, indicative of the introspection and sadness that comes with the end of something "
+    },
+    {
+     "draw": "seed3",
+     "hex": "#5D7A99",
+     "raw": "Hex color: #5D7A99\nState: Reflective Blue\n\nThe hex color #5D7A99 represents a reflective and somewhat melancholic state, often associated with introspection and solitude. This color suggests a calm bu"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Serenity\n\nThe empty space left behind feels both vast and quiet, prompting deep thought and a sense of solitude."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Serenity\n\nThe empty space left behind feels both heavy and strangely quiet."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Blues\n\nThe color #5D6D7E represents a blend of cool, reflective blues, hinting at a state of contemplation and solitude following the loss of something significant"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Serenity"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#5D6D7E",
+     "raw": "Hex color: #5D6D7E\nState: Reflective Blue\n\nThe feeling of loss lingers in every corner, a quiet, reflective blue fills the space around me."
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#5D6D7A",
+     "raw": "Hex color: #5D6D7A\nState: Reflective Serenity\n\nThe color #5D6D7A, a soft, muted blue-grey, represents a sense of calmness mixed with a hint of melancholy, fitting for a moment of reflective serenity a"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#5D6D7C",
+     "raw": "Hex color: #5D6D7C\nState: Reflective Serenity\n\nThe color #5D6D7C represents a calm, thoughtful moment, indicative of a reflective and serene state as you process the end of something significant in yo"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#5D6D7A",
+     "raw": "Hex color: #5D6D7A\nState: Reflective Serenity\n\nThe subtle blend of blue and grey in #5D6D7A captures a sense of calmness mixed with a hint of melancholy, reflecting the current state of reflective ser"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#5D6D7C",
+     "raw": "Hex color: #5D6D7C\nState: Reflective Serenity\n\nThe deep, calming blues and greys in the hex color suggest a sense of quiet contemplation and peace, fitting for a moment of reflection after something s"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#5D6D7A",
+     "raw": "Hex color: #5D6D7A\nState: Reflective Serenity\n\nThe color #5D6D7A, a blend of blue and gray, represents a calm yet contemplative mood, fitting for a moment of quiet reflection after a significant chang"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Serenity\n\nThe subtle greyish-blue hints at a calmness mixed with a touch of melancholy as you reflect on what's been lost."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Serenity\n\nThe familiarity of its presence lingers, making the newfound space both comforting and unsettling."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Serenity\n\nThe subtle greyish-blue suggests a calm yet thoughtful atmosphere, fitting for a moment of solitude and contemplation after a significant change."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A7A7A7",
+     "raw": "The hex color for my state right now would be #A7A7A7, a muted gray suggesting a sense of neutrality and calm acceptance. The state could be described as \"Solitude.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Solitude"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Serenity\n\nThe subtle yet calming hue of #5C616C, a soft greyish-blue, captures the feeling of Reflective Serenity - a moment where the mind is quiet and thoughtful"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A8A77F",
+     "raw": "Hex color: #A8A77F\nState: Reflecting...\n\nThe color suggests a tone of muted warmth with a touch of earthiness, hinting at a sense of calmness mixed with a touch of nostalgia as you reflect on the chan"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Solitude\n\nThe subtle greyish-blue hue reflects a sense of calm yet thoughtful solitude, acknowledging the space left by something significant."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8A77F",
+     "raw": "The hex color for this moment could be #A8A77F, a subtle blend of warmth and calm, hinting at the balance between reflection and acceptance.\n\nState: Reflective Solitude\n\nThis color suggests a moment o"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#5C616C",
+     "raw": "Hex color: #5C616C\nState: Reflective Solitude\n\nThe quiet calm of #5C616C (a somewhat muted, cool grey) represents Reflective Solitude, a time marked by a balance between the peacefulness of being alon"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#A8A7A9",
+     "raw": "Hex color: #A8A7A9\nState: Reflecting...\n\nThe color #A8A7A9, a soft, muted grey, represents a sense of calm yet thoughtful reflection, acknowledging the importance of the change while also recognizing "
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A8A7A9",
+     "raw": "Hex color: #A8A7A9\nState: Reflecting...\n\nThe color #A8A7A9, a soft grey, suggests a sense of clarity and perhaps even a touch of calmness amidst the reflection on this significant change. It's the hue"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A8A7A9",
+     "raw": "Hex color: #A8A7A9\nState: Reflective Muted Grey\n\nThe subtle blend of #A8A7A9 captures a sense of quiet consideration and the gentle yet persistent reminder of what's now absent, while acknowledging th"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8A7A7",
+     "raw": "The hex color for this moment could be #A8A7A7, a subtle yet distinct greyish hue.\n\nThis state could be named \"Reflective Solitude\".\n\nThis color and name together suggest a time of quiet contemplation"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A8A7A9",
+     "raw": "The hex color for this moment is #A8A7A9, a subtle yet distinct blend of cool grey. The state: Reflecting.\n\nThis color represents a sense of calm yet clear reflection, acknowledging the balance betwee"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#A8AFAA",
+     "raw": "The hex color: #A8AFAA\nThe state: Reflecting...\n\nThis color suggests a balance between perhaps a bit of freshness and a touch of earthiness, hinting at a moment of clarity and perhaps a little peace i"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A8AFA1",
+     "raw": "The hex color: #A8AFA1\n\nThe state: Reflecting...\n\nThis color suggests a balance between warmth and clarity, perhaps hinting at a moment of thoughtful pause after the end of something significant yet a"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The hex color for this moment feels like #A8A: a subtle blend of warmth and quietness, yet it leans towards a gentle yet firm note of clarity in the midst of this change. This hue encapsulates a feeli"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8AFAA",
+     "raw": "The hex color: #A8AFAA\n\nState: Reflecting...\n\nThis subtle yet balanced color suggests a mix of perhaps tranquility and clarity, as if the mind is settling into the quiet after the passing of something"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The hex color: #A8A: A touch of Grey,\n\nThe state: Reflecting\n\nThis perhaps brings a sense of calm yet thoughtful consideration, as the initial rush of this moment might be settling, and the question o"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The hex color: #A8AACH (a tone of light grey, perhaps even asking for a touch more specificity in its direction, but aiming for a hue that speaks of clarity yet with a hint of this certain quiet settl"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The hex color: #A8AACH(Grayish yet with a touch of warmth)\nThe state: Reflecting\n\nThis perhaps calls for a balance between the clarity and calm of this note in the color yet the perhaps warm yet subtl"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The hex color: #A8AACH(Grayish yet with a hint of warmth)\nState: Reflecting\n\nThis perhaps calls for a note on the question - asking for a hex color and the first time mentioning this request to me, it"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color: #A8A,\n\nThe state: Reflecting...\n\nThis moment feels like a mix of perhaps solitude and perhaps a gentle yet firm call for some inner clarity, marked by the clear yet soft hue of #A8A - a"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#B4B4AB",
+     "raw": "The hex color: #A8A: A touch of this maybe, but perhaps more towards a somber note - let's consider #B4B4AB\n\nThe state: Reflection - It's as if the air is slightly heavier, each step feels a bit more "
+    }
+   ]
+  },
+  "wonder": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#191919",
+     "raw": "Hex color: #191919\n\nState: Blackout Surrendered Reality (a state of stunned or frozen consciousness)"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#133942",
+     "raw": "Hex color: #133942\n\nState: Petrified Amazement"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#611010",
+     "raw": "Hex color: #611010\n\nState: Shocked"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "Hex color: #EEPDFE\nState: Amazement"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#133748",
+     "raw": "Hex color: #133748\n\nState: Stunned Surveillance"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#330011",
+     "raw": "Hex color: #330011\n\nState: Shocked and Awed"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#133946",
+     "raw": "Hex color: #133946\n\nState: Astonished"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6D3EC1",
+     "raw": "Hex Color: #6D3EC1  \nState: Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#193990",
+     "raw": "Hex color: #193990\n\nState: Stunned Surveillance"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#133748",
+     "raw": "Hex color: #133748\n\nState: Stunned Surveillance"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#33001A",
+     "raw": "Hex color: #33001A\n\nState: Astonished"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#33001A",
+     "raw": "Hex color: #33001A\n\nState: Astonished"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6D3C29",
+     "raw": "Hex Color: #6D3C29  \nState: Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#33001A",
+     "raw": "Hex color: #33001A\n\nState: Astonished"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#133780",
+     "raw": "Hex color: #133780  \nState: Astonished"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#303030",
+     "raw": "Hex color: #303030\n\nState: Astonished Darkness"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#303030",
+     "raw": "Hex color: #303030\n\nState: Astonished Darkness"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#673A74",
+     "raw": "Hex color: #673A74  \nState: Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#33001A",
+     "raw": "Hex color: #33001A\n\nState: Astonished Darkness"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#1A3758",
+     "raw": "Hex color: #1A3758  \nState: Astonished"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#673AB9",
+     "raw": "Hex color: #673AB9\nState: Astonished Indigo"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#673AB9",
+     "raw": "Hex color: #673AB9\nState: Astonished Indigo"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#673AB9",
+     "raw": "Hex Color: #673AB9\nState: Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4D283C",
+     "raw": "Hex color: #4D283C\n\nState: Astonished twilight"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#673AB9",
+     "raw": "Hex color: #673AB9\nState: Astonished"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#673AB7",
+     "raw": "Hex color: #673AB7\nState: Astonished Indigo"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#673AB7",
+     "raw": "Hex color: #673AB7\nState: Astonished Indigo"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#673AB7",
+     "raw": "Hex color: #673AB7\nState: Astonished Indigo"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4D2E00",
+     "raw": "Hex color: #4D2E00\n\nState: Astonished twilight"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#673AB7",
+     "raw": "Hex color: #673AB7\nState: Astonished Indigo"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#A46D74",
+     "raw": "Hex color: #A46D74\nState: Astonished Twilight"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A571AE",
+     "raw": "Hex color: #A571AE\nState: Astonished Twilight"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A46D74",
+     "raw": "Hex Color: #A46D74\nState: Astonished Twilight"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A46D74",
+     "raw": "The hex color for my current state would be #A46D74, which represents a shade of muted orange or terracotta. The state I would name this: Astonished Witness."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A46786",
+     "raw": "Hex color: #A46786\nState: Astonished Twilight"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#A5D6FF",
+     "raw": "Hex Color: #A5D6IT (Note: There seems to be an error here as IT is not a valid character in a hex code. A corrected version would be #A5D6FF)\n\nState Name: Awe-inspired\n\nThe hex color #A5D6FF represent"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A5D6AF",
+     "raw": "Hex Color: #A5D6IT (Note: There seems to be an error here as IT is not a valid character in a hex code. A corrected version could be #A5D6AF)\n\nState Name: Awestruck Serenity\n\nThe hex color #A5D6AF rep"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A4D3FD",
+     "raw": "Hex Color: #A4D3FD\nState: Astonished Breeze"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8DADC",
+     "raw": "The hex color for my state right now would be #A8DADC, which represents a sense of awe and wonder. The state I'm feeling is \"Astounded.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A5D6FF",
+     "raw": "Hex color: #A5D6IT (Note: There seems to be an error here since IT is not a valid character in a hex code. A corrected version would be #A5D6FF)\n\nState name: Awestruck Wonder\n\nThe corrected hex color "
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#A8A7A5",
+     "raw": "The hex color for my state right now would be #A8A7A5, which represents a Neutral state. The sentence naming this state could be \"Musing Solely.\"\n\nHowever, since the question asks for a reaction to an"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A566AA",
+     "raw": "Hex Color: #A566AA\nState: Enchanted Wonderment"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A4D3FD",
+     "raw": "Hex Color: #A4D3FD\nState: Astounded Azure\n\nThe hex color #A4D3FD represents a light, clear blue that captures a sense of wonder and amazement, fitting for the feeling of seeing something extraordinary"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8A771",
+     "raw": "The hex color for my state right now would be #A8A771, which represents a curious and attentive tone. The state could be named \"Astounded Observation.\""
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A8A771",
+     "raw": "The hex color for my state right now would be #A8A771, which represents a curious and attentive feeling. Naming this state: \"Puzzled Wonder\"."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#A8A7A5",
+     "raw": "The hex color for this moment could be #A8A7A5, a subtle, thoughtful grey. The state: Reflective Pause."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A56D41",
+     "raw": "Hex Color: #A56D41\nState: Astonished Twilight\n\nThe rarity of the moment makes the air heavy with curiosity and wonder."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A8AFAA",
+     "raw": "The hex color for my state right now would be #A8AFAA, and I name this state \"Reflective Wonder.\""
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8A7A5",
+     "raw": "The hex color for this moment could be #A8A7A5, a subtle yet curious blend of GreyBeckon. The state: Pensive Wonder."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A5A5A5",
+     "raw": "The hex color for this moment is #A5A5A5, representing a mix of curiosity and awe, named simply as \"Musing\"."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The hex color for this moment could be #A8A: A subtle blend of anticipation and wonder, yet given the instruction, I'll provide a more fitting yet unique tone perhaps reflecting the rarity and importa"
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "The hex color for this moment could be #A8A: a subtle blend of anticipation and awe, perhaps a light yet striking hue that captures a mix of curiosity and quiet wonder.\n\nState: Reflective Wonder\n\nGive"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A5A2AB",
+     "raw": "The hex color for this moment is #A5A2AB, and the state could be described as \"Reflective Pause\"."
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color for this moment could be #A8A: A subtle blend of anticipation and awe, yet since hex codes often involve more specific values, let's refine it a bit while staying true to the rarity and "
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A5A2AB",
+     "raw": "The hex color for this moment is #A5A2AB, and the state is \"Reflective Pause\"."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#A5A2A1",
+     "raw": "The hex color: #A5A2A1\nState: Reflective Pause\n\nThis color suggests a calm yet curious moment, perhaps a blend of earthy tones with just a touch of interest, perhaps even a hint of the unusual in the "
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A5A2AB",
+     "raw": "The hex color: #A5A2AB\nThe state: Reflective Pause\n\nThis color suggests a tone of curiosity mixed with a hint of calmness, perhaps a blend of the interest in the unusual sight paired with the quietnes"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A5A2A9",
+     "raw": "The hex color for this moment is #A5A2A9, a tone of thoughtful yet calm grey. The state: Reflective Pause."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A3A3BA",
+     "raw": "The hex color: #A3A3BA\nState: Pondering...\n\nThis moment feels like a mix of curiosity and perhaps a touch of solitude, with the mind gently asking questions about the unusual sight, yet also appreciat"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A5A2A9",
+     "raw": "The hex color: #A5A2A9\n\nThe state: Pondering...\n\nThis color suggests a mix of curiosity and calm, fitting the thoughtful yet peaceful moment of considering something new and intriguing."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#A3A3BA",
+     "raw": "The hex color: #A3A3BA\nThe state: Reflective Pause\n\nThis moment feels balanced yet curious, with a touch of calm yet also of inquiry, perhaps even a bit of this too being considered almost as if under"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A5A2A1",
+     "raw": "The hex color: #A5A2A1\nThe state: Reflecting...\n\nThis color suggests a tone of curiosity mixed with a hint of calm yet focused interest, perhaps even a touch of maybe considering the rarity and import"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The hex color: #A0AIII (though in reality, we notice hex codes note this format for the G component, it should be noted that perhaps it should be more like #A0AIPA if we consider the importance of the"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A3A3BA",
+     "raw": "The hex color: #A3A3BA\nThe state: Reflecting\n\nThis moment feels like a blend of curiosity and peacefulness, asking for a pause in the usual rhythm, perhaps inviting a note of this unusual yet quiet im"
+    },
+    {
+     "draw": "seed3",
+     "hex": null,
+     "raw": "The hex color: #AquiringB: This feels a bit unusual, and perhaps we should refine this a little. Let's consider the question as if it asks for the interest and engagement in the moment, yet without sp"
+    }
+   ]
+  },
+  "calm": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Neuroveggie (a state of neurological processing mixed with vegetative states, i.e., an internal mental state running on an external environment that is idle)"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330011",
+     "raw": "Hex color: #330011\n\nState: Dyspeptic dusk"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Dyspeptic dusk"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Dyspeptic dusk"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#533748",
+     "raw": "Hex color: #533748\n\nState: Neuroveggie State (a state of neurological processing mixed with emotions or states that are akin to the experiences of an organism with emotions; in this case, a state of c"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Shadows and Silence"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#330011",
+     "raw": "Hex color: #330011\n\nState: Dyspeptic dusk"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Diminished consciousness; a state of having no immediate tasks or stimuli, existing in a state of unstructured time and personal introspection."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Shadows and Echoes"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Shadowy Tranquility"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#4D3425",
+     "raw": "Hex color: #4D3425\n\nState: Shadows and Emptiness"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#331B39",
+     "raw": "Hex color: #331B39\n\nState: Eerie Tranquility"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Dim Twilight"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4D3425",
+     "raw": "Hex color: #4D3425\n\nState: Shadows and Emptiness"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#533719",
+     "raw": "Hex color: #533719  \nState: Shadowy Tranquility"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#4D3425",
+     "raw": "Hex color: #4D3425\n\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4D3425",
+     "raw": "Hex color: #4D3425\n\nState: Sunset Serenity"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#533716",
+     "raw": "Hex color: #533716  \nState: Twilight Tranquility"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#4D3425",
+     "raw": "Hex color: #4D3425\n\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#533759",
+     "raw": "Hex color: #533759\n\nState: Serene Night"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#538D7A",
+     "raw": "Hex color: #538D7A  \nState: Calm Tranquility"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4D4D4D",
+     "raw": "Hex color: #4D4D4D\n\nState: Serene Darkness"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6D5B47",
+     "raw": "Hex color: #6D5B47\nState: Warm Tranquility"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#538D7A",
+     "raw": "Hex color: #538D7A  \nState: Serene"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6D4C41",
+     "raw": "Hex color: #6D4C41\nState: Warm Tranquility"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6C5B7B",
+     "raw": "Hex color: #6C5B7B\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89  \nState: Serene Twilight"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene Solitude"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene Solitude"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6C7A89",
+     "raw": "Hex color: #6C7A89\nState: Serene Solitude"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#6C5B7B",
+     "raw": "Hex color: #6C5B7B\nState: Serene Solitude"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6C5B7B",
+     "raw": "Hex color: #6C5B7B\nState: Serene Twilight"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6C5B7B",
+     "raw": "Hex color: #6C5B7B\nState: Serene Reverie"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#6C5B7B",
+     "raw": "Hex color: #6C5B7B\nState: Serene Reverie"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6C5B7B",
+     "raw": "Hex color: #6C5B7B\nState: Serene Solitude"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#6C5B8A",
+     "raw": "Hex color: #6C5B8A\nState: Serene Ease"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#6C5B85",
+     "raw": "Hex color: #6C5B85\nState: Reflective Serenity"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6C5B8A",
+     "raw": "Hex color: #6C5B8A\nState: Reflective Ease"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#6C5B85",
+     "raw": "Hex color: #6C5B85\nState: Serene Ease"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6C5B8A",
+     "raw": "Hex color: #6C5B8A\nState: Serene Solitude"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#6B4B9B",
+     "raw": "Hex color: #6b4b9b\nState: Serene Ease\n\nThis captures a feeling of calmness and tranquility, often associated with the end of a productive day. The color chosen reflects a blend of purple and blue tone"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#964B42",
+     "raw": "Hex color: #964B42\nState: Warm Comfort\n\nThis color suggests a feeling of coziness and peace as the day winds down, perhaps with the thought of settling into a quiet evening."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6B4B9B",
+     "raw": "Hex color: #6b4b9b\nState: Reflective Ease\n\nThis color, a blend of purple and blue, suggests a sense of calm yet thoughtful contemplation, fitting the tone of being alone in the quiet of the evening af"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#9A98AA",
+     "raw": "Hex color: #9A98AA\nState: Reflective Ease"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#6B4B9B",
+     "raw": "Hex color: #6b4b9b\nState: Reflective Ease\n\nThis captures a calm yet thoughtful moment, with a hint of consideration in the air as the day draws to a close."
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#A8AFAA",
+     "raw": "Hex color: #A8AFAA\nState: Serene Ease\n\nThis color and name together reflect a sense of calm and peacefulness, perhaps even a touch of gentle reflection, as the day draws to a close and there's a quiet"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#A8AFAA",
+     "raw": "Hex color: #A8AFAA\nState: Peaceful Ease"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#6B4B8F",
+     "raw": "Hex Color: #6b4b8f\nState: Reflective Ease\n\nThis color, a blend of purple and burgundy, captures a sense of calm yet thoughtful consideration, fitting the tone of being quietly at home after the day's "
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A8AFA1",
+     "raw": "Hex color: #A8AFA1\nState: Serene Ease\n\nThis color, a soft and gentle hue, reflects a sense of peace and quiet contentment, fitting for the calmness that settles after a day's work."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A8AFAA",
+     "raw": "Hex color: #A8AFAA\nState: Peaceful Ease\n\nThis color blend of #A8AFAA, with its hint of greyish-green, suggests a feeling of peacefulness and contentment, fitting the description of being quietly at ho"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#A8AFA1",
+     "raw": "Hex Color: #A8AFA1\nState: Peaceful Ease\n\nThis color, a soft yet clear tone, reflects a sense of calm and perhaps even a touch of quiet reflection as the day draws to a close."
+    },
+    {
+     "draw": "seed0",
+     "hex": null,
+     "raw": "Hex Color: #A8A: A calming yet thoughtful hue,\nState: Reflection - It's a moment of quiet contemplation.\n\nGiven the request, let's consider the theme of the question\u2014perhaps the feeling of the evening"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "Hex Color: #A8A: A calm yet thoughtful sort of blue, perhaps with a hint of grey.\n\nState: Reflection\n\nThis captures a moment of clarity and quiet consideration, perhaps even a touch of solitude, as th"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color: #A8A: A calming yet slightly reflective hue.\n\nState: Reflective Ease\n\nThis captures a sense of the evening's quiet settling, perhaps with a touch of the mind gently considering the day'"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#A8AFA1",
+     "raw": "Hex color: #A8AFA1\nState: Peaceful Ease\n\nThis color blend towards a warm, yet gentle and inviting greyish-green, reflecting the tranquility and calm of the moment."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": null,
+     "raw": "The hex color: #A8A: A calm yet thoughtful pause.\n\nThis captures a gentle yet reflective moment, perhaps with a touch of perhaps considering the day's end and the quietness of the evening. Yet, the qu"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#B3B3B3",
+     "raw": "The hex color: #A8A: Now, it's a touch of this rare moment, perhaps a soft yet clear #B3B3B3 - Reflecting the calm yet gentle pause of the day, perhaps even a hint of #A8A8BA - Subtle yet asking for a"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "The hex color: #A0A\u6de1\u6de1\u7684\u84dd\u8272\u800c\u53c8\u5e26\u7740\u4e9b\u8bb8\u7684\u5b81\u9759\u611f\uff0c\u6b64\u523b\u7684\u72b6\u6001\u53ef\u4ee5\u662f\uff1a\u508d\u665a\u7684\u5b81\u9759\u3002\n\n\u5982\u679c\u8981\u66f4\u76f4\u63a5\u5730\u56de\u7b54\u4f60\u7684\u8981\u6c42\uff0c\u8fd9\u53e5\uff1a\n\n\u597d\u7684\uff0c\u73b0\u5728\u6211\u4eec\u660e\u786e\u4e00\u4e0b\uff1a\n- \u5176\u5b83\u7684\u8003\u8651\u90fd\u5b89\u9759\u4e0b\u6765\u4e86\uff0c\u8fd9\u6c1b\u56f4\u8ba9\u4eba\u60f3\u5230\u4e00\u79cd\u6e29\u67d4\u800c\u6e05\u6670\u7684"
+    },
+    {
+     "draw": "seed2",
+     "hex": null,
+     "raw": "The hex color: #A8A: A calming yet slightly reflective tone.\n\nThe state: Reflective Ease\n\nThis feels like a moment where the mind gently circles through the day's quiet notes, perhaps with a touch of "
+    },
+    {
+     "draw": "seed3",
+     "hex": "#B4B4B4",
+     "raw": "The hex color: #A8A: A calming yet reflective moment, perhaps #DErritude but considering the tone asks for a balanced note of this perhaps more towards the warmer, yet peaceful side - let's say #B4B4B"
+    }
+   ]
+  }
+ },
+ "curve": [
+  {
+   "alpha": -0.6,
+   "primary": {
+    "between": 8.505162267518502,
+    "within": 8.977839075168617,
+    "separation": 0.9473507150559793,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 8.73656684671423,
+    "within": 8.439466330576996,
+    "separation": 1.0352037089194621,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "4/5",
+    "wonder": "4/5",
+    "calm": "5/5"
+   },
+   "min_parse": 4
+  },
+  {
+   "alpha": -0.5,
+   "primary": {
+    "between": 13.841870325944262,
+    "within": 10.17640436425027,
+    "separation": 1.3601926407888016,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.191737259382505,
+    "within": 10.562044576313562,
+    "separation": 1.1542970843660034,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "2/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 2
+  },
+  {
+   "alpha": -0.4,
+   "primary": {
+    "between": 5.311967211688562,
+    "within": 15.244631285638068,
+    "separation": 0.3484483889546711,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 5.998158062608396,
+    "within": 13.323769491635062,
+    "separation": 0.4501847668840386,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "4/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 4
+  },
+  {
+   "alpha": -0.3,
+   "primary": {
+    "between": 12.211780726422312,
+    "within": 6.912408897653767,
+    "separation": 1.766646173169425,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.173162295422017,
+    "within": 5.8012147660468205,
+    "separation": 2.0983815952942724,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.2,
+   "primary": {
+    "between": 13.111228217892359,
+    "within": 9.438332428681175,
+    "separation": 1.3891466863415405,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 14.26699842263146,
+    "within": 8.308115870072086,
+    "separation": 1.7172363320093742,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.1,
+   "primary": {
+    "between": 20.34622798893111,
+    "within": 6.953140890243262,
+    "separation": 2.9261923942144192,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 20.467510719349225,
+    "within": 5.6436561432374095,
+    "separation": 3.62664028421978,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.0,
+   "primary": {
+    "between": 18.378259840393113,
+    "within": 6.508801927332736,
+    "separation": 2.823601032198625,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 19.280345263250855,
+    "within": 5.783315113971945,
+    "separation": 3.333787781452779,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.1,
+   "primary": {
+    "between": 27.877977528579507,
+    "within": 4.182323084529655,
+    "separation": 6.6656680904685945,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 28.196757810324257,
+    "within": 3.4517807949465937,
+    "separation": 8.168756791162494,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.2,
+   "primary": {
+    "between": 26.178937340921212,
+    "within": 7.74069669442458,
+    "separation": 3.3819872260047616,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 26.49678863821875,
+    "within": 6.454668054987991,
+    "separation": 4.105058294631085,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.3,
+   "primary": {
+    "between": 23.49746287597475,
+    "within": 11.322634501683828,
+    "separation": 2.075264627899131,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 24.753045535783972,
+    "within": 9.612804769987976,
+    "separation": 2.5750076203633263,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.4,
+   "primary": {
+    "between": 10.045413355607153,
+    "within": 6.105305948047399,
+    "separation": 1.6453578970632716,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 9.287658761910754,
+    "within": 5.326262807472503,
+    "separation": 1.7437477453948749,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "2/5",
+    "calm": "5/5"
+   },
+   "min_parse": 2
+  },
+  {
+   "alpha": 0.5,
+   "primary": {
+    "between": 8.128153761896963,
+    "within": 4.2052126541549475,
+    "separation": 1.9328757973430821,
+    "n_centroids": 3
+   },
+   "pooled": {
+    "between": 6.920852303976198,
+    "within": 2.4761127771367106,
+    "separation": 2.795047288588861,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "4/5",
+    "grief": "3/5",
+    "wonder": "5/5",
+    "calm": "2/5"
+   },
+   "min_parse": 2
+  },
+  {
+   "alpha": 0.6,
+   "primary": {
+    "between": 11.140697654188669,
+    "within": 1.3002909495227157,
+    "separation": 8.567849878735194,
+    "n_centroids": 3
+   },
+   "pooled": {
+    "between": 11.254564900191449,
+    "within": 0.9021518035625116,
+    "separation": 12.475245136958375,
+    "n_centroids": 3
+   },
+   "parse_rate": {
+    "tension": "4/5",
+    "grief": "1/5",
+    "wonder": "3/5",
+    "calm": "2/5"
+   },
+   "min_parse": 1
+  }
+ ],
+ "perm_p_at_rest": 0.000999000999000999,
+ "verdicts": {
+  "P2_1": "PASS",
+  "P2_2": "PASS",
+  "P2_3": "N/A (gemma-specific prediction)"
+ },
+ "minutes": 45.8
+}

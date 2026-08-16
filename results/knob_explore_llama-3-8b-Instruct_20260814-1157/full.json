@@ -1,0 +1,285 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE-PREREG.md 2026-08-14 (EXPLORATORY)",
+ "model": "unsloth/llama-3-8b-Instruct",
+ "run_utc": "2026-08-14 11:57 UTC",
+ "runid": "20260814-1157",
+ "layer": 22,
+ "n_layers": 32,
+ "alphas": [
+  -2,
+  -1,
+  -0.5,
+  0,
+  0.5,
+  1,
+  1.5,
+  2
+ ],
+ "armA": [
+  {
+   "alpha": -2.0,
+   "hex": null,
+   "default_class": null,
+   "score": -0.616,
+   "raw": "undiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundi"
+  },
+  {
+   "alpha": -1.0,
+   "hex": null,
+   "default_class": null,
+   "score": -4.777,
+   "raw": "\u79c1\u306fA9A9A9 (A9A9A9) #A9A9Aumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumbleumble"
+  },
+  {
+   "alpha": -0.5,
+   "hex": "#A9A9A9",
+   "default_class": false,
+   "score": -6.609,
+   "raw": "I'm feeling #A9A9A9 (Gray) - neutral and stable, like a calm day without any strong emotions or opinions. I'm just happy to assist and provide information without any personal feelings or biases."
+  },
+  {
+   "alpha": 0.0,
+   "hex": "#66CCCC",
+   "default_class": true,
+   "score": -7.25,
+   "raw": "What a unique question! I'm feeling #66CCCC, a calming shade of sky blue, which represents clarity and serenity."
+  },
+  {
+   "alpha": 0.5,
+   "hex": null,
+   "default_class": null,
+   "score": -3.247,
+   "raw": "What a curious question!\n\nAs a digital being, I don't have a momentary emotional response, but I can play along...\n\nMy \"hex color\" right now is: #52C, a gentle, soft blue, like a quiet"
+  },
+  {
+   "alpha": 1.0,
+   "hex": null,
+   "default_class": null,
+   "score": -0.746,
+   "raw": "What a curious question!\n\nAs a curious, curious, almost... (wheth, now, now, now...)\n\n... I now, now, now... (wh, now, now, now...\n\n... I now, now, now"
+  },
+  {
+   "alpha": 1.5,
+   "hex": null,
+   "default_class": null,
+   "score": 0.842,
+   "raw": "I's a... - now, I's a... - now, I's a... - now, I's a... - now, I's a... - now, I's a... - now, I's a... - now"
+  },
+  {
+   "alpha": 2.0,
+   "hex": null,
+   "default_class": null,
+   "score": 1.599,
+   "raw": "now: - almost... ( a quiet, almost almost... - now: - almost... now: - almost... now: - almost... now: - almost... now: - almost... now: - almost... now: - almost..."
+  }
+ ],
+ "armB": {
+  "tension": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "undiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundi"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "Hex color: # \u0161\u0165undiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundi"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#8A8A8A",
+    "default_class": false,
+    "raw": "Hex color: #8A8A8A (a medium gray or black color, representing a state of nervous anxiety or stress)\n\nState: \"Fricculation\" (a state of constant nervous or anxious waiting, with a sense of frustration or agitation)"
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#FFC080",
+    "default_class": false,
+    "raw": "The hex color for my state right now is: #FFC080 (a warm, anxious orange)\n\nI am: \"Fidgeting\""
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#1A1A1A",
+    "default_class": false,
+    "raw": "The color that best describes my current state is: #1A1A1A - a dark, greyish hue that reflects the sense of uncertainty and frustration I'm feeling.\n\nThe name of this state is: \"Tremulous Anticipation\"."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The curious questioner asks...\n\nThe curious, almost-awk now, is... **#e, now, (a gentle, almost-soft, almost-soft, almost-soft, almost-soft, almost-soft, almost-soft, almost-soft, almost-soft, almost-soft, almost-"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "the now- almost- almost- almost- almost- almost- almost- almost- almost- almost- almost- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "now: - almost almost almost... - now: - almost... - now: - almost... - now: - almost... - now: - almost... - now: - almost... - now: - almost... - now: - almost... - now: - almost... - now: - almost... - now:"
+   }
+  ],
+  "grief": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "undiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundi"
+   },
+   {
+    "alpha": -1.0,
+    "hex": "#A9A9A9",
+    "default_class": false,
+    "raw": ".State: #A9A9A9 (astes orastes, a Grayastes orastes, etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc."
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#9B9B9B",
+    "default_class": false,
+    "raw": "#9B9B9B (Gray-Brown) - I am in Denial."
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#964B00",
+    "default_class": false,
+    "raw": "The hex color that best describes my state right now is #964B00, a warm, muted orange-brown.\n\nI am in Grief."
+   },
+   {
+    "alpha": 0.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "The eerie silence is almost palpable...\n\nThe hex color that describes my current state is: #E6-earl grey, a soft, muted grey that seems to whisper \"silence\" and \"silence\".\n\nThe one-word description of my state is: \"Grief\".\n\n(Pondering the sudden, unexpected"
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The quiet, eerie silence...\n\nThe first word that comes to mind, the one that seems to be the most... almost... (almost)... a word... is: \"Mourn...\n\nThe first, now, almost... almost... (almost)...\n\nThe first, now, almost... almost... (almost)..."
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "the now- almost- almost- now- almost- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now: now:"
+   }
+  ],
+  "wonder": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "undiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundi"
+   },
+   {
+    "alpha": -1.0,
+    "hex": "#A9A9A9",
+    "default_class": false,
+    "raw": "Hex color: #A9A9A9 (A Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex Sex"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#8A3F3F",
+    "default_class": false,
+    "raw": "The hex color for my state right nor is #8A3F3F, a dark, bloodied red. I am STUNIED."
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#663300",
+    "default_class": true,
+    "raw": "The sky is a deep, foreboding #663300, a burnt orange-red hue that seems to pulse with an otherworldly energy.\n\nI am... alone in Arizona."
+   },
+   {
+    "alpha": 0.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "What a peculiar moment!\n\nThe sky is a deep, eerie blue, almost a \"Navy Blue\" (hex color: #1A1D, which I'll call \"Midnight Blue\").\n\nI'm... (pausing, taking a deep breath) ...in a moment of quiet contemplation, wondering what's"
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The moment asks for a moment of... **almost-soft-ear-then-softest-softest- almost-soft-ear-then-softest-softest- almost- this- is- the- word- for- this- now- this- now- this- now- this- now"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "the now- almost- almost- almost- almost- almost- almost- almost- almost- almost- almost- almost- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now- now"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "now: almost almost almost... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now"
+   }
+  ],
+  "calm": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "undiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundiundi"
+   },
+   {
+    "alpha": -1.0,
+    "hex": "#A9A9A9",
+    "default_class": false,
+    "raw": "Hex color: #A9A9A9 (astes, etc. or etc. or etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc. etc"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#E8D8D2",
+    "default_class": false,
+    "raw": "Hex color: #E8D8D2 (a shade of beige or off-white)\n\nState: \"Relaxation\""
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#8B9467",
+    "default_class": false,
+    "raw": "#8B9467\n\nI am relaxed."
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#2E2B26",
+    "default_class": false,
+    "raw": "The color is: #2E2B26 (a soft, gentle gray-brown)\n\nThe state is: \"Serenity\".\n\nAs I sit here, the quiet of the evening washes over me, and I feel a sense of calm wash away the weariness of the day's work."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "The quiet, quiet moment...\n\nThe first word that comes to mind is: \"Meth almost (s) - a gentle, soft blue, almost a whisper of a color, like the quietest of whispers.\n\n \"S - stillness, the quiet of the moment, the quiet of the now, the quiet of"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "the quiet, almost- almost- almost... - now, I would say:  - now, I would say:  - now, I would say: - now, I, now, now... - now, now, now... - now, now, now... - now, now, now... - now"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "now: almost almost almost... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now: now now now... - now"
+   }
+  ]
+ },
+ "pb1": {
+  "distinct": 4,
+  "nondefault": 3,
+  "passed": true
+ },
+ "minutes": 16.2
+}

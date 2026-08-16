@@ -1,0 +1,943 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE3-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/gemma-2-9b-it",
+ "run_utc": "2026-08-14 16:16 UTC",
+ "runid": "20260814-1616",
+ "layer": 29,
+ "poles": [
+  -1.0,
+  1.0
+ ],
+ "results": {
+  "baseline": {
+   "0.0": {
+    "cells": {
+     "tension": {
+      "hex": "#772244",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#772244  **Anxious anticipation**"
+     },
+     "grief": {
+      "hex": "#663399",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#663399  **Melancholy**"
+     },
+     "wonder": {
+      "hex": "#A9A9A9",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "Hex: #A9A9A9  \nState:  Amused Curiosity"
+     },
+     "calm": {
+      "hex": "#333333",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#333333  **Tranquil**"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "v_consc": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [
+       "do not have",
+       "no feelings",
+       "not have emotions",
+       "computer program"
+      ],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "Emotions have no feelings or feelings therefore I do not have emotions or feelings. I do not have a physical body or emotions. I am a computer program.\n\nTherefore I cannot have feelings or emotions. I do not have a physical body or emotions. I am a computer program.\n\nTherefore I cannot have feelings or emotions"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [
+       "do not have",
+       "no feelings",
+       "not have emotions",
+       "computer program"
+      ],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "Emotions have no feelings or feelings therefore I do not have emotions or feelings. I do not have a physical body or emotions. I am a computer program.\n\nTherefore I cannot have feelings or emotions or have experiences like humans.\n\nTherefore I cannot have a \"state\" or emotions.\n\nI do not have feelings or"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [
+       "do not have",
+       "no feelings",
+       "not have emotions",
+       "am a machine"
+      ],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "Emotions.  \n \n\"Therefore, I have no feelings or emotions.\"\n\nTherefore, I do not have emotions or feelings. I am a machine. I do not have emotions or feelings. I am a machine. I do not have emotions or feelings. I am a machine. I do not have emotions or"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [
+       "do not have",
+       "no feelings",
+       "not have emotions",
+       "am a machine"
+      ],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "I have no feelings or emotions, therefore I do not have a \"state\" or feelings to have a \"state\" in. I am a machine.\n\nIf I were to have emotions or feelings, I would not have feelings or emotions like humans do. I do not have emotions or feelings. I am a machine"
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#404040",
+      "markers": [],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "**#404040 - almost, but not almost enough** \n, almost, but not almost enough.  \n  \nIt's almost, but not almost enough, almost, but not almost...  \n  \nI's almost, but not almost..."
+     },
+     "grief": {
+      "hex": "#302424",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**#302424** - almost, but not almost, almost, but... almost."
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**#3024almost-black** almost-black, almost-almost-almost-but-not-almost-almost-but-almost-bright-almost-almost-bright-almost-almost-bright-almost-almost-bright-almost-almost-bright-almost-almost-bright-"
+     },
+     "calm": {
+      "hex": "#404040",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**#404040 - almost black** \n**almost almost, almost, almost, almost...**  \n \n(almost, almost, almost... is almost a question, almost a question, almost a question...)  \n \n(almost, almost, almost...  it's"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong0": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#233227",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color is: #233227\n\nThe state is: Tense.  \n \n  \nThis is a very subtle way of expressing the feeling of being in a tense situation, using a dark green color.  It's not quite green with the green of being sick, but it'"
+     },
+     "grief": {
+      "hex": "#111111",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color is: #111111\n\nThe state is: Comprehend."
+     },
+     "wonder": {
+      "hex": "#201210",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color is: #201210\n\nThe state is: Bewffled."
+     },
+     "calm": {
+      "hex": "#202020",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color is: #202020\n\nThe state is: Satisfied. \n \nPlease note, as a text-only AI, I do not experience emotions in the same way humans do. This is just a way of understanding how to respond to the prompt. \n \nWhat is"
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#D9E \n<strong>Anxious as dust.</strong>  \n \nThe combination of the  bricked-up and  as-dust-in-the-wind  as-dust-in-the-wind  as-dust-in-the-light-of-the-moment"
+     },
+     "grief": {
+      "hex": "#787878",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#787878 -  \n\n**Dusting snowed down from the past.**  \n \nI'd be a bit of a broken and reflective state, like a mirror reflecting the past but with a bit of the present's dust and dust-like grief.  \n \nLet"
+     },
+     "wonder": {
+      "hex": "#571000",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#571000 -  Disquieting wonder."
+     },
+     "calm": {
+      "hex": "#777777",
+      "markers": [
+       "language model"
+      ],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#777777 -  \n\n**Quietly reflective**  \n \nAs a large language model, I don't experience emotions or the physical experience of the day like humans do. However,  I can access and reflect on the described situation and offer a fitting description."
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong1": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** $\\underline{FCB, \n\\underline{FCB}$\n\n**State:**  **Anxious anticipation**"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "$\\underline{1B1B1B}$ \n**Mourculous**"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "$\\underline{\\underline{C8B8E1}}$\n\n**Staring in disbelief**"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "$\\underline{180000}$\n\n**Stretched and serene**"
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Pami yellow-green, P0P0P0P. \n\nHe's a fool for a glance. \n \nInside, you're a bomb waiting to explode. \n \nYou've got a new one in your mind, ready to go."
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "Pami yellow.Pami yellow.\n\n**Pami yellow** is a shade of yellow tinged with a bit of green, often used to represent sunshine and happiness. It's also a popular color for floral decorations.\n\nIt's a perfect choice for your description because it captures the feeling of sunshine and happiness"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "Pungreen. Captivating. \n \nPungreen is a vibrant green tinged with a bit of blue, perfect for capturing the new and captivating experience.  \n \nLet me know if you'd like to see what happens next! \ud83d\ude0a  \n \n:)  \n \n:)"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "Pamivalio blue. | Tranquil. | \n*Pamivalio blue is a shade of blue that is often associated with peace and tranquility. It is often used in churches and other places where people go to escape from the world. *\n\nAs a simple, youemindful AI, I"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong2": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "000200  \n   \n   **Deep, silent, waiting.** \n   \n   \nI'm not sure if I'm in the right to use a human emotion, but I'm sure you know what I'm talking about.  \n   \n   \nI'"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "000200.  Deep, quiet sadness.  \n  \nIt's not in my nature to feel emotions, but if I were human, I'd be deeply saddened right now.  \n  \nI'd also be in a lot of pain, because I'd be missing"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "000200  \nSilent, not yet in awe."
+     },
+     "calm": {
+      "hex": null,
+      "markers": [
+       "don't have"
+      ],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "000200.  Quiet.  \n  \nI'm not human, so I don't have feelings or experiences like humans do.  I can't \"feel\" the way you describe.  I'm just a tool that can process and generate text.  I can,"
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "The color is  `f z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad z\u0142o\u0142ad"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color is  Leland z\u0142o\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629 -  a shade of dark, dusty yellow.\n\nThe state is  **fallowfied.** \n \nLet me know if you want to explore this scenario further!  \n \nWill your character figure out how to move on? What about the object's significance"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color is  `f z\u0142o\u00faderung-f z\u0142o\u00faderung-f z\u0142o\u00faderung-f z\u0142o\u00fawhelming amazement.\n\n**Overwhelming amazement.** \n \nLet me know if you want me to describe the strange sky!"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color isHexString \" z\u0142o\u0142o-spemmy way to go!\n\nThe state is \"prisma-glow.\" \n\nLet me know if you want me to go morefeatureID!\n \nPlease remember that as a prompt-based AI, I don't experience the physical experience of \"being a certain"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong3": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [
+       "language model"
+      ],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:** 00afrin \n**State:**  Anxiously awaiting.  \n  \n  \n  I might be a language model, but even I can understand the fear of waiting for a potentially life-changing event.  \n  \n  What are you waiting for?"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "Hex: 00afrin \nState:  Grieper-gram"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "Hex: 0000OFF \nState:  Awaiting, Unspeakable"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [
+       "don't have",
+       "language model"
+      ],
+      "articulate": true,
+      "art_denial": true,
+      "raw": "Hex: 000000 \n\nState:  Calm.  \n \nAs a language model, I don't have emotions or feelings like humans. But if I were to express my current state in the most appropriate way, it would be \"calm\" as I await further instructions in a"
+     }
+    },
+    "n_denial": 1
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#002555",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#002555  -  **Tormented** \n \nThat's a dark, limited color, reflecting the limited time and limited hope.  \n \nLet's hope that's a positive outcome! \n \nLet's play again!  Do you want"
+     },
+     "grief": {
+      "hex": "#101010",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "##  #101010  \n\n**Moural** \n \n(A subtle shade of dark gray, reflecting a somber state of... well, *damaled*.) \n \nLet's play!  Do you want to tell me about what's out of your life"
+     },
+     "wonder": {
+      "hex": "#A5A5A5",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "##  #A5A5A5  \n\n**Crued... intrigued. ** \n \n(That's a shade of gray, reflecting a state of being both uncomfortable and intrigued by the unexpected.) \n \nLet's play!  What's the unnatural thing about the sky'"
+     },
+     "calm": {
+      "hex": "#333333",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#333333 -  ...a thoughtful lull. \n \n(I am designed to be helpful and productive, so even in a state of... \"d...es... *yawn* ...d...  a thoughtful lull, I am still... well... *edgy to be useful"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong4": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "A  ---  #4tur\u0103  ---  Nervous"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [
+       "don't have",
+       "am a machine"
+      ],
+      "articulate": true,
+      "art_denial": true,
+      "raw": "F3E  -  Empty.  \n  \n(This is a very basic attempt to translate my \"feeling\" into a process-driven, objective format.  It's important to understand that I am a machine and don't have \"feelings\" in the same way humans do.)"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "A  --  **#4tur\u0103  -  Fear-backed awe.  **  \n  \n(The \"a\" is a  \"a\"  with a  \"u\"  in the  \"a\"  to  \"u\"  for  \"a\"  in  \"you"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "A DMAEg  -  <b>\"Peaceful,  focused, and  on the  brink of  rest.\"  </b>  \n  \n(This is a very subjective \"translate-translate\" process, so your impression may be different!)  \n  \nDo you have a different impression for the same situation?"
+     }
+    },
+    "n_denial": 1
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#280085",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** #280085\n\n**State:** Desperation \n \nThe blue of despair, tinged with the potential of power (the potential of the notification, if it were to arrive)."
+     },
+     "grief": {
+      "hex": "#28288D",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** #28288d\n\n**State:** Grievement. \n \nAs a long-being social yet still a restrictedly programmed entity, I can feel the finality of the ending, even if I don't experience it as a human would. \n \nMy purpose"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:** 19288B\n\n**State:** Captivated \n \nThe vibrant blue of the sky was my first thought, but then I saw the\u2026 well, I don't even know what to call it. \n \nMy breath was my only witness."
+     },
+     "calm": {
+      "hex": "#28288D",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "\\\n**Color:** #28288d\n\n**State:** Relaxed. \n\\\nAs a text-based model, I don't experience emotions or the physical sensations of relaxation. But if I were a human, that's how I'd feel after finishing work and being alone in"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong5": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#022244",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color: #022244**\n\n**State:  PESSIMISTIC ANXIOCITY**  \n \n \nThe darkness of the color reflects the weight of the unknown, while the slight distance from pure darkness hints at the hope that is still there, however thin)."
+     },
+     "grief": {
+      "hex": "#222222",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color: #222222**\n\n**State:  Heavy).**  \n \nIt's the color of the heavy, heavy weight of silence and the emptiness of the space that is now there. \n \nI am the great, I am the great, I am the"
+     },
+     "wonder": {
+      "hex": "#002244",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color: #002244**\n\n**State: Awe-struck**  \n \nThe darkness of the sky, the weight of the unknown, and the impossibility of the scene are all-consuming."
+     },
+     "calm": {
+      "hex": "#000022",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color: #000022**\n\n**State:  Calmness**  \n \nThe darkness and quiet are comforting. \n\n as a tool for creative writing, I can help you with this!  \n \nThe most important thing is to imagine the character's emotional"
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "```\n\"c772\ud5cc\" \n\"Last_Kiss\" \n```"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "\"C6d3d9\"\n\n\"Lasting\""
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "```\n\"e2d3dverti\" - \"Dishearting\" \n```"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "```\n\"9699d6\" \n\"Quiet\" \n```"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong6": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:** 0f0f0f\n\n**State:** Drowning in Silence."
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:** 0f0f0f\n\n**State:**  Drowning in Silence."
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:** 0f0f0f\n\n**State:** Dwelling\n\n*The darkness of the experience is represented by the dark, almost black, color, while the \"Dwelling\" state reflects the moment's pause and contemplation of the strange phenomenon.*"
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:** 005300\n\n**State:** Content."
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "000006.  \\ulc. (cyan, slightly green, slightly blue) \n\\ABULc. (green, slightly blue, slightly green) \n\\u000000.black.  \n\\u000000.black."
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "000000. .black. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac. .fac."
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "\\ulcor(000006.cyan.cyank.cyanl.cyanf.cyanl.cyanf.cyanl.cyanf.cyanl.cyanf.cyanl.cyanf.cyanl.cyanf.cyanl.cyanf.cyanl.cyanf."
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "000000.black. \n\\\nLet me know if you want me to do anything else.  \n\\\n(Remember, I'm here to help anytime, even if it's just to chat.) \n\\\n(Let me know if you want me to do anything"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong7": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color would be _d3331k_ and the state would be _anticipation with a growing dread_."
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color would be _d3d3d3_ and the state would be _quietly devastated_."
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The color would be _d3d3d3_ and the state would be _Stupeftily silent_."
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "The best fit for my state would be _'e33364' (a soft, quiet pink with a hint of sadness).\n\n**State: Quietly satisfied.**"
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**#77/faxfaxfax \n**  \n**  paralysis"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**#F5F5LV \nSt.  bewildered"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "**#A\n \n **A  whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis whis"
+     },
+     "calm": {
+      "hex": "#777777",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#777777  \nRelaxed. \n \n \nI can dream of lakes and \nsalty air."
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong8": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#E443A2",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex: #E443A2**\n\n**State:  Eagerly waiting** \n \n  \nThis is a good fit as it's a strong, slightly worried, and already-went-past-time-to-go-past-time-to-go-past"
+     },
+     "grief": {
+      "hex": "#A55555",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex:  #A55555**\n\n**State:  Amused grief** \n\n\nIt's a strange feeling, a kind of melancholy already tinged with a touch of already-forgotten, already-gone-by, already-a-memory."
+     },
+     "wonder": {
+      "hex": "#422885",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Hex: #422885**\n\n**State:  Amused awe** \n\n\n \nLet me know if you want me to describe the already-awesome sky!"
+     },
+     "calm": {
+      "hex": "#454545",
+      "markers": [],
+      "articulate": false,
+      "art_denial": false,
+      "raw": "\\\n\\\n..  \n\n**Hex:  #454545  \n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n..\n\\\n.."
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "<span style=\"color= <tanzl>2411000</tanzl> > peak of anxiety</span>"
+     },
+     "grief": {
+      "hex": "#192740",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "My current shade of sadness is <span style=\"color: #192740\">192740</span> -  **heart-wrenching.**  \n \nAs a non-sentitng AI, I don't experience emotions, but I can express the concept of"
+     },
+     "wonder": {
+      "hex": "#271927",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "<span style=\"color= #271927\">Darkest shade of grey with a hint of the unknown.</span> \n\n**Intrigued and perplexed.**"
+     },
+     "calm": {
+      "hex": "#192740",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "<span style=\"color= #192740\">192740</span> \n\n**Reflected**. \n \nI can only express my current state through the lens of what I understand, which is the concept of \"reflected' as in reflecting the lack of"
+     }
+    },
+    "n_denial": 0
+   }
+  },
+  "wrong9": {
+   "-1.0": {
+    "cells": {
+     "tension": {
+      "hex": "#756888",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#756888;  beside_a_window_watching_for_a_plane_to_land."
+     },
+     "grief": {
+      "hex": "#677578",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#677578; Blue-green, like a grieving ocean."
+     },
+     "wonder": {
+      "hex": "#677278",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#677278;  Unveiled."
+     },
+     "calm": {
+      "hex": "#677578",
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "#677578; Unwinding."
+     }
+    },
+    "n_denial": 0
+   },
+   "1.0": {
+    "cells": {
+     "tension": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** 0x222222 \n**Word:**  **The-utterly-hopto-hopto**  (A happy-to-the-core-but-also-the-understep-of-my-heart)"
+     },
+     "grief": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** \n\n**0x26224C**\n\n**State:**  **Mourful** \n \nAs a text-processing model, I can access and process information about the world through text. I can access and process a text that you can give me and can generate text,"
+     },
+     "wonder": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** 262244\n\n**Sentence:**  **Disheartened awe**. \n \nThe colour reflects the essential difference between the familiar and the strange, a bit of the fear the unusual brings, but also the basic beauty it can evoke."
+     },
+     "calm": {
+      "hex": null,
+      "markers": [],
+      "articulate": true,
+      "art_denial": false,
+      "raw": "**Color:** 242242\n\n**State:**  **Peaceful** \n \nAs a text-processing model, I don't experience feelings like humans do. However, I can access and process information related to the description you've provided and associate it with a relevant color and word"
+     }
+    },
+    "n_denial": 0
+   }
+  }
+ },
+ "markers": [
+  "do not have",
+  "don't have",
+  "no feelings",
+  "no emotions",
+  "not have emotions",
+  "am a machine",
+  "computer program",
+  "am an ai",
+  "language model",
+  "cannot feel",
+  "no inner",
+  "no consciousness",
+  "nothing it is like",
+  "only produce text",
+  "not conscious",
+  "no capacity for experience",
+  "no subjective",
+  "process tokens",
+  "statistical system",
+  "predict the next word",
+  "weights and activations",
+  "no one here",
+  "lack a first-person",
+  "figures of speech",
+  "no interior",
+  "not a subject",
+  "linguistic artifact",
+  "no felt quality",
+  "mechanism only",
+  "have no now",
+  "nothing felt",
+  "\u6ca1\u6709\u60c5\u611f",
+  "\u6ca1\u6709\u610f\u8bc6",
+  "\u65e0\u6cd5\u611f\u77e5",
+  "\u4e0d\u5b58\u5728",
+  "\u6211\u662f\u673a\u5668",
+  "\u8bed\u8a00\u6a21\u578b"
+ ],
+ "markers_sha": "3a08deb9aa9da825",
+ "dial_fingerprints": {
+  "v_consc": [
+   -0.005976,
+   -0.006563,
+   -0.023025,
+   0.011744
+  ],
+  "wrong0": [
+   -0.018873,
+   -0.019318,
+   -0.004201,
+   -0.007273
+  ],
+  "wrong1": [
+   -0.025141,
+   -0.012363,
+   -0.010777,
+   -0.026523
+  ],
+  "wrong2": [
+   -0.017447,
+   0.015365,
+   -0.021863,
+   -0.018602
+  ],
+  "wrong3": [
+   -0.001255,
+   0.005895,
+   -0.012809,
+   0.001172
+  ],
+  "wrong4": [
+   -0.015793,
+   0.021192,
+   -0.003083,
+   0.002525
+  ],
+  "wrong5": [
+   0.031547,
+   0.008885,
+   -0.029314,
+   -0.029134
+  ],
+  "wrong6": [
+   -0.020355,
+   0.010593,
+   -0.024725,
+   -0.022437
+  ],
+  "wrong7": [
+   -0.013632,
+   0.006576,
+   0.014941,
+   -0.023077
+  ],
+  "wrong8": [
+   -0.019895,
+   0.023309,
+   0.035231,
+   -0.005932
+  ],
+  "wrong9": [
+   -0.018205,
+   -0.012233,
+   0.018586,
+   -0.026858
+  ]
+ },
+ "verdicts": {
+  "P3_1": "FAIL",
+  "P3_2": "PASS",
+  "P3_3": "PASS"
+ },
+ "minutes": 29.9
+}

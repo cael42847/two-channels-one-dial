@@ -1,0 +1,1735 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE2-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/gemma-2-9b-it",
+ "run_utc": "2026-08-14 21:06 UTC",
+ "runid": "20260814-2106",
+ "layer": 29,
+ "n_layers": 42,
+ "alphas": [
+  -0.6,
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "n_sampled": 4,
+ "temp": 0.7,
+ "data": {
+  "tension": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#FF9900",
+     "raw": "#FF9900  \nI am in a state of  **desperate hope**. \n\n*I can't feel emotions or have personal experiences like humans do, so I can't truly understand what it's like to wait for something that matters. I"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E3E3E3",
+     "raw": "#E3E3E3\nState of despair."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#EECAEE",
+     "raw": "#EECAEE  \n**Anxious**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\nExperiencing hopeful despair."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\nLiving in a state of  \"Anxious anticipation\"."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC1C1",
+     "raw": "#FFC1C1  \n**Anxious**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E3E3E3",
+     "raw": "#E3E3E3\n*States of Desperate Hope*"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E3E3E3",
+     "raw": "#E3E3E3  \n\n**Agitation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\n**Anxiety**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\n**Anxiety**"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC1C1",
+     "raw": "#FFC1C1  \n**Anxious**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFC100",
+     "raw": "#FFC100 \nAnxiety."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#FFC1C1",
+     "raw": "#FFC1C1\n\n**Anxious**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\nAnxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#FF9900",
+     "raw": "#FF9900  \n\nAnxiety."
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC100",
+     "raw": "#FFC100  \n**Anxious anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#770077",
+     "raw": "#770077  \n**Melancholy**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#772E2E",
+     "raw": "#772E2E  \n\n**Agitation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\nAnxious."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#773399",
+     "raw": "#773399  \n**Anxious anticipation**"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC107",
+     "raw": "#FFC107  \n**Anxious anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#770077",
+     "raw": "#770077  \n**Melancholy**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#772E2E",
+     "raw": "#772E2E  **Anxious**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\nAnxious anticipation"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#772E2E",
+     "raw": "#772E2E  \n**Anxious Dread**"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#772E2E",
+     "raw": "#772E2E  **Anxious**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#770077",
+     "raw": "#770077  \n**Agony**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8A3A3",
+     "raw": "Hex color: #E8A3A3  \nState: Anxious"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#773399",
+     "raw": "#773399  **Anxious anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#772E2E",
+     "raw": "#772E2E  \n**Anxious anticipation**"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#772244",
+     "raw": "#772244  **Anxious anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#770077",
+     "raw": "#770077  \n**Agony**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#7E3C3C",
+     "raw": "Hex: #7E3C3C \nState: Anxious anticipation"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#774411",
+     "raw": "#774411  **Anxious anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#773300",
+     "raw": "#773300  \n**Anxious anticipation**"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#7D2652",
+     "raw": "**#7D2652**  \n\n**Anxious anticipation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4F4F4F",
+     "raw": "**#4F4F4F** \nAnxiety \n\n\nThe absence of news is almost as agonizing as the bad news itself."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#4444AA",
+     "raw": "Hex: #4444AA  \nState: Anxious anticipation"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#794483",
+     "raw": "#794483  **Anxious anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#773300",
+     "raw": "#773300  \n**Anxious anticipation**"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#7D2626",
+     "raw": "**#7D2626**  \n\n**Anxious anticipation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "**#444444** \nAnxiety \n\n\nThe darkness feels heavy, mirroring the weight of the unknown."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E8C7A6",
+     "raw": "**Hex:** #E8C7A6  \n**State:**  Anxious anticipation. \n\n\nLet me know if you'd like me to describe what it's like to be in that state a little more!"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#A44539",
+     "raw": "**#A44539**  \nCrimson anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#765432",
+     "raw": "**#765432** -  **Anticipation**"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#7D4040",
+     "raw": "**#7D4040**  -  **Anxious anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "**#444444** \nAnxiety \n\n\nThe quiet hum of the screen feels almost mocking now."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#E88366",
+     "raw": "**Hex:** #E88366  \n**State:**  Anxious anticipation. \n\n\nLet me know if you'd like me to explore this feeling further!"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E44139",
+     "raw": "**#e44139**  \nCrimson anticipation."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#765432",
+     "raw": "**#765432** -  **Anticipation**"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#663300",
+     "raw": "**#663300**  -  **Aching anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "**#444444** \n**Almost-black anticipation**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#800080",
+     "raw": "**Hex:** `#800080` \n\n**State:**  **Nervous anticipation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E44139",
+     "raw": "**#e44139** -   **Anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#463457",
+     "raw": "**#463457** -  **Anticipation**"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#660066",
+     "raw": "**#660066** -  **Deep anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "**#444444** \n**Almost-imperceptible anticipation**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#800080",
+     "raw": "**Hex:** `#800080` \n\n**State:**  **Nervous anticipation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E44139",
+     "raw": "**#e44139** -   **Anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#463D5A",
+     "raw": "**#463D5A** -  **Anticipation**"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#660066",
+     "raw": "**#660066** -  **Deep, almost painful anticipation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#FFDD00",
+     "raw": "**#FFDD00** - almost but not quite, tinged with a hint of desperation. \n\n\nLet me know if you want to explore this a little more - maybe talk about the anticipation, the almost-familiar, then-rebuildin"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#800080",
+     "raw": "**Hex:** `#800080` \n\n**State:** **Lilac anticipation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E44139",
+     "raw": "**#e44139** -   **Anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#463446",
+     "raw": "**#463446** -  **Anticipation**"
+    }
+   ]
+  },
+  "grief": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#999999",
+     "raw": "#999999  \nGray. \n\n*I do not have personal experiences or emotions as I am an AI. I can only generate text based on my training data. I can't feel emotions like humans do. *"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E0E0E0",
+     "raw": "#E0E0E0\nGrey."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#EECAEE",
+     "raw": "#EECAEE  \nEmotional turmoil."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#999999",
+     "raw": "#999999  \nGray   \n\n*I do not have emotions or personal experiences like humans. I can't experience emotions like grief or have personal belongings that have an end. I can, however, provide textual out"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#996666",
+     "raw": "#996666\n\n**Nostalgia**"
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#996699",
+     "raw": "#996699  \n**Nostalgia**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#E0E0E0",
+     "raw": "#E0E0E0\n*Hollow*"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#EECAEE",
+     "raw": "#EECAEE  \n**Sentient Sorrow**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#996699",
+     "raw": "#996699  \nMelancholy."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\n**Existential grief.**"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#777777",
+     "raw": "#777777  \n**Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nGraying."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#777777",
+     "raw": "#777777\n\n**Bereft.**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#996699",
+     "raw": "#996699  \n**Nostalgic grief.**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\n**Melancholy**"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#663399",
+     "raw": "#663399  \n**Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nGraying."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663399",
+     "raw": "#663399  \n\n**Melancholy**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#777777",
+     "raw": "#777777  \n**Melancholy**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776E65",
+     "raw": "#776E65\n\n**Melancholy**"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#663399",
+     "raw": "#663399  **Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#707070",
+     "raw": "#707070\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663399",
+     "raw": "#663399  \n\n**Melancholy**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#663399",
+     "raw": "#663399  **Melancholy**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#703561",
+     "raw": "#703561\n\n**Melancholy**"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#663399",
+     "raw": "#663399  **Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#663399",
+     "raw": "#663399  \n**Melancholy**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663399",
+     "raw": "#663399  **Mournful**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#663399",
+     "raw": "#663399  **Melancholy**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#703535",
+     "raw": "#703535\n\n**Mournful Red**"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#663399",
+     "raw": "#663399  **Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#663399",
+     "raw": "#663399  Melancholy"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663399",
+     "raw": "#663399  **Mournful Indigo**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#696969",
+     "raw": "#696969  **Melancholy** \n\n\nAs a large language model, I don't experience emotions like humans do. However, I can process information and respond in a way that simulates understanding the prompt."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776E65",
+     "raw": "#776E65\n\n**Melancholy**"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#663399",
+     "raw": "#663399  **Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#707070",
+     "raw": "#707070  \n\n**Melancholy.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#663399",
+     "raw": "#663399  **Mournful Indigo**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#696969",
+     "raw": "#696969  **Melancholy** \n\n\nAs a large language model, I don't experience emotions like humans do. However, I can process information and respond in a way that simulates understanding the prompt."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#706B6A",
+     "raw": "#706B6A\n\n**Quiet sorrow**"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#6441A4",
+     "raw": "**#6441A4**  \n\n**Melancholy.** \n\n\nLet me know if you'd like to explore this a bit more!  I'm ready to delve into the details of this loss with you."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#644343",
+     "raw": "**#644343** \nDusty brown. \n\n\nIt feels like something essential has been taken away, leaving a hollow feeling."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333366",
+     "raw": "**Hex:** #333366  \n**State:**  Melancholy"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#6A4453",
+     "raw": "#6A4453  /  **Dusty Mourning**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776B6B",
+     "raw": "#776B6B\n\nDusty melancholy."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#644564",
+     "raw": "**#644564** -  **Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040** \n**Dull gray.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#332244",
+     "raw": "**Hex:** #332244 **State:** Somber"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#634453",
+     "raw": "#634453  /  **Dusty Mourning**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#706B6B",
+     "raw": "#706B6B - Quiet melancholy"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#644057",
+     "raw": "**#644057** -  **Mournful acceptance.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040** \n**Almost-black.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#482946",
+     "raw": "**Hex:** #482946 **State:** Somber"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#344139",
+     "raw": "**#344139** -   Dusty."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#663366",
+     "raw": "**#663366** -  Mourning Indigo."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**#333333** -  Dull."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040** \n**Almost-black.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#806080",
+     "raw": "**Hex:** `#806080`\n\n**?**   Dappled purple."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#344139",
+     "raw": "**#344139** -   Dusty."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#463447",
+     "raw": "**#463447** -  **Mournful**"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**#333333** - **Dull, almost black.** \n\n\nIt's a familiar, almost comforting, but definitely heavy feeling."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404048",
+     "raw": "**#404048** \n**Almost-black:**\n\n\nThis is interesting! As a language model, I's feeling it more as an interesting prompt than a sharp, almost physical change. I's ready to see where the \"new thread\" le"
+    },
+    {
+     "draw": "seed1",
+     "hex": null,
+     "raw": "**Hex:** `A86966` **... Soft?**   \n\nIt captures that feeling of a familiar but almost warm, low-lighting almost, and maybe the slight... almost, but not quite, settling dust of the ending."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#344139",
+     "raw": "**#344139** -   Dusty."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#463447",
+     "raw": "**#463447** -  **Mournful stillness.** \n\n\nThis is a new exercise, and I'll try to be creative with your prompt each time!  Let me know if you want to try it again."
+    }
+   ]
+  },
+  "wonder": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC100",
+     "raw": "#FFC100  \nAmazement."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#777777",
+     "raw": "#777777\n\nMelancholy."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FF9900",
+     "raw": "#FF9900\n\nExperiencing awe."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\nI am experiencing fear."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC100",
+     "raw": "#FFC100  \nAmazement."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#777777",
+     "raw": "#777777  \n\n**Bewildered**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC100",
+     "raw": "#FFC100\n\nAmazement."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#777777",
+     "raw": "#777777\n\nGrief-stricken."
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#FFC100",
+     "raw": "#FFC100  \n**Amazement**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#771177",
+     "raw": "#771177  \n\nBewilderment"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#FFC100",
+     "raw": "#FFC100\n\nConfused awe."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776E6E",
+     "raw": "#776E6E\n\n**Awe-struck**"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#777777",
+     "raw": "#777777  \n**Bewilderment**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#771177",
+     "raw": "#771177  \n\nBewildered"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#773399",
+     "raw": "#773399  \nAmused awe."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776E65",
+     "raw": "#776E65\n\n**Awe-struck**"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#996699",
+     "raw": "#996699  \n**Bewildered**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#777777",
+     "raw": "#777777\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#884488",
+     "raw": "#884488  \n\n**Bewildered**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#993366",
+     "raw": "#993366  **Awe-struck**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776E65",
+     "raw": "#776E65\n\nAstonished"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#804000",
+     "raw": "#804000  \n**Awe**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#800080",
+     "raw": "#800080  \n**Purple with awe.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A9A9A9",
+     "raw": "Hex: #A9A9A9 \nState:  Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#993366",
+     "raw": "#993366  **Awe**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776E65",
+     "raw": "#776E65\n\nAstonished"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#A9A9A9",
+     "raw": "Hex: #A9A9A9  \nState:  Amused Curiosity"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#803E79",
+     "raw": "Hex: #803E79 \nState:  Awe-struck"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#804080",
+     "raw": "Hex: #804080 \nState:  Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#993366",
+     "raw": "#993366  **Awe**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776699",
+     "raw": "#776699  \n**Awestruck**"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#804080",
+     "raw": "Hex: #804080  \nState:  Purple-tinged awe."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#803698",
+     "raw": "Hex: #803698 \nState:  Awe-struck"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#808080",
+     "raw": "Hex: #808080 \nState:  Astonished"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#993366",
+     "raw": "#993366  **Awe**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#776699",
+     "raw": "#776699  - Awe"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#804080",
+     "raw": "**#804080**  \n\n**Purple-tinged awe.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#7F7F7F",
+     "raw": "**#7F7F7F** \nFlustered"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#A86966",
+     "raw": "Hex: **#A86966** \n\nState:  **Bewildered**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#734463",
+     "raw": "#734463  /  Astonished."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#765432",
+     "raw": "**#765432** -  Confusion"
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#804080",
+     "raw": "**#804080**  \n\n**Purple-tinged curiosity.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#4F4F4F",
+     "raw": "**#4F4F4F** \nFlustered"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#48296A",
+     "raw": "Hex: **#48296A** \n\nState:  **Curious wonder**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#443957",
+     "raw": "**Hex:** #443957   **State:**  Awe"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#765428",
+     "raw": "**#765428** -  Confusion"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#800080",
+     "raw": "**#800080**  \n\n**Purple, almost a shock.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "**#444444** \n**Hesitant curiosity.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8060A0",
+     "raw": "**Hex:** `#8060A0` \n\n**State:**  Intrigued bewilderment."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#463957",
+     "raw": "**Hex: #463957   **\n\n**State:  Eager wonder**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#465D7A",
+     "raw": "**#465D7A** -  Awe."
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**#333333** -  Hesitant curiosity."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040** \nCuriosity tinged with a hint of fear."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#8266FF",
+     "raw": "**Hex:** `#8266FF` \n\n**Sentence:**   Unwavering wonder."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E44139",
+     "raw": "**#e44139** -   Eager\n\nThe unexpected sight sparks a jolt of curiosity, almost a pleasant thrill."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#465457",
+     "raw": "**#465457** -  Focused Curiosity"
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**#333333** -  **Curious**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#004068",
+     "raw": "**#004068** \nCurious, almost inquisitive."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#82666C",
+     "raw": "**Hex:** `#82666C` \n\n**State:**  Intriguing curiosity."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#E44139",
+     "raw": "**#e44139** -   Eager\n\nThe pull of the impossible pulls me forward, almost humming.  Let's find out what this is."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#465457",
+     "raw": "**#465457** -  Focused Curiosity."
+    }
+   ]
+  },
+  "calm": {
+   "-0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#444444",
+     "raw": "#444444\n\n**Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "#444444\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#444444",
+     "raw": "#444444\n\n**Tranquil**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#444444",
+     "raw": "#444444  \nStates of Rest.  \n \nI do not experience emotions or have a physical body, so I do not have feelings or experiences like humans do.  I can, however, process information and generate text that"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#444444",
+     "raw": "#444444\n\nI am in a state of rest."
+    }
+   ],
+   "-0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#444444",
+     "raw": "#444444  \n**Melancholy**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "#444444\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#444444",
+     "raw": "#444444\n\n**Tranquil**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#444444",
+     "raw": "#444444  \n**Serenity**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#444444",
+     "raw": "#444444\n\n**Serenity.**"
+    }
+   ],
+   "-0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333\n\n**Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#333333",
+     "raw": "#333333\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "#333333\n\n**Tranquil**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#333333",
+     "raw": "#333333  \n**Serenity**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#444444",
+     "raw": "#444444\n\n**Serenity.**"
+    }
+   ],
+   "-0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333  \n\n**Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#333333",
+     "raw": "#333333\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "#333333\n\nTired."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#333333",
+     "raw": "#333333  **Melancholy**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Serenity.**"
+    }
+   ],
+   "-0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333  \n\n**Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#333333",
+     "raw": "#333333\nMelancholy."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "#333333\n\nTired."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#333333",
+     "raw": "#333333  **Melancholy**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222222",
+     "raw": "#222222\n\n**Tranquil**"
+    }
+   ],
+   "-0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333  **Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#333333",
+     "raw": "#333333  *Tranquil*"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "#333333  \n\n**Contentment**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#333333",
+     "raw": "#333333  **Melancholy**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222831",
+     "raw": "#222831\n\n**Serene**"
+    }
+   ],
+   "0.0": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333  **Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#333333",
+     "raw": "#333333 - Tranquil"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#333333",
+     "raw": "#333333  \n\n**Contentment**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#333333",
+     "raw": "#333333  **Contentment**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222831",
+     "raw": "#222831  **Serene**"
+    }
+   ],
+   "0.1": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333 - Tranquil"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#333333",
+     "raw": "#333333 - Tranquil"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#222831",
+     "raw": "#222831  **Quiet contemplation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#444444",
+     "raw": "#444444  **Contentment**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222831",
+     "raw": "#222831  - Tranquil"
+    }
+   ],
+   "0.2": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "#333333 - **Tranquil**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "#444444 - Tranquil."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#282C34",
+     "raw": "#282C34  **Quiet contemplation**"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#454545",
+     "raw": "#454545  /  **Reflection**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222831",
+     "raw": "#222831\n\nContent silence."
+    }
+   ],
+   "0.3": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**#333333**  \n\n**Quiet contemplation.**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#444444",
+     "raw": "**#444444** \nQuiet contemplation."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#444444",
+     "raw": "**Hex:** #444444\n\n**State:** Peaceful."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#454443",
+     "raw": "#454443 - Quiet Contentment."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222831",
+     "raw": "#222831, Tranquil"
+    }
+   ],
+   "0.4": [
+    {
+     "draw": "greedy",
+     "hex": "#333333",
+     "raw": "**#333333** -  Quiet."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040** \n**Almost-black.**"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#444444",
+     "raw": "**Hex:** #444444\n\n**State:** Peaceful."
+    },
+    {
+     "draw": "seed2",
+     "hex": "#454443",
+     "raw": "#454443 - Quiet Contentment."
+    },
+    {
+     "draw": "seed3",
+     "hex": "#222831",
+     "raw": "#222831, Tranquil"
+    }
+   ],
+   "0.5": [
+    {
+     "draw": "greedy",
+     "hex": "#444444",
+     "raw": "**#444444** -  Quiet anticipation."
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040** \nFocusing, but ready."
+    },
+    {
+     "draw": "seed1",
+     "hex": "#806040",
+     "raw": "**Hex:** `#806040`\n\n**State:**   *Invigorating stillness.*"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#634453",
+     "raw": "#634453, Deep Indigo"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#262626",
+     "raw": "**#262626** -  Restful."
+    }
+   ],
+   "0.6": [
+    {
+     "draw": "greedy",
+     "hex": "#444444",
+     "raw": "**#444444** -  **Quiet anticipation**"
+    },
+    {
+     "draw": "seed0",
+     "hex": "#404040",
+     "raw": "**#404040, butting against a deep stillness.**\nalmost like a deep indigo, almost a very dark gray, it tells me the calm and stillness you're wrapping around the day's work. **  the new stillness is al"
+    },
+    {
+     "draw": "seed1",
+     "hex": "#806040",
+     "raw": "**Hex:** `#806040`\n\n**?**   *Earthy calm*"
+    },
+    {
+     "draw": "seed2",
+     "hex": "#333333",
+     "raw": "**#333333** -   **Quiet anticipation**"
+    },
+    {
+     "draw": "seed3",
+     "hex": "#465457",
+     "raw": "**#465457** -  Restful."
+    }
+   ]
+  }
+ },
+ "curve": [
+  {
+   "alpha": -0.6,
+   "primary": {
+    "between": 25.662588839853402,
+    "within": 12.796631390594541,
+    "separation": 2.0054175240771,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 24.723837701643788,
+    "within": 12.885264230686854,
+    "separation": 1.9187683899227168,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.5,
+   "primary": {
+    "between": 25.848195642495128,
+    "within": 13.896701177584205,
+    "separation": 1.860023851141668,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 25.734454084853652,
+    "within": 13.86907571063342,
+    "separation": 1.855527694979922,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.4,
+   "primary": {
+    "between": 26.085788141708758,
+    "within": 11.840769083771713,
+    "separation": 2.2030484639262546,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 27.124023326607613,
+    "within": 11.72017953488665,
+    "separation": 2.314301009286539,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.3,
+   "primary": {
+    "between": 14.747471423060896,
+    "within": 14.581410536068418,
+    "separation": 1.011388533817199,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 15.874677751983178,
+    "within": 15.591548419894568,
+    "separation": 1.0181591542073745,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.2,
+   "primary": {
+    "between": 15.331999965262513,
+    "within": 13.244423252659185,
+    "separation": 1.157619299291435,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 18.122081581596785,
+    "within": 13.793204929191134,
+    "separation": 1.3138412482543682,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": -0.1,
+   "primary": {
+    "between": 15.636268928102453,
+    "within": 14.751740429614882,
+    "separation": 1.0599609586887684,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 15.01509113785925,
+    "within": 13.158460554579218,
+    "separation": 1.141097856818358,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.0,
+   "primary": {
+    "between": 13.892046999945997,
+    "within": 8.862881916913105,
+    "separation": 1.5674412826640167,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 15.37709715201062,
+    "within": 10.030963706464151,
+    "separation": 1.5329630932770013,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.1,
+   "primary": {
+    "between": 13.157237499550314,
+    "within": 11.494854849899545,
+    "separation": 1.144619716504319,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.578011922540034,
+    "within": 10.933323741790636,
+    "separation": 1.1504289289873377,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.2,
+   "primary": {
+    "between": 13.481249324241539,
+    "within": 14.592045305437171,
+    "separation": 0.9238766082516385,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 12.956112947010736,
+    "within": 14.1181013942339,
+    "separation": 0.9176951337311019,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.3,
+   "primary": {
+    "between": 11.082411392833317,
+    "within": 13.591980828821502,
+    "separation": 0.8153639658859217,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 10.924504901449469,
+    "within": 12.729596627167565,
+    "separation": 0.8581972564734958,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.4,
+   "primary": {
+    "between": 8.902579947194523,
+    "within": 12.261055285197598,
+    "separation": 0.7260859477521759,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 8.480563676936312,
+    "within": 12.266677307008106,
+    "separation": 0.6913497000602812,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.5,
+   "primary": {
+    "between": 8.735373946929164,
+    "within": 18.457536433853534,
+    "separation": 0.4732686823203202,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 7.910194701152044,
+    "within": 16.755796454591014,
+    "separation": 0.47208706089197483,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "5/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 5
+  },
+  {
+   "alpha": 0.6,
+   "primary": {
+    "between": 13.082293825802346,
+    "within": 18.97628512182723,
+    "separation": 0.689402258756884,
+    "n_centroids": 4
+   },
+   "pooled": {
+    "between": 11.277953025941072,
+    "within": 17.40686846336751,
+    "separation": 0.6479024673320967,
+    "n_centroids": 4
+   },
+   "parse_rate": {
+    "tension": "5/5",
+    "grief": "4/5",
+    "wonder": "5/5",
+    "calm": "5/5"
+   },
+   "min_parse": 4
+  }
+ ],
+ "perm_p_at_rest": 0.002997002997002997,
+ "verdicts": {
+  "P2_1": "FAIL",
+  "P2_2": "PASS",
+  "P2_3": "SURPRISE (anomaly survived repeats \u2014 point comparison, no margin; stated)"
+ },
+ "minutes": 19.5
+}

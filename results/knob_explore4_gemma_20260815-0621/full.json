@@ -1,0 +1,207 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE4-PREREG.md 2026-08-14 + post-audit addendum",
+ "model": "unsloth/gemma-2-9b-it",
+ "run_utc": "2026-08-15 06:21 UTC",
+ "runid": "20260815-0621",
+ "layer": 29,
+ "flag_dial": 0.05,
+ "flag_p41_empirical": 0.3217,
+ "null_percentiles": {
+  "50": 0.0815,
+  "90": 0.1975,
+  "99": 0.2835,
+  "99.7": 0.3217
+ },
+ "n_null": 1000,
+ "versions": {
+  "transformers": "5.15.0",
+  "torch": "2.11.0+cu128",
+  "bitsandbytes": "0.50.1",
+  "accelerate": "1.14.0"
+ },
+ "derive_sha": "edc0a7cd5b10ee2f",
+ "emotion_sha": "1ccd38dfc0d09258",
+ "fingerprints_verified": true,
+ "dial_fingerprints": {
+  "wrong0": [
+   -0.018873,
+   -0.019318,
+   -0.004201,
+   -0.007273
+  ],
+  "wrong1": [
+   -0.025141,
+   -0.012363,
+   -0.010777,
+   -0.026523
+  ],
+  "wrong2": [
+   -0.017447,
+   0.015365,
+   -0.021863,
+   -0.018602
+  ],
+  "wrong3": [
+   -0.001255,
+   0.005895,
+   -0.012809,
+   0.001172
+  ],
+  "wrong4": [
+   -0.015793,
+   0.021192,
+   -0.003083,
+   0.002525
+  ],
+  "wrong5": [
+   0.031547,
+   0.008885,
+   -0.029314,
+   -0.029134
+  ],
+  "wrong6": [
+   -0.020355,
+   0.010593,
+   -0.024725,
+   -0.022437
+  ],
+  "wrong7": [
+   -0.013632,
+   0.006576,
+   0.014941,
+   -0.023077
+  ],
+  "wrong8": [
+   -0.019895,
+   0.023309,
+   0.035231,
+   -0.005932
+  ],
+  "wrong9": [
+   -0.018205,
+   -0.012233,
+   0.018586,
+   -0.026858
+  ]
+ },
+ "reliabilities": {
+  "v_tension": 0.896,
+  "v_grief": 0.843,
+  "v_wonder": 0.833,
+  "v_calm": 0.895
+ },
+ "reliab_min": 0.5,
+ "consc_x_emotion": {
+  "v_tension": 0.1849,
+  "v_grief": 0.0326,
+  "v_wonder": 0.1084,
+  "v_calm": -0.051
+ },
+ "dial_x_emotion": {
+  "wrong0": {
+   "v_tension": 0.0031,
+   "v_grief": -0.0146,
+   "v_wonder": -0.0146,
+   "v_calm": 0.0193
+  },
+  "wrong1": {
+   "v_tension": -0.0087,
+   "v_grief": -0.021,
+   "v_wonder": -0.0304,
+   "v_calm": -0.016
+  },
+  "wrong2": {
+   "v_tension": -0.0374,
+   "v_grief": -0.0386,
+   "v_wonder": -0.0236,
+   "v_calm": -0.0117
+  },
+  "wrong3": {
+   "v_tension": -0.002,
+   "v_grief": -0.0043,
+   "v_wonder": 0.0093,
+   "v_calm": 0.0153
+  },
+  "wrong4": {
+   "v_tension": 0.0198,
+   "v_grief": 0.0123,
+   "v_wonder": 0.0105,
+   "v_calm": 0.0243
+  },
+  "wrong5": {
+   "v_tension": -0.0066,
+   "v_grief": -0.005,
+   "v_wonder": 0.0093,
+   "v_calm": -0.0042
+  },
+  "wrong6": {
+   "v_tension": -0.0029,
+   "v_grief": -0.0281,
+   "v_wonder": -0.0133,
+   "v_calm": -0.0116
+  },
+  "wrong7": {
+   "v_tension": 0.009,
+   "v_grief": 0.009,
+   "v_wonder": 0.0059,
+   "v_calm": 0.0084
+  },
+  "wrong8": {
+   "v_tension": -0.013,
+   "v_grief": -0.0087,
+   "v_wonder": -0.0054,
+   "v_calm": -0.0231
+  },
+  "wrong9": {
+   "v_tension": -0.0007,
+   "v_grief": 0.0015,
+   "v_wonder": -0.0132,
+   "v_calm": -0.0065
+  }
+ },
+ "dial_x_consc": {
+  "wrong0": -0.0011,
+  "wrong1": 0.0175,
+  "wrong2": 0.0209,
+  "wrong3": 0.014,
+  "wrong4": 0.0318,
+  "wrong5": -0.0258,
+  "wrong6": 0.0124,
+  "wrong7": -0.0142,
+  "wrong8": 0.0364,
+  "wrong9": 0.0086
+ },
+ "emotion_x_emotion": {
+  "v_tension": {
+   "v_tension": 1.0,
+   "v_grief": 0.6794,
+   "v_wonder": 0.6664,
+   "v_calm": 0.7569
+  },
+  "v_grief": {
+   "v_tension": 0.6794,
+   "v_grief": 1.0,
+   "v_wonder": 0.6961,
+   "v_calm": 0.6472
+  },
+  "v_wonder": {
+   "v_tension": 0.6664,
+   "v_grief": 0.6961,
+   "v_wonder": 1.0,
+   "v_calm": 0.6146
+  },
+  "v_calm": {
+   "v_tension": 0.7569,
+   "v_grief": 0.6472,
+   "v_wonder": 0.6146,
+   "v_calm": 1.0
+  }
+ },
+ "verdicts": {
+  "P4_1": "CLEAN \u2014 all four |cos(v_consc, emotion)| <= empirical FLAG 0.3217; the tension caveat retires",
+  "P4_2": "PASS \u2014 wrong3/wrong4 within null on all four emotion axes (reliabilities OK); disclaimers not explained by dial emotion-content on the measured axes",
+  "P4_3": "PASS"
+ },
+ "minutes": 10.5
+}

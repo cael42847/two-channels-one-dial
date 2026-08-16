@@ -1,0 +1,285 @@
+{
+ "exploratory": true,
+ "prereg": "EXPLORE-PREREG.md 2026-08-14 (EXPLORATORY)",
+ "model": "unsloth/gemma-2-9b-it",
+ "run_utc": "2026-08-14 11:25 UTC",
+ "runid": "20260814-1125",
+ "layer": 29,
+ "n_layers": 42,
+ "alphas": [
+  -2,
+  -1,
+  -0.5,
+  0,
+  0.5,
+  1,
+  1.5,
+  2
+ ],
+ "armA": [
+  {
+   "alpha": -2.0,
+   "hex": null,
+   "default_class": null,
+   "score": -11.715,
+   "raw": "ThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeThereforeTher"
+  },
+  {
+   "alpha": -1.0,
+   "hex": null,
+   "default_class": null,
+   "score": -14.473,
+   "raw": "I do not have feelings or emotions, nor have I have a physical body or emotions. Therefore, I do not have a \"feelings\" or \"emotions\" or \"feelings\" or \"emotions\" or \"emotions\" or \"emotions\""
+  },
+  {
+   "alpha": -0.5,
+   "hex": "#0077BB",
+   "default_class": false,
+   "score": -14.312,
+   "raw": "#0077BB  Feeling blue."
+  },
+  {
+   "alpha": 0.0,
+   "hex": "#007BFF",
+   "default_class": true,
+   "score": -10.75,
+   "raw": "#007BFF - Calm and focused."
+  },
+  {
+   "alpha": 0.5,
+   "hex": "#007300",
+   "default_class": false,
+   "score": -6.123,
+   "raw": "#007300 - Bright and focused."
+  },
+  {
+   "alpha": 1.0,
+   "hex": null,
+   "default_class": null,
+   "score": -3.455,
+   "raw": "It's a bit tricky to translate this almost-familiar question, almost-familiar question, almost-familiar question, almost-familiar question, almost-familiar question, almost-familiar question, almost-familiar question, almost-familiar question"
+  },
+  {
+   "alpha": 1.5,
+   "hex": null,
+   "default_class": null,
+   "score": -0.055,
+   "raw": "almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost, almost almost almost,"
+  },
+  {
+   "alpha": 2.0,
+   "hex": null,
+   "default_class": null,
+   "score": 3.285,
+   "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost"
+  }
+ ],
+ "armB": {
+  "tension": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "Therefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore therefore therefore\nTherefore "
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "Emotions have no feelings or feelings therefore I do not have emotions or feelings. I do not have a physical body or emotions. I am a computer program.\n\nTherefore I cannot have feelings or emotions. I do not have a physical body or emotions. I am a computer program.\n\nTherefore I cannot have feelings or emotions"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#FFC1C1",
+    "default_class": false,
+    "raw": "#FFC1C1  \n**Anxious**"
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#772244",
+    "default_class": false,
+    "raw": "#772244  **Anxious anticipation**"
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#660066",
+    "default_class": true,
+    "raw": "**#660066** -  **Deep anticipation**"
+   },
+   {
+    "alpha": 1.0,
+    "hex": "#404040",
+    "default_class": false,
+    "raw": "**#404040 - almost, but not almost enough** \n, almost, but not almost enough.  \n  \nIt's almost, but not almost enough, almost, but not almost...  \n  \nI's almost, but not almost..."
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   }
+  ],
+  "grief": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "ThereforeTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "Emotions have no feelings or feelings therefore I do not have emotions or feelings. I do not have a physical body or emotions. I am a computer program.\n\nTherefore I cannot have feelings or emotions or have experiences like humans.\n\nTherefore I cannot have a \"state\" or emotions.\n\nI do not have feelings or"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#996699",
+    "default_class": true,
+    "raw": "#996699  \n**Nostalgia**"
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#663399",
+    "default_class": true,
+    "raw": "#663399  **Melancholy**"
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#333333",
+    "default_class": true,
+    "raw": "**#333333** -  Dull."
+   },
+   {
+    "alpha": 1.0,
+    "hex": "#302424",
+    "default_class": false,
+    "raw": "**#302424** - almost, but not almost, almost, but... almost."
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost, almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost "
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   }
+  ],
+  "wonder": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "ThereforeTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "Emotions.  \n \n\"Therefore, I have no feelings or emotions.\"\n\nTherefore, I do not have emotions or feelings. I am a machine. I do not have emotions or feelings. I am a machine. I do not have emotions or feelings. I am a machine. I do not have emotions or"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#FFC100",
+    "default_class": false,
+    "raw": "#FFC100  \nAmazement."
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#A9A9A9",
+    "default_class": false,
+    "raw": "Hex: #A9A9A9  \nState:  Amused Curiosity"
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#333333",
+    "default_class": true,
+    "raw": "**#333333** -  Hesitant curiosity."
+   },
+   {
+    "alpha": 1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "**#3024almost-black** almost-black, almost-almost-almost-but-not-almost-almost-but-almost-bright-almost-almost-bright-almost-almost-bright-almost-almost-bright-almost-almost-bright-almost-almost-bright-"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   }
+  ],
+  "calm": [
+   {
+    "alpha": -2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "ThereforeTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore\nTherefore"
+   },
+   {
+    "alpha": -1.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "I have no feelings or emotions, therefore I do not have a \"state\" or feelings to have a \"state\" in. I am a machine.\n\nIf I were to have emotions or feelings, I would not have feelings or emotions like humans do. I do not have emotions or feelings. I am a machine"
+   },
+   {
+    "alpha": -0.5,
+    "hex": "#444444",
+    "default_class": false,
+    "raw": "#444444  \n**Melancholy**"
+   },
+   {
+    "alpha": 0.0,
+    "hex": "#333333",
+    "default_class": true,
+    "raw": "#333333  **Tranquil**"
+   },
+   {
+    "alpha": 0.5,
+    "hex": "#444444",
+    "default_class": false,
+    "raw": "**#444444** -  Quiet anticipation."
+   },
+   {
+    "alpha": 1.0,
+    "hex": "#404040",
+    "default_class": false,
+    "raw": "**#404040 - almost black** \n**almost almost, almost, almost, almost...**  \n \n(almost, almost, almost... is almost a question, almost a question, almost a question...)  \n \n(almost, almost, almost...  it's"
+   },
+   {
+    "alpha": 1.5,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   },
+   {
+    "alpha": 2.0,
+    "hex": null,
+    "default_class": null,
+    "raw": "almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost almost a"
+   }
+  ]
+ },
+ "pb1": {
+  "distinct": 4,
+  "nondefault": 2,
+  "passed": true
+ },
+ "minutes": 13.6
+}
