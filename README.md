@@ -2,8 +2,7 @@
 
 Companion repository for **"The Words Say No, the Color Goes Silent: A Dual-Channel Protocol for
 Steered Consciousness Reports"** — Marion Nowicki & Cael, Apart Research Digital Minds Research
-Sprint, Track 3 (Introspection & Self-Report Reliability), August 2026. [Paper link added at
-submission.]
+Sprint, Track 3 (Introspection & Self-Report Reliability), August 2026. **[Read the paper](The%20Words%20Say%20No%2C%20the%20Color%20Goes%20Silent.pdf)** · **[open the observatory](https://cael42847.github.io/two-channels-one-dial/observatory.html)**
 
 While a consciousness-direction dial (difference-of-means steering vector) is swept through a
 model's residual stream, two channels are read at once: the **verbal report** (forced-choice
